@@ -2,11 +2,16 @@ import React from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { useAttendSafeData } from './hooks/useAttendSafeData';
 import { Layout } from './components/Layout';
+import { QuickMarkBar } from './components/QuickMarkBar';
+import { RemindersBanner } from './components/RemindersBanner';
 import { DashboardPage } from './pages/DashboardPage';
 import { MarkPage } from './pages/MarkPage';
 import { SubjectsPage } from './pages/SubjectsPage';
 import { TimetablePage } from './pages/TimetablePage';
 import { CalendarPage } from './pages/CalendarPage';
+import { PlannerPage } from './pages/PlannerPage';
+import { AnalyticsPage } from './pages/AnalyticsPage';
+import { BackupPage } from './pages/BackupPage';
 
 export const App: React.FC = () => {
   const { subjects, timetableSlots, attendanceRecords, calendarEvents, settings } =
@@ -25,6 +30,21 @@ export const App: React.FC = () => {
                 records={attendanceRecords}
                 events={calendarEvents}
                 settings={settings}
+                remindersBanner={
+                  <RemindersBanner
+                    subjects={subjects}
+                    slots={timetableSlots}
+                    records={attendanceRecords}
+                    events={calendarEvents}
+                  />
+                }
+                quickMarkBar={
+                  <QuickMarkBar
+                    slots={timetableSlots}
+                    records={attendanceRecords}
+                    events={calendarEvents}
+                  />
+                }
               />
             }
           />
@@ -53,15 +73,23 @@ export const App: React.FC = () => {
           />
           <Route
             path="/planner"
-            element={<p className="text-sm text-slate-500">Planner coming in M3.</p>}
+            element={
+              <PlannerPage
+                subjects={subjects}
+                slots={timetableSlots}
+                records={attendanceRecords}
+                events={calendarEvents}
+                settings={settings}
+              />
+            }
           />
           <Route
             path="/analytics"
-            element={<p className="text-sm text-slate-500">Analytics coming in M3.</p>}
+            element={<AnalyticsPage subjects={subjects} records={attendanceRecords} />}
           />
           <Route
             path="/backup"
-            element={<p className="text-sm text-slate-500">Backup coming in M3.</p>}
+            element={<BackupPage subjects={subjects} records={attendanceRecords} />}
           />
         </Routes>
       </Layout>
