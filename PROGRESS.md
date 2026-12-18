@@ -6,13 +6,11 @@
 - **M3 (Extra Features 7–14)**: Planner (simulator, forecast, leave suggestions), Analytics (Recharts + heatmap), Quick Mark, Reminders, Backup/Print, PNG Summary Card.
 - **M4 (PWA & Offline Support)**: `vite-plugin-pwa`, offline caching, Playwright E2E tests (2/2 passing).
 - **M5 (Deployment Pipeline)**: `.github/workflows/deploy.yml` and `DEPLOY.md`.
-- **M6 (Optional Cloud Sync)**:
-  - Added `supabase/schema.sql` (`user_data` table + RLS) and `docs/SUPABASE.md`.
-  - Implemented `src/sync/supabaseSync.ts` (LWW merge by `updatedAt`, disabled cleanly when `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` are absent) and `src/components/SyncControl.tsx`.
-  - Verified `npm run typecheck`, `npm run build`, and `npm run test` (11/11) pass.
+- **M6 (Optional Cloud Sync)**: `supabase/schema.sql`, `docs/SUPABASE.md`, `src/sync/supabaseSync.ts`, `src/components/SyncControl.tsx` (11/11 Vitest tests passing).
+- **M7 (Polish, README & Final Verification)**: Wrote `README.md`, verified clean `npm ci`, `typecheck`, `build`, `test`, and `test:e2e`, and started local server.
 
 ## Next
-- **M7 (Polish, README & Final Verification)**: Write `README.md`, run clean install + build + Vitest + Playwright E2E, and leave the local server running with the final clickable URL.
+- Push to a public GitHub repo and enable **Settings → Pages → Source: GitHub Actions** per `DEPLOY.md`.
 
 ## Known Issues
 - `npm.cmd` is used in this PowerShell environment because execution policy blocks `npm.ps1`.
