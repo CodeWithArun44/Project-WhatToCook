@@ -2,6 +2,25 @@ import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
 import { AttendSafeDB, createId } from '../db/dexie';
 import { exportAttendanceCSV, exportDatabaseJSON, importDatabaseJSON } from '../db/backup';
+import { mergeRecordsLWW } from '../sync/supabaseSync';
+
+describe('LWW sync merge', () => {
+  it('keeps the record with the newer updatedAt timestamp', () => {
+    const local = [
+      { id: '1', updatedAt: 100, val: 'old-local' },
+      { id: '2', updatedAt: 300, val: 'newer-local' },
+    ];
+    const remote = [
+      { id: '1', updatedAt: 200, val: 'newer-remote' },
+      { id: '2', updatedAt: 150, val: 'old-remote' },
+      { id: '3', updatedAt: 50, val: 'only-remote' },
+    ];
+    const merged = mergeRecordsLWW(local, remote);
+    expect(merged.find((r) => r.id === '1')?.val).toBe('newer-remote');
+    expect(merged.find((r) => r.id === '2')?.val).toBe('newer-local');
+    expect(merged.find((r) => r.id === '3')?.val).toBe('only-remote');
+  });
+});
 
 describe('Dexie CRUD and JSON/CSV backup', () => {
   it('supports add, edit, delete, and round-trip JSON export/import with identical data', async () => {

@@ -2,6 +2,7 @@ import React from 'react';
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { useAttendSafeData } from './hooks/useAttendSafeData';
 import { Layout } from './components/Layout';
+import { SyncControl } from './components/SyncControl';
 import { QuickMarkBar } from './components/QuickMarkBar';
 import { RemindersBanner } from './components/RemindersBanner';
 import { DashboardPage } from './pages/DashboardPage';
@@ -19,7 +20,7 @@ export const App: React.FC = () => {
 
   return (
     <HashRouter>
-      <Layout settings={settings}>
+      <Layout settings={settings} syncBadge={<SyncControl />}>
         <Routes>
           <Route
             path="/"
