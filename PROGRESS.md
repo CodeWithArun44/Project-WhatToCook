@@ -1,16 +1,14 @@
 # Progress
 
 ## Done
-- **Setup**: Created `PLAN.md`, `package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`, `src/index.css`, `.gitignore`, and initialized git.
-- **M1 (Data Model & Attendance Logic)**:
-  - Implemented `src/types.ts` and Dexie IndexedDB schema (`src/db/dexie.ts`).
-  - Implemented attendance math (`src/lib/attendance.ts`: `Can I miss?`, `Must attend`, leave policies, lab periods, target recalculation, 100%/t=0/unreachable edge cases).
-  - Implemented forecast & simulator math (`src/lib/forecast.ts`: tomorrow simulator, semester-end forecast, leave-day suggestions).
-  - Implemented JSON/CSV backup (`src/db/backup.ts`).
-  - Verified `npm run typecheck` and `npm run test` (10/10 Vitest tests pass).
+- **M1 (Data Model & Attendance Logic)**: Dexie schema, attendance & forecast formulas, JSON/CSV backup, 10/10 Vitest unit tests.
+- **M2 (Core UI, Features 1–6)**:
+  - Built `HashRouter` layout (`src/components/Layout.tsx`) with dark mode toggle, offline indicator, and responsive navigation.
+  - Built `DashboardPage` (overall & per-subject %, Safe/Warning/Danger badges, Can I miss / Must attend), `SubjectsPage` (target % & leave policies), `TimetablePage` (lectures + 2/3-period labs), `MarkPage` (all 6 statuses + ad-hoc records), and `CalendarPage` (semester end date, holidays, exams).
+  - Verified `npm run typecheck`, `npm run build`, and `npm run test` pass.
 
 ## Next
-- **M2 (Core UI, Features 1–6)**: Build HashRouter layout, Dashboard, Subjects, Timetable (with 2/3-period labs), Daily Marking, and Calendar/Semester-End pages.
+- **M3 (Extra Features 7–14)**: Tomorrow simulator, semester-end forecast, smart leave suggestions, Recharts (trend, comparison, heatmap), one-tap Quick Mark, in-app reminders, JSON/CSV/Print backup, and downloadable PNG summary card.
 
 ## Known Issues
 - `npm.cmd` is used in this PowerShell environment because execution policy blocks `npm.ps1`.
