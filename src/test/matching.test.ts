@@ -4,6 +4,7 @@ import {
   matchRecipes,
   resolveIngredientId,
 } from '../lib/matching';
+import { parseIngredientInput } from '../lib/ingredientInput';
 import { scaleQuantity } from '../lib/scale';
 import type { IngredientDef, Recipe } from '../types';
 
@@ -146,5 +147,26 @@ describe('servings scaler', () => {
     expect(scaleQuantity(1, 2, 1)).toBe('1/2');
     expect(scaleQuantity(2, 2, 3)).toBe('3');
     expect(scaleQuantity(1, 4, 3)).toBe('3/4');
+  });
+});
+
+describe('Enter key ingredient input parser', () => {
+  it('adds comma-separated ingredients and resolves aliases', () => {
+    const parsed = parseIngredientInput('vengayam, tomato, yogurt', [], INGREDIENTS);
+    expect(parsed.shouldScrollToResults).toBe(false);
+    expect(parsed.addedIds).toEqual(['onion', 'tomato', 'curd']);
+    expect(parsed.unknownTokens).toEqual([]);
+  });
+
+  it('ignores duplicates and rejects unknown items with closest suggestions', () => {
+    const parsed = parseIngredientInput('onion, onoin, unknownxyz', ['onion'], INGREDIENTS);
+    expect(parsed.duplicateIds).toEqual(['onion']);
+    expect(parsed.unknownTokens).toEqual(['onoin', 'unknownxyz']);
+    expect(parsed.closestSuggestions.some((s) => s.id === 'onion')).toBe(true);
+  });
+
+  it('signals scroll to results when Enter is pressed on empty input', () => {
+    const parsed = parseIngredientInput('   ', ['onion'], INGREDIENTS);
+    expect(parsed.shouldScrollToResults).toBe(true);
   });
 });

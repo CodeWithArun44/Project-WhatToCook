@@ -1,5 +1,6 @@
 import React from 'react';
 import { getMealLabel, t } from '../lib/i18n';
+import { soundEngine } from '../lib/sound';
 import type { Language, MatchFilters, MealType } from '../types';
 
 const ALLERGENS = ['dairy', 'peanut', 'tree_nut', 'gluten', 'egg', 'soy', 'fish', 'shellfish'];
@@ -20,6 +21,7 @@ export const FilterBar: React.FC<FilterBarProps> = ({
   const avoided = new Set(filters.avoidAllergens ?? []);
 
   const toggleAllergen = (allergen: string) => {
+    soundEngine.play('tick');
     const next = new Set(avoided);
     if (next.has(allergen)) next.delete(allergen);
     else next.add(allergen);

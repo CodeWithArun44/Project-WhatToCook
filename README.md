@@ -8,16 +8,16 @@ Most recipe sites force you to browse dozens of dishes only to discover you are 
 
 ## Features
 
-1. **Searchable Ingredient Picker with Aliases**: Autocomplete matches English names, Tamil names, and common aliases (e.g., `vengayam` → `Onion`, `yogurt` → `Curd`).
-2. **Pantry Staples Toggle**: Switch basics (`Salt`, `Water`, `Cooking Oil`) on or off as assumed available.
-3. **Three Clear Result Groups**: **Cook now** (0 missing), **Almost there** (1–2 missing, listing exact missing items), and **Need more** (3+ missing).
-4. **Smart Filters**: Veg / Non-Veg, Meal type (`Breakfast`, `Lunch`, `Dinner`, `Snack`), Max cooking time, and Allergens to avoid.
-5. **Use It Soon Ranking**: Mark ingredients that will spoil soon so recipes using them rank first.
-6. **Substitution Hints**: Helpful swaps (e.g., whisked curd instead of buttermilk) shown as tips—never counted as exact matches.
-7. **Recipe Page with Servings Scaler**: Scales quantities cleanly into readable fractions (`1/4`, `1/3`, `1/2`, `2/3`, `3/4`) without repeating decimals.
-8. **Cooking Mode**: One step at a time with large text and a built-in countdown timer for timed steps.
+1. **Enter-Key Ingredient Flow with Aliases**: Type one or comma-separated ingredients (`onion, tomato, rice` or Tamil aliases like `vengayam`) and press **Enter**—chips pop in immediately, input clears and stays focused, duplicates show a hint, unknown items shake with closest suggestions, Backspace removes the last chip, and empty **Enter** scrolls to results.
+2. **Instant Results & Layout Animations**: Live **Available now** (`N dishes you can cook now`) and **Possible with 1-2 more items** sections powered by Framer Motion layout transitions, respecting `prefers-reduced-motion`.
+3. **Pantry Staples Toggle**: Switch basics (`Salt`, `Water`, `Cooking Oil`) on or off as assumed available.
+4. **Smart Filters & Use It Soon Ranking**: Veg / Non-Veg, Meal type, Max cooking time, Allergens to avoid, plus **Use it soon** priority ranking.
+5. **Substitution Hints**: Helpful swaps (e.g., whisked curd instead of buttermilk) shown as tips—never counted as exact matches.
+6. **Recipe Page with Servings Scaler**: Scales quantities cleanly into readable fractions (`1/4`, `1/3`, `1/2`, `2/3`, `3/4`).
+7. **Cooking Mode**: One step at a time with large text and a built-in countdown timer.
+8. **Web Audio Sound Effects**: Lightweight synthesized tones (pop, buzz, whoosh, tick, happy chime) with a persistent Mute/Unmute button and volume slider (zero bundled audio files).
 9. **Favourites & My Pantry**: Saved locally on your device (`localStorage`).
-10. **English & Tamil Labels + Dark Mode + Installable PWA**: Instant language toggle, dark mode, keyboard accessible, and offline-ready via Service Worker + `HashRouter`.
+10. **Dark Theme by Default, English/Tamil & Installable PWA**: WCAG AA contrast, visible focus rings, EN/TA toggle, and offline-ready Service Worker + `HashRouter`.
 
 ## How Matching Works
 

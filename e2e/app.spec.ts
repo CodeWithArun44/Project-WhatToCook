@@ -1,28 +1,45 @@
 import { expect, test } from '@playwright/test';
 
 test.describe('WhatToCook E2E & Offline PWA', () => {
-  test('matches ingredients by alias, scales servings, runs cook mode, toggles EN/TA & dark mode, and persists offline', async ({
+  test('supports Enter key comma flow, dark default, mute persistence, 15+ ingredients, and offline reload', async ({
     page,
     context,
   }) => {
     await page.goto('/what-to-cook/');
 
-    // Pick ingredients using alias "vengayam" -> Onion, and "yogurt" -> Curd
+    // Dark theme is default on first visit
+    await expect(page.locator('html')).toHaveClass(/dark/);
+
+    // Type comma-separated ingredients + aliases and press Enter
     const search = page.getByTestId('ingredient-search-input');
-    await search.fill('vengayam');
-    await page.getByTestId('suggestion-onion').click();
-    await search.fill('yogurt');
-    await page.getByTestId('suggestion-curd').click();
+    await search.fill('vengayam, thakkali, yogurt, jeeragam');
+    await search.press('Enter');
 
-    // Onion Tomato Raita needs curd + onion + tomato + cumin_seeds (+ optional coriander) => Cook now!
-    await search.fill('thakkali');
-    await page.getByTestId('suggestion-tomato').click();
-    await search.fill('jeeragam');
-    await page.getByTestId('suggestion-cumin_seeds').click();
+    // Input clears and stays focused
+    await expect(search).toHaveValue('');
+    await expect(search).toBeFocused();
 
+    // Available now & Possible with 1-2 more items appear with live counts
+    await expect(page.getByTestId('group-cook-now')).toBeVisible();
+    await expect(page.getByTestId('cook-now-count')).toContainText('you can cook now');
     await expect(
       page.getByTestId('group-cook-now').getByTestId('recipe-card-onion-raita'),
     ).toBeVisible();
+    await expect(page.getByTestId('group-almost-there')).toBeVisible();
+
+    // Unknown ingredient shows Not found and does not add chip
+    await search.fill('notanactualingredientxyz');
+    await search.press('Enter');
+    await expect(page.getByTestId('input-feedback')).toContainText('Not found');
+    await search.fill('');
+
+    // Backspace on empty input removes last chip (cumin_seeds), then re-add 12+ ingredients for smoothness check
+    await search.press('Backspace');
+    await search.fill(
+      'jeeragam, rice, toor_dal, moong_dal, potato, garlic, ginger, mustard_seeds, curry_leaves, turmeric, chilli_powder, lemon, green_chilli',
+    );
+    await search.press('Enter');
+    await expect(page.getByTestId('cook-now-count')).toContainText('you can cook now');
 
     // Mark favourite
     await page
@@ -30,7 +47,11 @@ test.describe('WhatToCook E2E & Offline PWA', () => {
       .getByTestId('fav-btn-onion-raita')
       .click();
 
-    // Open Recipe page & test servings scaler
+    // Mute sound and verify it persists after reload
+    await page.getByTestId('sound-mute-btn').click();
+    await expect(page.getByTestId('sound-mute-btn')).toHaveAttribute('aria-pressed', 'true');
+
+    // Open Recipe page & test servings scaler + Cook Mode
     await page
       .getByTestId('group-cook-now')
       .getByTestId('recipe-card-onion-raita')
@@ -39,23 +60,16 @@ test.describe('WhatToCook E2E & Offline PWA', () => {
     await expect(page.getByTestId('servings-value')).toHaveText('2');
     await page.getByTestId('servings-inc').click();
     await expect(page.getByTestId('servings-value')).toHaveText('3');
-
-    // Start Cooking Mode
     await page.getByTestId('start-cooking-btn').click();
     await expect(page.getByTestId('cook-step-counter')).toContainText('1 /');
-
-    // Toggle Tamil language and Dark Mode
-    await page.getByTestId('lang-toggle').click();
-    await page.getByTestId('dark-mode-toggle').click();
-    await expect(page.locator('html')).toHaveClass(/dark/);
-    await page.getByTestId('lang-toggle').click(); // back to EN
 
     // Deep HashRouter reload on /pantry
     await page.getByRole('link', { name: 'My Pantry & Favourites' }).click();
     await page.reload();
+    await expect(page.getByTestId('sound-mute-btn')).toHaveAttribute('aria-pressed', 'true');
     await expect(page.getByTestId('favourites-section')).toContainText('Onion Tomato Raita');
 
-    // Wait for service worker, go offline, reload, and verify pantry + favourites remain
+    // Offline reload via Service Worker
     await page.evaluate(async () => {
       if ('serviceWorker' in navigator) {
         await navigator.serviceWorker.ready;
@@ -64,6 +78,7 @@ test.describe('WhatToCook E2E & Offline PWA', () => {
     await context.setOffline(true);
     await page.reload();
     await expect(page.getByTestId('offline-indicator')).toBeVisible();
+    await expect(page.getByTestId('sound-mute-btn')).toHaveAttribute('aria-pressed', 'true');
     await expect(page.getByTestId('favourites-section')).toContainText('Onion Tomato Raita');
     await expect(page.getByText('Onion', { exact: true })).toBeVisible();
     await context.setOffline(false);

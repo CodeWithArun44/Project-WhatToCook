@@ -9,6 +9,8 @@ export interface PersistedState {
   favouriteIds: string[];
   language: Language;
   darkMode: boolean;
+  soundMuted: boolean;
+  soundVolume: number;
 }
 
 export const DEFAULT_PERSISTED_STATE: PersistedState = {
@@ -17,7 +19,9 @@ export const DEFAULT_PERSISTED_STATE: PersistedState = {
   includeStaples: true,
   favouriteIds: [],
   language: 'en',
-  darkMode: false,
+  darkMode: true,
+  soundMuted: false,
+  soundVolume: 0.25,
 };
 
 export function loadPersistedState(): PersistedState {
@@ -32,7 +36,12 @@ export function loadPersistedState(): PersistedState {
         typeof parsed.includeStaples === 'boolean' ? parsed.includeStaples : true,
       favouriteIds: Array.isArray(parsed.favouriteIds) ? parsed.favouriteIds : [],
       language: parsed.language === 'ta' ? 'ta' : 'en',
-      darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : false,
+      darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : true,
+      soundMuted: typeof parsed.soundMuted === 'boolean' ? parsed.soundMuted : false,
+      soundVolume:
+        typeof parsed.soundVolume === 'number'
+          ? Math.min(1, Math.max(0, parsed.soundVolume))
+          : 0.25,
     };
   } catch {
     return DEFAULT_PERSISTED_STATE;
