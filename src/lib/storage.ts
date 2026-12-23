@@ -1,0 +1,48 @@
+import type { Language } from '../types';
+
+const STORAGE_KEY = 'whattocook-state-v1';
+
+export interface PersistedState {
+  pantryIds: string[];
+  useItSoonIds: string[];
+  includeStaples: boolean;
+  favouriteIds: string[];
+  language: Language;
+  darkMode: boolean;
+}
+
+export const DEFAULT_PERSISTED_STATE: PersistedState = {
+  pantryIds: [],
+  useItSoonIds: [],
+  includeStaples: true,
+  favouriteIds: [],
+  language: 'en',
+  darkMode: false,
+};
+
+export function loadPersistedState(): PersistedState {
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) return DEFAULT_PERSISTED_STATE;
+    const parsed = JSON.parse(raw) as Partial<PersistedState>;
+    return {
+      pantryIds: Array.isArray(parsed.pantryIds) ? parsed.pantryIds : [],
+      useItSoonIds: Array.isArray(parsed.useItSoonIds) ? parsed.useItSoonIds : [],
+      includeStaples:
+        typeof parsed.includeStaples === 'boolean' ? parsed.includeStaples : true,
+      favouriteIds: Array.isArray(parsed.favouriteIds) ? parsed.favouriteIds : [],
+      language: parsed.language === 'ta' ? 'ta' : 'en',
+      darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : false,
+    };
+  } catch {
+    return DEFAULT_PERSISTED_STATE;
+  }
+}
+
+export function savePersistedState(state: PersistedState): void {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch {
+    // Ignore storage errors in restricted environments
+  }
+}
