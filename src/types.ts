@@ -1,74 +1,69 @@
-export type LeavePolicy = 'present' | 'excluded';
+export type MealType = 'breakfast' | 'lunch' | 'dinner' | 'snack';
 
-export type AttendanceStatus =
-  | 'present'
-  | 'absent'
-  | 'cancelled'
-  | 'holiday'
-  | 'medical'
-  | 'duty';
+export type Language = 'en' | 'ta';
 
-export type HealthStatus = 'safe' | 'warning' | 'danger';
+export type MatchGroup = 'cook_now' | 'almost_there' | 'need_more';
 
-export interface Subject {
+export interface IngredientDef {
   id: string;
   name: string;
-  code: string;
-  targetPercent: number; // 1..100 (default 75)
-  medicalLeavePolicy: LeavePolicy;
-  dutyLeavePolicy: LeavePolicy;
-  updatedAt: number;
-  deleted?: boolean;
+  taName: string;
+  aliases: string[];
+  isStaple: boolean;
 }
 
-export interface TimetableSlot {
+export interface RecipeIngredient {
   id: string;
-  subjectId: string;
-  dayOfWeek: number; // 0 (Sun) .. 6 (Sat)
-  startTime: string; // HH:mm
-  periods: number; // 1 for lecture, 2 or 3 for lab
-  isLab: boolean;
-  updatedAt: number;
-  deleted?: boolean;
+  qty: number;
+  unit: string;
+  optional?: boolean;
 }
 
-export interface AttendanceRecord {
+export interface RecipeSubstitution {
+  missingId: string;
+  useId: string;
+  note: string;
+}
+
+export interface RecipeStep {
+  text: string;
+  timerSec?: number;
+}
+
+export interface Recipe {
   id: string;
-  date: string; // YYYY-MM-DD
-  subjectId: string;
-  slotId?: string;
-  status: AttendanceStatus;
-  periods: number; // >= 1
-  note?: string;
-  updatedAt: number;
-  deleted?: boolean;
+  name: string;
+  taName: string;
+  mealType: MealType;
+  isVeg: boolean;
+  timeMin: number;
+  servings: number;
+  ingredients: RecipeIngredient[];
+  steps: RecipeStep[];
+  allergens: string[];
+  substitutions: RecipeSubstitution[];
 }
 
-export interface CalendarEvent {
-  id: string;
-  date: string; // YYYY-MM-DD
-  title: string;
-  type: 'holiday' | 'exam';
-  updatedAt: number;
-  deleted?: boolean;
+export interface MatchFilters {
+  vegOnly?: boolean;
+  nonVegOnly?: boolean;
+  mealType?: MealType | 'all';
+  maxTimeMin?: number | null;
+  avoidAllergens?: string[];
 }
 
-export interface AppSettings {
-  id: 'app';
-  semesterEndDate: string; // YYYY-MM-DD or ''
-  defaultTargetPercent: number;
-  darkMode: boolean;
-  updatedAt: number;
+export interface MatchOptions {
+  pantryIds: string[];
+  useItSoonIds?: string[];
+  includeStaples?: boolean;
+  filters?: MatchFilters;
 }
 
-export interface SubjectStats {
-  subjectId: string;
-  attended: number;
-  total: number;
-  percentage: number | null; // null when total === 0
-  targetPercent: number;
-  health: HealthStatus;
-  canMiss: number;
-  mustAttend: number; // Infinity when target is 100% and attended < total
-  reachableBeforeSemesterEnd: boolean | null;
+export interface MatchResult {
+  recipe: Recipe;
+  group: MatchGroup;
+  missingIds: string[];
+  optionalMissingIds: string[];
+  usesSpoilingCount: number;
+  matchingSubstitutions: RecipeSubstitution[];
 }
