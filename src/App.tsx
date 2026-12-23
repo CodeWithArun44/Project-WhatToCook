@@ -6,6 +6,8 @@ import { loadPersistedState, savePersistedState, type PersistedState } from './l
 import { Layout } from './components/Layout';
 import { HomePage } from './pages/HomePage';
 import { RecipePage } from './pages/RecipePage';
+import { CookModePage } from './pages/CookModePage';
+import { PantryPage } from './pages/PantryPage';
 import type { IngredientDef, Recipe } from './types';
 
 const ingredients = ingredientsData as IngredientDef[];
@@ -112,11 +114,26 @@ export const App: React.FC = () => {
           />
           <Route
             path="/cook/:id"
-            element={<p className="text-sm text-slate-500">Cooking mode coming in M4.</p>}
+            element={<CookModePage recipes={recipes} language={state.language} />}
           />
           <Route
             path="/pantry"
-            element={<p className="text-sm text-slate-500">Pantry & favourites coming in M4.</p>}
+            element={
+              <PantryPage
+                recipes={recipes}
+                ingredients={ingredients}
+                pantryIds={state.pantryIds}
+                useItSoonIds={state.useItSoonIds}
+                favouriteIds={state.favouriteIds}
+                language={state.language}
+                onRemoveIngredient={removeIngredient}
+                onToggleUseItSoon={toggleUseItSoon}
+                onClearPantry={() =>
+                  setState((prev) => ({ ...prev, pantryIds: [], useItSoonIds: [] }))
+                }
+                onToggleFavourite={toggleFavourite}
+              />
+            }
           />
         </Routes>
       </Layout>
