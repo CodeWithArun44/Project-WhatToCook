@@ -4,6 +4,7 @@ import { Clock, Heart, LayoutGrid, List, Search } from 'lucide-react';
 import { getMealLabel, getRecipeName, t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
 import { formatRecipeCount } from '../lib/format';
+import { DishArt } from '../components/DishArt';
 import type { DishType, Language, MealType, Recipe } from '../types';
 
 const DISH_VISUAL: Record<string, { emoji: string; gradient: string; photo: string }> = {
@@ -421,7 +422,7 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                         key={recipe.id}
                         className="group glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-amber-500/60 hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-500/10 transition-all duration-300"
                       >
-                        <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[16/10] w-full overflow-hidden bg-slate-900">
+                        <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[4/3] w-full overflow-hidden bg-slate-900">
                           <img
                             src={recipe.image || `${import.meta.env.BASE_URL || '/'}local-photos/${recipe.id}.webp`}
                             alt={getRecipeName(recipe, language)}
@@ -429,17 +430,12 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                             onError={(e) => {
                               e.currentTarget.style.display = 'none';
                               const next = e.currentTarget.nextElementSibling as HTMLElement | null;
-                              if (next) next.style.display = 'flex';
+                              if (next) next.style.display = 'block';
                             }}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                           />
-                          <div
-                            style={{ display: 'none' }}
-                            className={`w-full h-full bg-gradient-to-br ${vis.gradient} items-center justify-center group-hover:scale-105 transition-transform duration-300`}
-                          >
-                            <span className="text-5xl drop-shadow-sm" aria-hidden="true">
-                              {vis.emoji}
-                            </span>
+                          <div style={{ display: 'none' }} className="w-full h-full">
+                            <DishArt recipe={recipe} />
                           </div>
                           <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
                           {recipe.cuisine && (

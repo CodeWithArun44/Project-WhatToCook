@@ -101,3 +101,7 @@
 | Licensed Photos (`recipe.image`) | 22 | Wikipedia + Wikimedia Commons / Openverse |
 | Local WebP Photos (`public/local-photos/`) | 12 | `tiffin-sambar`, `coconut-rice`, `tomato-rice`, `dal-tadka`, `moong-dal-fry`, `rajma-masala`, `chana-masala`, `paneer-butter-masala`, `paneer-bhurji`, `aloo-gobi`, `baingan-bharta`, `kadhi-pakora` |
 | Illustrated Fallback Cards | 1,658 | Re-run `npm run photos:local` anytime to resume remaining dishes |
+
+## Update 15
+- **Generated Dish Illustrations (`<DishArt />`)**: Added `src/lib/dishArtConfig.ts` (vessel-by-dishType mapping, cuisine palettes, ingredient shape/color lookup, deterministic PRNG) and `src/components/DishArt.tsx` (original flat/rounded SVG illustrations with optional steam for hot dishes).
+- **Card Redesign**: Updated `RecipesCataloguePage.tsx` to use a `4:3` art area with `<DishArt recipe={recipe} />` as the fallback when no licensed or local photo is present.
