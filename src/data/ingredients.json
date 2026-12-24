@@ -9,7 +9,8 @@
       "table salt"
     ],
     "isStaple": true,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "water",
@@ -20,7 +21,8 @@
       "tanni"
     ],
     "isStaple": true,
-    "category": "spices"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "oil",
@@ -33,7 +35,8 @@
       "gingelly oil"
     ],
     "isStaple": true,
-    "category": "spices"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "onion",
@@ -45,7 +48,8 @@
       "red onion"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "shallots",
@@ -56,7 +60,8 @@
       "sambar onion"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "tomato",
@@ -67,7 +72,8 @@
       "tamatar"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "garlic",
@@ -78,7 +84,8 @@
       "lahsun"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "ginger",
@@ -89,7 +96,8 @@
       "adrak"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "green_chilli",
@@ -100,7 +108,8 @@
       "hari mirch"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "dry_red_chilli",
@@ -111,7 +120,8 @@
       "varamilagai"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "curry_leaves",
@@ -122,7 +132,8 @@
       "kadi patta"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "coriander_leaves",
@@ -134,7 +145,8 @@
       "dhaniya patta"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "mint_leaves",
@@ -144,7 +156,8 @@
       "pudina"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "mustard_seeds",
@@ -155,7 +168,8 @@
       "rai"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "cumin_seeds",
@@ -166,7 +180,8 @@
       "jeera"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "fennel_seeds",
@@ -177,7 +192,8 @@
       "saunf"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "fenugreek_seeds",
@@ -188,7 +204,8 @@
       "methi"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "black_pepper",
@@ -199,7 +216,8 @@
       "kali mirch"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "turmeric",
@@ -210,7 +228,8 @@
       "haldi"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "chilli_powder",
@@ -221,7 +240,8 @@
       "lal mirch"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "coriander_powder",
@@ -232,7 +252,8 @@
       "dhaniya powder"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "garam_masala",
@@ -242,7 +263,8 @@
       "spice blend"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "sambar_powder",
@@ -252,7 +274,8 @@
       "sambar podi"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "rasam_powder",
@@ -262,7 +285,8 @@
       "rasam podi"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "asafoetida",
@@ -273,7 +297,8 @@
       "hing"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "cinnamon",
@@ -284,7 +309,8 @@
       "dalchini"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "cardamom",
@@ -295,7 +321,8 @@
       "elaichi"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "cloves",
@@ -306,7 +333,8 @@
       "laung"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "spices",
+    "emoji": "🌶️"
   },
   {
     "id": "rice",
@@ -319,7 +347,8 @@
       "chawal"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "basmati_rice",
@@ -329,7 +358,8 @@
       "basmati"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "idli_batter",
@@ -341,7 +371,8 @@
       "maavu"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "wheat_flour",
@@ -352,7 +383,8 @@
       "atta"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "besan",
@@ -363,7 +395,8 @@
       "chickpea flour"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "rava",
@@ -374,7 +407,8 @@
       "sooji"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "poha",
@@ -384,7 +418,8 @@
       "aval"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "vermicelli",
@@ -394,7 +429,8 @@
       "semiya"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "oats",
@@ -404,7 +440,8 @@
       "oats"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "bread",
@@ -414,7 +451,8 @@
       "sandwich bread"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "noodles",
@@ -425,18 +463,19 @@
       "instant noodles"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "pasta",
     "name": "Pasta",
     "taName": "பாஸ்தா",
     "aliases": [
-      "penne",
-      "macaroni"
+      "penne"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "toor_dal",
@@ -447,7 +486,8 @@
       "arhar dal"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "moong_dal",
@@ -458,7 +498,8 @@
       "yellow moong"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "urad_dal",
@@ -468,7 +509,8 @@
       "ulutham paruppu"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "chana_dal",
@@ -479,7 +521,8 @@
       "bengal gram"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "chickpeas",
@@ -490,7 +533,8 @@
       "kabuli chana"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "rajma",
@@ -500,7 +544,8 @@
       "kidney beans"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "black_chana",
@@ -510,7 +555,8 @@
       "kala chana"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "grains",
+    "emoji": "🌾"
   },
   {
     "id": "potato",
@@ -522,7 +568,8 @@
       "aloo"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "carrot",
@@ -532,7 +579,8 @@
       "gajar"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "beans",
@@ -542,7 +590,8 @@
       "french beans"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "peas",
@@ -553,7 +602,8 @@
       "matar"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "cabbage",
@@ -564,7 +614,8 @@
       "patta gobhi"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "cauliflower",
@@ -574,7 +625,8 @@
       "gobi"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "okra",
@@ -586,7 +638,8 @@
       "ladies finger"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "brinjal",
@@ -597,7 +650,8 @@
       "baingan"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "drumstick",
@@ -607,7 +661,8 @@
       "murungakkai"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "pumpkin",
@@ -618,7 +673,8 @@
       "kaddu"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "bottle_gourd",
@@ -629,7 +685,8 @@
       "lauki"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "spinach",
@@ -640,7 +697,8 @@
       "keerai"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "capsicum",
@@ -652,7 +710,8 @@
       "shimla mirch"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "beetroot",
@@ -662,7 +721,8 @@
       "beet"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "mushroom",
@@ -672,7 +732,8 @@
       "kaalan"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "sweet_corn",
@@ -682,7 +743,8 @@
       "corn"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "coconut",
@@ -693,7 +755,8 @@
       "nariyal"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "coconut_milk",
@@ -703,7 +766,8 @@
       "thengai paal"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "tamarind",
@@ -714,7 +778,8 @@
       "imli"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "lemon",
@@ -726,7 +791,8 @@
       "lime"
     ],
     "isStaple": false,
-    "category": "vegetables"
+    "category": "vegetables",
+    "emoji": "🥬"
   },
   {
     "id": "peanut",
@@ -738,7 +804,8 @@
       "groundnut"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "cashew",
@@ -749,7 +816,8 @@
       "kaju"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "jaggery",
@@ -760,7 +828,8 @@
       "gud"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "sugar",
@@ -771,7 +840,8 @@
       "cheeni"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "curd",
@@ -783,7 +853,8 @@
       "dahi"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "buttermilk",
@@ -794,7 +865,8 @@
       "chaas"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "milk",
@@ -805,7 +877,8 @@
       "doodh"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "paneer",
@@ -815,7 +888,8 @@
       "cottage cheese"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "butter",
@@ -826,7 +900,8 @@
       "makhan"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "ghee",
@@ -836,18 +911,17 @@
       "nei"
     ],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "cheese",
     "name": "Cheese",
     "taName": "சீஸ்",
-    "aliases": [
-      "cheddar",
-      "mozzarella"
-    ],
+    "aliases": [],
     "isStaple": false,
-    "category": "dairy"
+    "category": "dairy",
+    "emoji": "🥛"
   },
   {
     "id": "egg",
@@ -858,7 +932,8 @@
       "anda"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "non-veg",
+    "emoji": "🍖"
   },
   {
     "id": "chicken",
@@ -869,7 +944,8 @@
       "murgh"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "non-veg",
+    "emoji": "🍖"
   },
   {
     "id": "fish",
@@ -880,7 +956,8 @@
       "machli"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "non-veg",
+    "emoji": "🍖"
   },
   {
     "id": "prawns",
@@ -891,7 +968,8 @@
       "shrimp"
     ],
     "isStaple": false,
-    "category": "protein"
+    "category": "non-veg",
+    "emoji": "🍖"
   },
   {
     "id": "soy_sauce",
@@ -901,7 +979,8 @@
       "soya sauce"
     ],
     "isStaple": false,
-    "category": "spices"
+    "category": "other",
+    "emoji": "🫙"
   },
   {
     "id": "millet",
@@ -914,6 +993,3195 @@
       "ragi"
     ],
     "isStaple": false,
-    "category": "grains"
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "ridge_gourd",
+    "name": "Ridge Gourd",
+    "taName": "பீர்க்கங்காய்",
+    "aliases": [
+      "peerkangai",
+      "turai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "snake_gourd",
+    "name": "Snake Gourd",
+    "taName": "புடலங்காய்",
+    "aliases": [
+      "pudalangai",
+      "chichinda"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "bitter_gourd",
+    "name": "Bitter Gourd",
+    "taName": "பாகற்காய்",
+    "aliases": [
+      "pavakkai",
+      "karela"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "ash_gourd",
+    "name": "Ash Gourd",
+    "taName": "வெள்ளை பூசணி",
+    "aliases": [
+      "vellai poosani",
+      "petha"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍈"
+  },
+  {
+    "id": "cluster_beans",
+    "name": "Cluster Beans",
+    "taName": "கொத்தவரங்காய்",
+    "aliases": [
+      "kothavarangai",
+      "gavar"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫛"
+  },
+  {
+    "id": "broad_beans",
+    "name": "Broad Beans",
+    "taName": "அவரைக்காய்",
+    "aliases": [
+      "avarakkai",
+      "sem phali"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫛"
+  },
+  {
+    "id": "raw_banana",
+    "name": "Raw Banana",
+    "taName": "வாழைக்காய்",
+    "aliases": [
+      "vazhaikkai",
+      "kacha kela"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍌"
+  },
+  {
+    "id": "banana_stem",
+    "name": "Banana Stem",
+    "taName": "வாழைத்தண்டு",
+    "aliases": [
+      "vazhaithandu"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🎋"
+  },
+  {
+    "id": "banana_flower",
+    "name": "Banana Flower",
+    "taName": "வாழைப்பூ",
+    "aliases": [
+      "vazhaipoo"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌺"
+  },
+  {
+    "id": "elephant_yam",
+    "name": "Elephant Foot Yam",
+    "taName": "சேனைக்கிழங்கு",
+    "aliases": [
+      "senai kizhangu",
+      "suran"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥔"
+  },
+  {
+    "id": "colocasia",
+    "name": "Colocasia (Taro)",
+    "taName": "சேப்பங்கிழங்கு",
+    "aliases": [
+      "seppankizhangu",
+      "arbi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥔"
+  },
+  {
+    "id": "radish",
+    "name": "Radish (White)",
+    "taName": "முள்ளங்கி",
+    "aliases": [
+      "mullangi",
+      "mooli"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥕"
+  },
+  {
+    "id": "turnip",
+    "name": "Turnip",
+    "taName": "டர்னிப்",
+    "aliases": [
+      "shalgam"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🟣"
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "taName": "ப்ரோக்கோலி",
+    "aliases": [
+      "hari gobhi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥦"
+  },
+  {
+    "id": "red_capsicum",
+    "name": "Red Bell Pepper",
+    "taName": "சிவப்பு குடைமிளகாய்",
+    "aliases": [
+      "lal shimla mirch"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫑"
+  },
+  {
+    "id": "yellow_capsicum",
+    "name": "Yellow Bell Pepper",
+    "taName": "மஞ்சள் குடைமிளகாய்",
+    "aliases": [
+      "peela shimla mirch"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫑"
+  },
+  {
+    "id": "zucchini",
+    "name": "Zucchini",
+    "taName": "சுக்கினி",
+    "aliases": [
+      "courgette"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "taName": "வெள்ளரிக்காய்",
+    "aliases": [
+      "vellarikkai",
+      "kheera"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "spring_onion",
+    "name": "Spring Onion",
+    "taName": "வெங்காயத்தாள்",
+    "aliases": [
+      "scallion",
+      "hara pyaz"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🧅"
+  },
+  {
+    "id": "raw_mango",
+    "name": "Raw Mango",
+    "taName": "மாங்காய்",
+    "aliases": [
+      "mangai",
+      "kacha aam"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥭"
+  },
+  {
+    "id": "chow_chow",
+    "name": "Chayote (Chow Chow)",
+    "taName": "சௌ சௌ",
+    "aliases": [
+      "seema kathirikai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍐"
+  },
+  {
+    "id": "ivy_gourd",
+    "name": "Ivy Gourd",
+    "taName": "கோவக்காய்",
+    "aliases": [
+      "kovakkai",
+      "tindora"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "baby_corn",
+    "name": "Baby Corn",
+    "taName": "பேபி கார்ன்",
+    "aliases": [
+      "young corn"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌽"
+  },
+  {
+    "id": "sweet_potato",
+    "name": "Sweet Potato",
+    "taName": "சர்க்கரைவள்ளிக்கிழங்கு",
+    "aliases": [
+      "sakkaraivalli",
+      "shakarkandi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍠"
+  },
+  {
+    "id": "ridge_gourd_peel",
+    "name": "Chow Chow Skin / Greens",
+    "taName": "பீர்க்கன் தோல்",
+    "aliases": [
+      "peerkangai thol"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "knol_khol",
+    "name": "Kohlrabi (Knol Khol)",
+    "taName": "நூல்கோல்",
+    "aliases": [
+      "noolkol",
+      "ganth gobhi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "red_cabbage",
+    "name": "Red Cabbage",
+    "taName": "சிவப்பு முட்டைக்கோஸ்",
+    "aliases": [
+      "purple cabbage"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "cherry_tomato",
+    "name": "Cherry Tomato",
+    "taName": "செர்ரி தக்காளி",
+    "aliases": [
+      "baby tomato"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍅"
+  },
+  {
+    "id": "green_tomato",
+    "name": "Green Tomato",
+    "taName": "பச்சை தக்காளி",
+    "aliases": [
+      "unripe tomato"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍅"
+  },
+  {
+    "id": "tapioca",
+    "name": "Tapioca (Cassava)",
+    "taName": "மரவள்ளிக்கிழங்கு",
+    "aliases": [
+      "maravalli",
+      "kappa"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥔"
+  },
+  {
+    "id": "lotus_stem",
+    "name": "Lotus Stem",
+    "taName": "தாமரைத்தண்டு",
+    "aliases": [
+      "kamal kakdi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🪷"
+  },
+  {
+    "id": "pointed_gourd",
+    "name": "Pointed Gourd",
+    "taName": "பர்வல்",
+    "aliases": [
+      "parwal"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥒"
+  },
+  {
+    "id": "ridge_peas",
+    "name": "Snow Peas",
+    "taName": "பச்சை பட்டாணி காய்",
+    "aliases": [
+      "sugar snap"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫛"
+  },
+  {
+    "id": "fenugreek_leaves",
+    "name": "Fenugreek Leaves (Methi)",
+    "taName": "வெந்தயக்கீரை",
+    "aliases": [
+      "vendhaya keerai",
+      "methi patta"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "amaranth_leaves",
+    "name": "Amaranth Leaves",
+    "taName": "அரைக்கீரை / தண்டுக்கீரை",
+    "aliases": [
+      "araikeerai",
+      "chaulai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "drumstick_leaves",
+    "name": "Drumstick Leaves",
+    "taName": "முருங்கைக்கீரை",
+    "aliases": [
+      "murungai keerai",
+      "moringa"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "gongura",
+    "name": "Sorrel Leaves (Gongura)",
+    "taName": "புளிச்சக்கீரை",
+    "aliases": [
+      "pulicha keerai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "dill_leaves",
+    "name": "Dill Leaves",
+    "taName": "சதகுப்பை கீரை",
+    "aliases": [
+      "suva bhaji"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "cabbage_greens",
+    "name": "Collard / Cabbage Greens",
+    "taName": "கோஸ் கீரை",
+    "aliases": [
+      "leafy greens"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "agathi_leaves",
+    "name": "Agathi Keerai",
+    "taName": "அகத்திக்கீரை",
+    "aliases": [
+      "hummingbird greens"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "manathakkali",
+    "name": "Black Nightshade Leaves",
+    "taName": "மணத்தக்காளி கீரை",
+    "aliases": [
+      "manathakkali keerai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "ponnanganni",
+    "name": "Ponnanganni Keerai",
+    "taName": "பொன்னாங்கண்ணி கீரை",
+    "aliases": [
+      "water amaranth"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "celery",
+    "name": "Celery",
+    "taName": "செலரி",
+    "aliases": [
+      "ajmoda patta"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "parsley",
+    "name": "Parsley",
+    "taName": "பார்ஸ்லி",
+    "aliases": [
+      "flat leaf parsley"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "basil",
+    "name": "Sweet Basil",
+    "taName": "துளசி வகை",
+    "aliases": [
+      "italian basil"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "lettuce",
+    "name": "Lettuce",
+    "taName": "லெட்யூஸ்",
+    "aliases": [
+      "iceberg lettuce"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥬"
+  },
+  {
+    "id": "leek",
+    "name": "Leek",
+    "taName": "லீக் வெங்காயம்",
+    "aliases": [
+      "leeks"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🧅"
+  },
+  {
+    "id": "garlic_chives",
+    "name": "Garlic Chives",
+    "taName": "பூண்டு தாள்",
+    "aliases": [
+      "chives"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌿"
+  },
+  {
+    "id": "bamboo_shoot",
+    "name": "Bamboo Shoot",
+    "taName": "மூங்கில் குருத்து",
+    "aliases": [
+      "moongil kuruthu"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🎋"
+  },
+  {
+    "id": "jackfruit_raw",
+    "name": "Raw Jackfruit",
+    "taName": "பலாக்காய்",
+    "aliases": [
+      "palakkai",
+      "kathal"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍈"
+  },
+  {
+    "id": "breadfruit",
+    "name": "Breadfruit",
+    "taName": "சீமைப் பலா",
+    "aliases": [
+      "seemai pala"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍈"
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "taName": "அவகேடோ",
+    "aliases": [
+      "butter fruit"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥑"
+  },
+  {
+    "id": "raw_papaya",
+    "name": "Raw Papaya",
+    "taName": "பச்சை பப்பாளி",
+    "aliases": [
+      "kacha papita"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍈"
+  },
+  {
+    "id": "plantain_ripe",
+    "name": "Ripe Plantain (Nendran)",
+    "taName": "நேந்திரம் பழம்",
+    "aliases": [
+      "nendran pazham"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍌"
+  },
+  {
+    "id": "pineapple",
+    "name": "Pineapple",
+    "taName": "அன்னாசிப்பழம்",
+    "aliases": [
+      "annasi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍍"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "taName": "ஆப்பிள்",
+    "aliases": [
+      "seb"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍎"
+  },
+  {
+    "id": "ripe_mango",
+    "name": "Ripe Mango",
+    "taName": "மாம்பழம்",
+    "aliases": [
+      "mambazham",
+      "aam"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥭"
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "taName": "வாழைப்பழம்",
+    "aliases": [
+      "vazhaipazham",
+      "kela"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍌"
+  },
+  {
+    "id": "pomegranate",
+    "name": "Pomegranate",
+    "taName": "மாதுளை",
+    "aliases": [
+      "madhulai",
+      "anar"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍎"
+  },
+  {
+    "id": "gooseberry",
+    "name": "Indian Gooseberry (Amla)",
+    "taName": "நெல்லிக்காய்",
+    "aliases": [
+      "nellikkai",
+      "amla"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍏"
+  },
+  {
+    "id": "wood_apple",
+    "name": "Wood Apple",
+    "taName": "விளாம்பழம்",
+    "aliases": [
+      "vilampazham"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥥"
+  },
+  {
+    "id": "kokum",
+    "name": "Kokum",
+    "taName": "கோகும்",
+    "aliases": [
+      "amsul"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍒"
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "taName": "ஆரஞ்சு",
+    "aliases": [
+      "santra"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍊"
+  },
+  {
+    "id": "watermelon_rind",
+    "name": "Watermelon",
+    "taName": "தர்பூசணி",
+    "aliases": [
+      "tharpoosani"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍉"
+  },
+  {
+    "id": "papaya_ripe",
+    "name": "Ripe Papaya",
+    "taName": "பப்பாளி பழம்",
+    "aliases": [
+      "pappali"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍈"
+  },
+  {
+    "id": "guava",
+    "name": "Guava",
+    "taName": "கொய்யாப்பழம்",
+    "aliases": [
+      "koyya",
+      "amrood"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍐"
+  },
+  {
+    "id": "sapota",
+    "name": "Sapota (Chikoo)",
+    "taName": "சப்போட்டா",
+    "aliases": [
+      "chikoo"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥔"
+  },
+  {
+    "id": "grapes",
+    "name": "Grapes",
+    "taName": "திராட்சை",
+    "aliases": [
+      "thiratchai",
+      "angoor"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍇"
+  },
+  {
+    "id": "green_apple",
+    "name": "Green Apple",
+    "taName": "பச்சை ஆப்பிள்",
+    "aliases": [
+      "tart apple"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍏"
+  },
+  {
+    "id": "lime_leaf",
+    "name": "Kaffir Lime Leaf",
+    "taName": "எலுமிச்சை இலை",
+    "aliases": [
+      "elumichai ilai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🍃"
+  },
+  {
+    "id": "lemon_grass",
+    "name": "Lemongrass",
+    "taName": "எலுமிச்சை புல்",
+    "aliases": [
+      "gavati chaha"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🌾"
+  },
+  {
+    "id": "galangal",
+    "name": "Galangal",
+    "taName": "சித்தரத்தை",
+    "aliases": [
+      "chitharathai"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫚"
+  },
+  {
+    "id": "turmeric_fresh",
+    "name": "Fresh Turmeric Root",
+    "taName": "பச்சை மஞ்சள்",
+    "aliases": [
+      "kachi haldi"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🫚"
+  },
+  {
+    "id": "radish_red",
+    "name": "Red Radish",
+    "taName": "சிவப்பு முள்ளங்கி",
+    "aliases": [
+      "lal mooli"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥕"
+  },
+  {
+    "id": "parsnip",
+    "name": "Parsnip",
+    "taName": "பார்ஸ்னிப்",
+    "aliases": [
+      "white carrot"
+    ],
+    "isStaple": false,
+    "category": "vegetables",
+    "emoji": "🥕"
+  },
+  {
+    "id": "chicken_breast",
+    "name": "Chicken Breast",
+    "taName": "கோழி மார்பு",
+    "aliases": [
+      "boneless breast"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "chicken_curry_cut",
+    "name": "Chicken Curry Cut",
+    "taName": "கோழி கறி துண்டு",
+    "aliases": [
+      "bone-in chicken"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "chicken_boneless",
+    "name": "Boneless Chicken",
+    "taName": "எலும்பில்லாத கோழி",
+    "aliases": [
+      "chicken cubes"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "chicken_liver",
+    "name": "Chicken Liver",
+    "taName": "கோழி ஈரல்",
+    "aliases": [
+      "kozhi eeral"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "chicken_keema",
+    "name": "Chicken Mince (Keema)",
+    "taName": "கோழி கொத்துக்கறி",
+    "aliases": [
+      "minced chicken"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "chicken_wings",
+    "name": "Chicken Wings",
+    "taName": "கோழி இறக்கை",
+    "aliases": [
+      "wings"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "chicken_drumstick",
+    "name": "Chicken Drumsticks",
+    "taName": "சிக்கன் லெக் பீஸ்",
+    "aliases": [
+      "chicken leg"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "mutton_curry_cut",
+    "name": "Mutton Curry Cut",
+    "taName": "ஆட்டுக்கறி",
+    "aliases": [
+      "aattu kari",
+      "goat meat"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "mutton_keema",
+    "name": "Mutton Mince (Keema)",
+    "taName": "ஆட்டு கொத்துக்கறி",
+    "aliases": [
+      "lamb mince"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "mutton_liver",
+    "name": "Mutton Liver",
+    "taName": "ஆட்டு ஈரல்",
+    "aliases": [
+      "aattu eeral"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "mutton_bones",
+    "name": "Mutton Soup Bones",
+    "taName": "ஆட்டு எலும்பு",
+    "aliases": [
+      "nalli",
+      "marrow bones"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🦴"
+  },
+  {
+    "id": "mutton_chops",
+    "name": "Mutton Chops",
+    "taName": "ஆட்டு சாப்ஸ்",
+    "aliases": [
+      "lamb chops"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "beef_curry_cut",
+    "name": "Beef Curry Cut",
+    "taName": "மாட்டுக்கறி",
+    "aliases": [
+      "beef cubes"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🥩"
+  },
+  {
+    "id": "beef_mince",
+    "name": "Beef Mince",
+    "taName": "மாட்டு கொத்துக்கறி",
+    "aliases": [
+      "ground beef"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🥩"
+  },
+  {
+    "id": "pork_curry_cut",
+    "name": "Pork Belly / Shoulder",
+    "taName": "பன்றிக்கறி",
+    "aliases": [
+      "pork cubes"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🥓"
+  },
+  {
+    "id": "pork_ribs",
+    "name": "Pork Ribs",
+    "taName": "பன்றி விலா எலும்பு",
+    "aliases": [
+      "ribs"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍖"
+  },
+  {
+    "id": "duck_egg",
+    "name": "Duck Egg",
+    "taName": "வாத்து முட்டை",
+    "aliases": [
+      "vaathu muttai"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🥚"
+  },
+  {
+    "id": "quail_egg",
+    "name": "Quail Egg",
+    "taName": "காடை முட்டை",
+    "aliases": [
+      "kaadai muttai"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🥚"
+  },
+  {
+    "id": "seer_fish",
+    "name": "Seer Fish (Vanjaram)",
+    "taName": "வஞ்சிரம் மீன்",
+    "aliases": [
+      "vanjaram",
+      "kingfish",
+      "surmai"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "sardine",
+    "name": "Sardine (Mathi)",
+    "taName": "மத்தி மீன்",
+    "aliases": [
+      "mathi meen",
+      "tarli"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "mackerel",
+    "name": "Indian Mackerel (Ayila)",
+    "taName": "அயிலை மீன்",
+    "aliases": [
+      "ayila",
+      "bangda"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "pomfret",
+    "name": "Pomfret (Vaval)",
+    "taName": "வாவல் மீன்",
+    "aliases": [
+      "vaval meen",
+      "paplet"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "tuna",
+    "name": "Tuna",
+    "taName": "சூரை மீன்",
+    "aliases": [
+      "soorai meen"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "rohu",
+    "name": "Rohu Fish",
+    "taName": "ரோகு மீன்",
+    "aliases": [
+      "rohu"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "catla",
+    "name": "Catla Fish",
+    "taName": "கட்லா மீன்",
+    "aliases": [
+      "katla"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "anchovy",
+    "name": "Anchovy (Nethili)",
+    "taName": "நெத்திலி மீன்",
+    "aliases": [
+      "nethili",
+      "mandeli"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "basa",
+    "name": "Basa Fillet",
+    "taName": "பாசா மீன்",
+    "aliases": [
+      "fish fillet"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon",
+    "taName": "சால்மன் மீன்",
+    "aliases": [
+      "salmon fillet"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "tilapia",
+    "name": "Tilapia (Jalebi Fish)",
+    "taName": "ஜிலேபி மீன்",
+    "aliases": [
+      "jalebi meen"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "pearl_spot",
+    "name": "Pearl Spot (Karimeen)",
+    "taName": "கரிமீன்",
+    "aliases": [
+      "karimeen"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "crab",
+    "name": "Crab",
+    "taName": "நண்டு",
+    "aliases": [
+      "nandu",
+      "kekda"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🦀"
+  },
+  {
+    "id": "squid",
+    "name": "Squid (Calamari)",
+    "taName": "கணவாய்",
+    "aliases": [
+      "kanava",
+      "calamari"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🦑"
+  },
+  {
+    "id": "dry_fish",
+    "name": "Dry Fish (Karuvadu)",
+    "taName": "கருவாடு",
+    "aliases": [
+      "karuvadu",
+      "sukha machli"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐟"
+  },
+  {
+    "id": "dry_prawns",
+    "name": "Dry Prawns",
+    "taName": "உலர்ந்த இறால்",
+    "aliases": [
+      "sode",
+      "karuvadu eral"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🦐"
+  },
+  {
+    "id": "octopus",
+    "name": "Baby Octopus",
+    "taName": "ஆக்டோபஸ்",
+    "aliases": [
+      "calamari bite"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🐙"
+  },
+  {
+    "id": "clam",
+    "name": "Clams (Matti)",
+    "taName": "மட்டி",
+    "aliases": [
+      "tisrya"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🦪"
+  },
+  {
+    "id": "mussel",
+    "name": "Mussels (Kallummakkaya)",
+    "taName": "கல்லுமிக்காய்",
+    "aliases": [
+      "sippi"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🦪"
+  },
+  {
+    "id": "quail_meat",
+    "name": "Quail (Kaadai)",
+    "taName": "காடை இறைச்சி",
+    "aliases": [
+      "kaadai"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "duck_meat",
+    "name": "Duck Meat",
+    "taName": "வாத்து இறைச்சி",
+    "aliases": [
+      "vaathu kari"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "turkey_mince",
+    "name": "Turkey Mince",
+    "taName": "வான்கோழி கறி",
+    "aliases": [
+      "vankozhi"
+    ],
+    "isStaple": false,
+    "category": "non-veg",
+    "emoji": "🍗"
+  },
+  {
+    "id": "bay_leaf",
+    "name": "Bay Leaf",
+    "taName": "பிரியாணி இலை",
+    "aliases": [
+      "biryani ilai",
+      "tej patta"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🍃"
+  },
+  {
+    "id": "star_anise",
+    "name": "Star Anise",
+    "taName": "அன்னாசிப்பூ",
+    "aliases": [
+      "annasi poo",
+      "chakra phool"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "⭐"
+  },
+  {
+    "id": "mace",
+    "name": "Mace",
+    "taName": "ஜாதிபத்திரி",
+    "aliases": [
+      "jadipathiri",
+      "javitri"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌺"
+  },
+  {
+    "id": "nutmeg",
+    "name": "Nutmeg",
+    "taName": "ஜாதிக்காய்",
+    "aliases": [
+      "jathikai",
+      "jaiphal"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌰"
+  },
+  {
+    "id": "stone_flower",
+    "name": "Stone Flower (Kalpasi)",
+    "taName": "கல்பாசி",
+    "aliases": [
+      "kalpasi",
+      "dagad phool"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🪨"
+  },
+  {
+    "id": "carom_seeds",
+    "name": "Carom Seeds (Ajwain)",
+    "taName": "ஓமம்",
+    "aliases": [
+      "omam",
+      "ajwain"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌱"
+  },
+  {
+    "id": "nigella_seeds",
+    "name": "Nigella Seeds (Kalonji)",
+    "taName": "கருஞ்சீரகம்",
+    "aliases": [
+      "kalonji",
+      "karunjeeragam"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "⚫"
+  },
+  {
+    "id": "poppy_seeds",
+    "name": "Poppy Seeds (Khus Khus)",
+    "taName": "கசகசா",
+    "aliases": [
+      "kasakasa",
+      "khus khus"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "⚪"
+  },
+  {
+    "id": "white_sesame",
+    "name": "White Sesame Seeds",
+    "taName": "வெள்ளை எள்ளு",
+    "aliases": [
+      "vellai ellu",
+      "safed til"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "⚪"
+  },
+  {
+    "id": "black_sesame",
+    "name": "Black Sesame Seeds",
+    "taName": "கருப்பு எள்ளு",
+    "aliases": [
+      "karuppu ellu",
+      "kala til"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "⚫"
+  },
+  {
+    "id": "cumin_powder",
+    "name": "Cumin Powder",
+    "taName": "சீரகத்தூள்",
+    "aliases": [
+      "jeera powder"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "fennel_powder",
+    "name": "Fennel Powder",
+    "taName": "சோம்பு தூள்",
+    "aliases": [
+      "sombu thool"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "black_pepper_powder",
+    "name": "Black Pepper Powder",
+    "taName": "மிளகு தூள்",
+    "aliases": [
+      "milagu thool"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "chicken_masala",
+    "name": "Chicken Masala",
+    "taName": "சிக்கன் மசாலா",
+    "aliases": [
+      "kozhi masala"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "mutton_masala",
+    "name": "Mutton Masala",
+    "taName": "மட்டன் மசாலா",
+    "aliases": [
+      "meat masala"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "biryani_masala",
+    "name": "Biryani Masala",
+    "taName": "பிரியாணி மசாலா",
+    "aliases": [
+      "biryani spice"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "chaat_masala",
+    "name": "Chaat Masala",
+    "taName": "சாட் மசாலா",
+    "aliases": [
+      "chat masala"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "pav_bhaji_masala",
+    "name": "Pav Bhaji Masala",
+    "taName": "பாவ் பாஜி மசாலா",
+    "aliases": [
+      "bhaji masala"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "chole_masala",
+    "name": "Chole Masala",
+    "taName": "சன்னா மசாலா பொடி",
+    "aliases": [
+      "chana masala powder"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "tandoori_masala",
+    "name": "Tandoori Masala",
+    "taName": "தந்தூரி மசாலா",
+    "aliases": [
+      "tikka masala"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "kitchen_king",
+    "name": "Kitchen King Masala",
+    "taName": "கிச்சன் கிங் மசாலா",
+    "aliases": [
+      "sabzi masala"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "curry_powder",
+    "name": "Madras Curry Powder",
+    "taName": "கறி மசாலா பொடி",
+    "aliases": [
+      "kuzhambu podi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "idli_podi",
+    "name": "Idli Milagai Podi",
+    "taName": "இட்லி பொடி",
+    "aliases": [
+      "gunpowder podi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "paruppu_podi",
+    "name": "Paruppu Podi",
+    "taName": "பருப்பு பொடி",
+    "aliases": [
+      "dal podi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "kasuri_methi",
+    "name": "Dried Fenugreek (Kasuri Methi)",
+    "taName": "கஸ்தூரி மேத்தி",
+    "aliases": [
+      "dried methi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌿"
+  },
+  {
+    "id": "amchur",
+    "name": "Dry Mango Powder (Amchur)",
+    "taName": "ஆம்சூர் தூள்",
+    "aliases": [
+      "mangai podi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🍋"
+  },
+  {
+    "id": "black_salt",
+    "name": "Black Salt (Kala Namak)",
+    "taName": "கருப்பு உப்பு",
+    "aliases": [
+      "kala namak"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "rock_salt",
+    "name": "Rock Salt (Sendha Namak)",
+    "taName": "இந்துப்பு",
+    "aliases": [
+      "indhuppu",
+      "sendha namak"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "chilli_flakes",
+    "name": "Red Chilli Flakes",
+    "taName": "மிளகாய் துகள்கள்",
+    "aliases": [
+      "crushed chilli"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "paprika",
+    "name": "Smoked Paprika",
+    "taName": "பாப்ரிகா",
+    "aliases": [
+      "kashmiri paprika"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "kashmiri_chilli",
+    "name": "Kashmiri Red Chilli",
+    "taName": "காஷ்மீரி மிளகாய்",
+    "aliases": [
+      "byadgi chilli"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "oregano",
+    "name": "Dried Oregano",
+    "taName": "ஓரிகானோ",
+    "aliases": [
+      "italian herbs"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌿"
+  },
+  {
+    "id": "thyme",
+    "name": "Dried Thyme",
+    "taName": "தைம்",
+    "aliases": [
+      "herb thyme"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌿"
+  },
+  {
+    "id": "rosemary",
+    "name": "Rosemary",
+    "taName": "ரோஸ்மேரி",
+    "aliases": [
+      "herb rosemary"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌿"
+  },
+  {
+    "id": "saffron",
+    "name": "Saffron Strands",
+    "taName": "குங்குமப்பூ",
+    "aliases": [
+      "kungumapoo",
+      "kesar"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌺"
+  },
+  {
+    "id": "rose_water",
+    "name": "Rose Water",
+    "taName": "பன்னீர் (ரோஸ் வாட்டர்)",
+    "aliases": [
+      "gulab jal"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌹"
+  },
+  {
+    "id": "kewra_water",
+    "name": "Kewra Water",
+    "taName": "தாழம்பூ நீர்",
+    "aliases": [
+      "pandan water"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌸"
+  },
+  {
+    "id": "ginger_garlic_paste",
+    "name": "Ginger Garlic Paste",
+    "taName": "இஞ்சி பூண்டு விழுது",
+    "aliases": [
+      "gg paste"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧄"
+  },
+  {
+    "id": "tamarind_paste",
+    "name": "Tamarind Paste",
+    "taName": "புளி விழுது",
+    "aliases": [
+      "puli paste"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🫙"
+  },
+  {
+    "id": "tomato_puree",
+    "name": "Tomato Puree",
+    "taName": "தக்காளி விழுது",
+    "aliases": [
+      "tomato passata"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🍅"
+  },
+  {
+    "id": "green_cardamom_powder",
+    "name": "Cardamom Powder",
+    "taName": "ஏலக்காய் தூள்",
+    "aliases": [
+      "elaichi powder"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "black_cardamom",
+    "name": "Black Cardamom",
+    "taName": "கருப்பு ஏலக்காய்",
+    "aliases": [
+      "badi elaichi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌰"
+  },
+  {
+    "id": "white_pepper",
+    "name": "White Pepper",
+    "taName": "வெள்ளை மிளகு",
+    "aliases": [
+      "safed mirch"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "⚪"
+  },
+  {
+    "id": "long_pepper",
+    "name": "Long Pepper (Thippili)",
+    "taName": "திப்பிலி",
+    "aliases": [
+      "thippili",
+      "pippali"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "anardana",
+    "name": "Dried Pomegranate Seeds",
+    "taName": "அனார்தானா",
+    "aliases": [
+      "anardana"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🍒"
+  },
+  {
+    "id": "mustard_powder",
+    "name": "Mustard Powder",
+    "taName": "கடுகு தூள்",
+    "aliases": [
+      "rai powder"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "fenugreek_powder",
+    "name": "Roasted Fenugreek Powder",
+    "taName": "வெந்தய தூள்",
+    "aliases": [
+      "vendhaya thool"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "dry_ginger",
+    "name": "Dry Ginger Powder (Sukku)",
+    "taName": "சுக்கு தூள்",
+    "aliases": [
+      "sukku",
+      "saunth"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🫚"
+  },
+  {
+    "id": "garlic_powder",
+    "name": "Garlic Powder",
+    "taName": "பூண்டு தூள்",
+    "aliases": [
+      "dehydrated garlic"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "onion_powder",
+    "name": "Onion Powder",
+    "taName": "வெங்காய தூள்",
+    "aliases": [
+      "dehydrated onion"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🧂"
+  },
+  {
+    "id": "sumac",
+    "name": "Sumac",
+    "taName": "சுமாக்",
+    "aliases": [
+      "tangy spice"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌺"
+  },
+  {
+    "id": "five_spice",
+    "name": "Chinese Five Spice",
+    "taName": "ஃபைவ் ஸ்பைஸ்",
+    "aliases": [
+      "5 spice"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "shahi_jeera",
+    "name": "Royal Cumin (Shahi Jeera)",
+    "taName": "ஷாகி சீரகம்",
+    "aliases": [
+      "kala jeera"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌱"
+  },
+  {
+    "id": "celery_seed",
+    "name": "Celery Seeds (Radhuni)",
+    "taName": "ரதுனி",
+    "aliases": [
+      "ajmod"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌱"
+  },
+  {
+    "id": "curry_leaf_powder",
+    "name": "Curry Leaf Podi",
+    "taName": "கறிவேப்பிலை பொடி",
+    "aliases": [
+      "karuveppilai podi"
+    ],
+    "isStaple": false,
+    "category": "spices",
+    "emoji": "🌿"
+  },
+  {
+    "id": "masoor_dal",
+    "name": "Red Lentils (Masoor Dal)",
+    "taName": "மைசூர் பருப்பு",
+    "aliases": [
+      "masoor",
+      "red dal"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "urad_gota",
+    "name": "Whole White Urad",
+    "taName": "முழு உளுந்து",
+    "aliases": [
+      "sabut urad"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "black_urad",
+    "name": "Whole Black Urad",
+    "taName": "கருப்பு உளுந்து",
+    "aliases": [
+      "karuppu ulundhu",
+      "kali dal"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "whole_moong",
+    "name": "Whole Green Moong",
+    "taName": "பச்சை பயறு",
+    "aliases": [
+      "pachai payaru",
+      "sabut moong"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "horse_gram",
+    "name": "Horse Gram (Kollu)",
+    "taName": "கொள்ளு",
+    "aliases": [
+      "kollu",
+      "kulthi"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "cowpea",
+    "name": "Black-Eyed Peas (Lobia)",
+    "taName": "காராமணி",
+    "aliases": [
+      "karamani",
+      "lobia"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "red_cowpea",
+    "name": "Red Cowpea (Thatta Payaru)",
+    "taName": "தட்டைப்பயறு",
+    "aliases": [
+      "thatta payaru"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "moth_beans",
+    "name": "Moth Beans (Matki)",
+    "taName": "மட்கி",
+    "aliases": [
+      "matki"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "soya_chunks",
+    "name": "Soya Chunks (Meal Maker)",
+    "taName": "சோயா சங்ஸ்",
+    "aliases": [
+      "meal maker",
+      "nutrela"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "green_peas_dried",
+    "name": "Dried White/Green Peas",
+    "taName": "காய்ந்த பட்டாணி",
+    "aliases": [
+      "vatana"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫛"
+  },
+  {
+    "id": "sona_masoori",
+    "name": "Sona Masoori Rice",
+    "taName": "சோனா மசூரி அரிசி",
+    "aliases": [
+      "everyday rice"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "ponni_rice",
+    "name": "Ponni Boiled Rice",
+    "taName": "பொன்னி புழுங்கல் அரிசி",
+    "aliases": [
+      "puzhungal arisi"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "idli_rice",
+    "name": "Idli Rice (Parboiled)",
+    "taName": "இட்லி அரிசி",
+    "aliases": [
+      "parboiled rice"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "brown_rice",
+    "name": "Brown Rice",
+    "taName": "பழுப்பு அரிசி",
+    "aliases": [
+      "unpolished rice"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "jeera_samba",
+    "name": "Seeraga Samba Rice",
+    "taName": "சீரக சம்பா அரிசி",
+    "aliases": [
+      "biryani short grain"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "red_rice",
+    "name": "Matta / Red Rice",
+    "taName": "சிகப்பு அரிசி",
+    "aliases": [
+      "sigappu arisi"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "sticky_rice",
+    "name": "Glutinous / Sticky Rice",
+    "taName": "ஒட்டும் அரிசி",
+    "aliases": [
+      "sushi rice"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍚"
+  },
+  {
+    "id": "broken_wheat",
+    "name": "Broken Wheat (Dalia)",
+    "taName": "கோதுமை ரவை",
+    "aliases": [
+      "dalia",
+      "samba rava"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "kodo_millet",
+    "name": "Kodo Millet (Varagu)",
+    "taName": "வரகு",
+    "aliases": [
+      "varagu arisi",
+      "kodra"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "barnyard_millet",
+    "name": "Barnyard Millet (Kuthiraivali)",
+    "taName": "குதிரைவாலி",
+    "aliases": [
+      "kuthiraivali",
+      "sanwa"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "little_millet",
+    "name": "Little Millet (Samai)",
+    "taName": "சாமை",
+    "aliases": [
+      "samai arisi",
+      "kutki"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "pearl_millet",
+    "name": "Pearl Millet (Bajra / Kambu)",
+    "taName": "கம்பு",
+    "aliases": [
+      "kambu",
+      "bajra"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "finger_millet",
+    "name": "Finger Millet (Ragi)",
+    "taName": "கேழ்வரகு",
+    "aliases": [
+      "kezhvaragu",
+      "nachni"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "sorghum",
+    "name": "Sorghum (Jowar / Cholam)",
+    "taName": "சோளம் தானியம்",
+    "aliases": [
+      "cholam",
+      "jowar"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "quinoa",
+    "name": "Quinoa",
+    "taName": "குயினோவா",
+    "aliases": [
+      "keenwa"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "maida",
+    "name": "All-Purpose Flour (Maida)",
+    "taName": "மைதா மாவு",
+    "aliases": [
+      "plain flour",
+      "ap flour"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "rice_flour",
+    "name": "Rice Flour",
+    "taName": "அரிசி மாவு",
+    "aliases": [
+      "arisi maavu",
+      "chawal ka atta"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "corn_flour",
+    "name": "Corn Starch / Cornflour",
+    "taName": "சோள மாவு",
+    "aliases": [
+      "cornstarch"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "ragi_flour",
+    "name": "Ragi Flour",
+    "taName": "ராகி மாவு",
+    "aliases": [
+      "finger millet flour"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "bajra_flour",
+    "name": "Bajra Flour",
+    "taName": "கம்பு மாவு",
+    "aliases": [
+      "pearl millet flour"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "jowar_flour",
+    "name": "Jowar Flour",
+    "taName": "சோள மாவு (ஜோவர்)",
+    "aliases": [
+      "sorghum flour"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "oats_flour",
+    "name": "Oats Flour",
+    "taName": "ஓட்ஸ் மாவு",
+    "aliases": [
+      "ground oats"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "taName": "பிரெட் தூள்",
+    "aliases": [
+      "panko"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍞"
+  },
+  {
+    "id": "red_poha",
+    "name": "Red Poha",
+    "taName": "சிகப்பு அவல்",
+    "aliases": [
+      "sigappu aval"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "sabudana",
+    "name": "Sago (Sabudana)",
+    "taName": "ஜவ்வரிசி",
+    "aliases": [
+      "javvarisi",
+      "tapioca pearls"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "⚪"
+  },
+  {
+    "id": "appam_batter",
+    "name": "Appam / Idiappam Batter",
+    "taName": "ஆப்பம் மாவு",
+    "aliases": [
+      "aapam maavu"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🥣"
+  },
+  {
+    "id": "parotta_base",
+    "name": "Chapati / Paratha Dough",
+    "taName": "பராத்தா மாவு",
+    "aliases": [
+      "roti dough"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫓"
+  },
+  {
+    "id": "couscous",
+    "name": "Couscous",
+    "taName": "கூஸ்கூஸ்",
+    "aliases": [
+      "moroccan semolina"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "macaroni",
+    "name": "Macaroni",
+    "taName": "மக்ரோனி",
+    "aliases": [
+      "elbow pasta"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍝"
+  },
+  {
+    "id": "spaghetti",
+    "name": "Spaghetti",
+    "taName": "ஸ்பாகெட்டி",
+    "aliases": [
+      "long pasta"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍝"
+  },
+  {
+    "id": "rice_noodles",
+    "name": "Rice Noodles",
+    "taName": "அரிசி நூடுல்ஸ்",
+    "aliases": [
+      "pad thai noodles"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍜"
+  },
+  {
+    "id": "idiappam_noodles",
+    "name": "String Hoppers (Idiyappam)",
+    "taName": "இடியாப்பம்",
+    "aliases": [
+      "sevai"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍜"
+  },
+  {
+    "id": "rice_vermicelli",
+    "name": "Rice Sevai",
+    "taName": "அரிசி சேவை",
+    "aliases": [
+      "arisi sevai"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🍜"
+  },
+  {
+    "id": "cornmeal",
+    "name": "Makki Flour (Cornmeal)",
+    "taName": "மக்காச்சோள மாவு",
+    "aliases": [
+      "makki atta"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "urad_flour",
+    "name": "Urad Dal Flour",
+    "taName": "உளுந்து மாவு",
+    "aliases": [
+      "ulundhu maavu"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "moong_flour",
+    "name": "Moong Dal Flour",
+    "taName": "பாசிப்பருப்பு மாவு",
+    "aliases": [
+      "besan moong"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🌾"
+  },
+  {
+    "id": "soy_granules",
+    "name": "Soya Granules",
+    "taName": "சோயா துகள்கள்",
+    "aliases": [
+      "soya keema"
+    ],
+    "isStaple": false,
+    "category": "grains",
+    "emoji": "🫘"
+  },
+  {
+    "id": "heavy_cream",
+    "name": "Fresh Cream",
+    "taName": "ஃப்ரெஷ் கிரீம்",
+    "aliases": [
+      "malai",
+      "heavy cream"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "condensed_milk",
+    "name": "Condensed Milk",
+    "taName": "மில்க்மெய்ட்",
+    "aliases": [
+      "sweetened milk"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥫"
+  },
+  {
+    "id": "khoya",
+    "name": "Khoya (Mawa)",
+    "taName": "கோவா",
+    "aliases": [
+      "mawa",
+      "palkova"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "mozzarella",
+    "name": "Mozzarella Cheese",
+    "taName": "மொசரெல்லா சீஸ்",
+    "aliases": [
+      "pizza cheese"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "cheddar",
+    "name": "Cheddar Cheese",
+    "taName": "செடார் சீஸ்",
+    "aliases": [
+      "sharp cheese"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "feta",
+    "name": "Feta Cheese",
+    "taName": "ஃபெட்டா சீஸ்",
+    "aliases": [
+      "salad cheese"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "ricotta",
+    "name": "Ricotta / Chenna",
+    "taName": "சென்னா",
+    "aliases": [
+      "chenna"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "sour_cream",
+    "name": "Sour Cream",
+    "taName": "சோர் கிரீம்",
+    "aliases": [
+      "hung curd cream"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "greek_yogurt",
+    "name": "Hung Curd / Greek Yogurt",
+    "taName": "கெட்டி தயிர்",
+    "aliases": [
+      "chakka dahi"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "skim_milk",
+    "name": "Skim / Low-Fat Milk",
+    "taName": "கொழுப்பு நீக்கிய பால்",
+    "aliases": [
+      "toned milk"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "evaporated_milk",
+    "name": "Evaporated Milk",
+    "taName": "வற்றிய பால்",
+    "aliases": [
+      "reduced milk"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "salted_butter",
+    "name": "Salted Butter",
+    "taName": "உப்பு வெண்ணெய்",
+    "aliases": [
+      "table butter"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧈"
+  },
+  {
+    "id": "clarified_butter",
+    "name": "Cultured Ghee",
+    "taName": "பசு நெய்",
+    "aliases": [
+      "pasu nei"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧈"
+  },
+  {
+    "id": "lassi_base",
+    "name": "Sweet Curd",
+    "taName": "இனிப்பு தயிர் அடிப்படை",
+    "aliases": [
+      "mishti doi"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "paneer_bhurji_crumble",
+    "name": "Fresh Malai Paneer",
+    "taName": "மலாய் பன்னீர்",
+    "aliases": [
+      "soft paneer"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "cream_cheese",
+    "name": "Cream Cheese",
+    "taName": "கிரீம் சீஸ்",
+    "aliases": [
+      "spread cheese"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🧀"
+  },
+  {
+    "id": "milk_powder",
+    "name": "Milk Powder",
+    "taName": "பால் பவுடர்",
+    "aliases": [
+      "dried milk"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "whey_water",
+    "name": "Paneer Whey",
+    "taName": "பன்னீர் தண்ணீர்",
+    "aliases": [
+      "chhena water"
+    ],
+    "isStaple": false,
+    "category": "dairy",
+    "emoji": "🥛"
+  },
+  {
+    "id": "tofu",
+    "name": "Firm Tofu",
+    "taName": "டோஃபு",
+    "aliases": [
+      "soy paneer"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🧊"
+  },
+  {
+    "id": "almond",
+    "name": "Almonds",
+    "taName": "பாதாம்",
+    "aliases": [
+      "badam"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌰"
+  },
+  {
+    "id": "walnut",
+    "name": "Walnuts",
+    "taName": "அக்ரூட்",
+    "aliases": [
+      "akhrot"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌰"
+  },
+  {
+    "id": "pistachio",
+    "name": "Pistachios",
+    "taName": "பிஸ்தா",
+    "aliases": [
+      "pista"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌰"
+  },
+  {
+    "id": "raisins",
+    "name": "Raisins (Kishmish)",
+    "taName": "உலர் திராட்சை",
+    "aliases": [
+      "kishmish",
+      "draksha"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍇"
+  },
+  {
+    "id": "dates",
+    "name": "Dates",
+    "taName": "பேரீச்சம்பழம்",
+    "aliases": [
+      "pereechampazham",
+      "khajoor"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌴"
+  },
+  {
+    "id": "figs",
+    "name": "Dried Figs (Anjeer)",
+    "taName": "அத்திப்பழம்",
+    "aliases": [
+      "athipazham",
+      "anjeer"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🫒"
+  },
+  {
+    "id": "flaxseed",
+    "name": "Flax Seeds",
+    "taName": "ஆளி விதை",
+    "aliases": [
+      "aali vidhai",
+      "alsi"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌱"
+  },
+  {
+    "id": "chia_seed",
+    "name": "Chia Seeds",
+    "taName": "சியா விதை",
+    "aliases": [
+      "chia"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌱"
+  },
+  {
+    "id": "pumpkin_seed",
+    "name": "Pumpkin Seeds",
+    "taName": "பூசணி விதை",
+    "aliases": [
+      "pepitas"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌱"
+  },
+  {
+    "id": "sunflower_seed",
+    "name": "Sunflower Seeds",
+    "taName": "சூரியகாந்தி விதை",
+    "aliases": [
+      "surajmukhi"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌻"
+  },
+  {
+    "id": "melon_seeds",
+    "name": "Watermelon Seeds (Magaj)",
+    "taName": "தர்பூசணி விதை",
+    "aliases": [
+      "magaj"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌱"
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "taName": "தேன்",
+    "aliases": [
+      "then",
+      "shahad"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍯"
+  },
+  {
+    "id": "palm_jaggery",
+    "name": "Palm Jaggery (Karupatti)",
+    "taName": "கருப்பட்டி",
+    "aliases": [
+      "karupatti",
+      "panai vellam"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🟫"
+  },
+  {
+    "id": "brown_sugar",
+    "name": "Brown Sugar",
+    "taName": "நாட்டு சர்க்கரை",
+    "aliases": [
+      "nattu sarkarai"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🟫"
+  },
+  {
+    "id": "vinegar",
+    "name": "White / Apple Cider Vinegar",
+    "taName": "வினிகர்",
+    "aliases": [
+      "sirka"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍾"
+  },
+  {
+    "id": "ketchup",
+    "name": "Tomato Ketchup",
+    "taName": "தக்காளி சாஸ்",
+    "aliases": [
+      "tomato sauce"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍅"
+  },
+  {
+    "id": "red_chilli_sauce",
+    "name": "Red Chilli Sauce",
+    "taName": "சிவப்பு சில்லி சாஸ்",
+    "aliases": [
+      "hot sauce"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "green_chilli_sauce",
+    "name": "Green Chilli Sauce",
+    "taName": "பச்சை சில்லி சாஸ்",
+    "aliases": [
+      "chilli vinegar"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "schezwan_sauce",
+    "name": "Schezwan Sauce",
+    "taName": "ஷெஸ்வான் சாஸ்",
+    "aliases": [
+      "szechuan paste"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌶️"
+  },
+  {
+    "id": "mustard_oil",
+    "name": "Mustard Oil",
+    "taName": "கடுகு எண்ணெய்",
+    "aliases": [
+      "sarson ka tel"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🫙"
+  },
+  {
+    "id": "coconut_oil",
+    "name": "Coconut Oil",
+    "taName": "தேங்காய் எண்ணெய்",
+    "aliases": [
+      "thengai ennai"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥥"
+  },
+  {
+    "id": "olive_oil",
+    "name": "Olive Oil",
+    "taName": "ஆலிவ் எண்ணெய்",
+    "aliases": [
+      "jaitun tel"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🫒"
+  },
+  {
+    "id": "sesame_oil",
+    "name": "Gingelly / Sesame Oil",
+    "taName": "நல்லெண்ணெய்",
+    "aliases": [
+      "nallennai",
+      "til oil"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🫙"
+  },
+  {
+    "id": "groundnut_oil",
+    "name": "Groundnut Oil",
+    "taName": "கடலை எண்ணெய்",
+    "aliases": [
+      "kadalai ennai"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥜"
+  },
+  {
+    "id": "cocoa_powder",
+    "name": "Cocoa Powder",
+    "taName": "கோகோ பவுடர்",
+    "aliases": [
+      "unsweetened cocoa"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍫"
+  },
+  {
+    "id": "dark_chocolate",
+    "name": "Dark Chocolate",
+    "taName": "டார்க் சாக்லேட்",
+    "aliases": [
+      "baking chocolate"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍫"
+  },
+  {
+    "id": "coffee_powder",
+    "name": "Filter Coffee / Instant Coffee",
+    "taName": "காபி தூள்",
+    "aliases": [
+      "kaapi thool"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "☕"
+  },
+  {
+    "id": "tea_leaves",
+    "name": "Tea Leaves (Chai Patti)",
+    "taName": "தேயிலை",
+    "aliases": [
+      "theyilai",
+      "chai patti"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍵"
+  },
+  {
+    "id": "baking_powder",
+    "name": "Baking Powder",
+    "taName": "பேக்கிங் பவுடர்",
+    "aliases": [
+      "leavener"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🧁"
+  },
+  {
+    "id": "baking_soda",
+    "name": "Baking Soda",
+    "taName": "சமையல் சோடா",
+    "aliases": [
+      "eating soda"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🧁"
+  },
+  {
+    "id": "vanilla_extract",
+    "name": "Vanilla Essence",
+    "taName": "வெண்ணிலா எசென்ஸ்",
+    "aliases": [
+      "vanilla"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍨"
+  },
+  {
+    "id": "desiccated_coconut",
+    "name": "Desiccated Coconut",
+    "taName": "உலர் தேங்காய் துருவல்",
+    "aliases": [
+      "dry coconut",
+      "kopra"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥥"
+  },
+  {
+    "id": "tamarind_concentrate",
+    "name": "Thick Tamarind Concentrate",
+    "taName": "புளி பேஸ்ட்",
+    "aliases": [
+      "pulikachal base"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🫙"
+  },
+  {
+    "id": "pickle_masala",
+    "name": "Mango Pickle / Achar",
+    "taName": "ஊறுகாய்",
+    "aliases": [
+      "oorugai",
+      "achar"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥭"
+  },
+  {
+    "id": "papad",
+    "name": "Papad (Appalam)",
+    "taName": "அப்பளம்",
+    "aliases": [
+      "appalam",
+      "pappadam"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🫓"
+  },
+  {
+    "id": "sev",
+    "name": "Besan Sev",
+    "taName": "ஓமப்பொடி / சேவ்",
+    "aliases": [
+      "omapodi",
+      "nylon sev"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥨"
+  },
+  {
+    "id": "boondi",
+    "name": "Plain Boondi",
+    "taName": "பூந்தி",
+    "aliases": [
+      "kara boondi"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🟡"
+  },
+  {
+    "id": "puffed_rice",
+    "name": "Puffed Rice (Murmura)",
+    "taName": "பொரி",
+    "aliases": [
+      "pori",
+      "murmura"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍚"
+  },
+  {
+    "id": "roasted_gram",
+    "name": "Roasted Gram (Pottukadalai)",
+    "taName": "பொட்டுக்கடலை",
+    "aliases": [
+      "pottukadalai",
+      "dalia gram"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🟡"
+  },
+  {
+    "id": "dry_fruit_mix",
+    "name": "Mixed Dry Fruits",
+    "taName": "உலர் பழங்கள்",
+    "aliases": [
+      "trail mix"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍇"
+  },
+  {
+    "id": "peanut_butter",
+    "name": "Peanut Butter",
+    "taName": "பீநட் பட்டர்",
+    "aliases": [
+      "nut butter"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥜"
+  },
+  {
+    "id": "mayonnaise",
+    "name": "Mayonnaise",
+    "taName": "மயோனைஸ்",
+    "aliases": [
+      "veg mayo"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥣"
+  },
+  {
+    "id": "mustard_paste",
+    "name": "Mustard Sauce / Kasundi",
+    "taName": "கடுகு சாஸ்",
+    "aliases": [
+      "kasundi"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🟡"
+  },
+  {
+    "id": "coconut_water",
+    "name": "Tender Coconut Water",
+    "taName": "இளநீர்",
+    "aliases": [
+      "ilaneer",
+      "nariyal pani"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥥"
+  },
+  {
+    "id": "rose_syrup",
+    "name": "Rose Milk Syrup",
+    "taName": "ரோஸ் சிரப்",
+    "aliases": [
+      "rooh afza"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🌹"
+  },
+  {
+    "id": "nannari",
+    "name": "Nannari Root Syrup",
+    "taName": "நன்னாரி சர்பத்",
+    "aliases": [
+      "sarsaparilla"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥤"
   }
 ]

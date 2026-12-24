@@ -1,16 +1,20 @@
 import React, { useEffect, useState } from 'react';
-import { NavLink } from 'react-router-dom';
-import { MotionConfig } from 'framer-motion';
+import { NavLink, useNavigate } from 'react-router-dom';
+import { motion, MotionConfig } from 'framer-motion';
 import {
   ChefHat,
   Heart,
+  Home,
   Languages,
   Moon,
   Search,
+  Settings,
+  ShoppingCart,
   Sun,
   Volume2,
   VolumeX,
   WifiOff,
+  X,
 } from 'lucide-react';
 import { t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
@@ -21,6 +25,9 @@ interface LayoutProps {
   darkMode: boolean;
   soundMuted: boolean;
   soundVolume: number;
+  cartCount: number;
+  cartBounceKey: number;
+  onOpenCart: () => void;
   onToggleLanguage: () => void;
   onToggleDarkMode: () => void;
   onToggleMute: () => void;
@@ -33,6 +40,9 @@ export const Layout: React.FC<LayoutProps> = ({
   darkMode,
   soundMuted,
   soundVolume,
+  cartCount,
+  cartBounceKey,
+  onOpenCart,
   onToggleLanguage,
   onToggleDarkMode,
   onToggleMute,
@@ -40,6 +50,8 @@ export const Layout: React.FC<LayoutProps> = ({
   children,
 }) => {
   const labels = t(language);
+  const navigate = useNavigate();
+  const [settingsOpen, setSettingsOpen] = useState(false);
   const [online, setOnline] = useState(() =>
     typeof navigator !== 'undefined' ? navigator.onLine : true,
   );
@@ -55,18 +67,27 @@ export const Layout: React.FC<LayoutProps> = ({
     };
   }, []);
 
+  const focusSearch = () => {
+    soundEngine.play('tick');
+    navigate('/');
+    window.setTimeout(() => {
+      const el = document.querySelector('[data-testid="ingredient-search-input"]') as HTMLInputElement | null;
+      el?.focus();
+    }, 60);
+  };
+
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 pb-20 sm:pb-0">
-        <header className="sticky top-0 z-30 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur">
-          <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-2">
+      <div className="min-h-screen flex flex-col text-slate-900 dark:text-slate-100 pb-20 sm:pb-0">
+        <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/85 backdrop-blur-md">
+          <div className="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-2">
             <div className="flex items-center gap-4">
               <NavLink
                 to="/"
                 onClick={() => soundEngine.play('tick')}
-                className="flex items-center gap-2 font-bold text-base pressable rounded-lg px-1"
+                className="flex items-center gap-2 font-extrabold text-base pressable rounded-lg px-1"
               >
-                <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-600 text-white">
+                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-slate-950 shadow-sm">
                   <ChefHat className="w-4 h-4" />
                 </span>
                 <span>{labels.appName}</span>
@@ -78,9 +99,9 @@ export const Layout: React.FC<LayoutProps> = ({
                   end
                   onClick={() => soundEngine.play('tick')}
                   className={({ isActive }) =>
-                    `px-3 py-1.5 rounded-lg text-sm font-medium pressable ${
+                    `px-3 py-1.5 rounded-lg text-sm font-semibold pressable ${
                       isActive
-                        ? 'bg-emerald-600 text-white'
+                        ? 'bg-amber-500 text-slate-950'
                         : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
                     }`
                   }
@@ -91,9 +112,9 @@ export const Layout: React.FC<LayoutProps> = ({
                   to="/pantry"
                   onClick={() => soundEngine.play('tick')}
                   className={({ isActive }) =>
-                    `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium pressable ${
+                    `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold pressable ${
                       isActive
-                        ? 'bg-emerald-600 text-white'
+                        ? 'bg-amber-500 text-slate-950'
                         : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
                     }`
                   }
@@ -104,10 +125,10 @@ export const Layout: React.FC<LayoutProps> = ({
               </nav>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2">
               {!online && (
                 <span
-                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-200"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300"
                   role="status"
                   data-testid="offline-indicator"
                 >
@@ -116,19 +137,28 @@ export const Layout: React.FC<LayoutProps> = ({
                 </span>
               )}
 
-              <div className="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/70">
+              <button
+                type="button"
+                onClick={focusSearch}
+                aria-label="Jump to ingredient search"
+                className="hidden md:inline-flex p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+              >
+                <Search className="w-4 h-4" />
+              </button>
+
+              <div className="hidden sm:inline-flex items-center gap-1.5 px-2 py-1 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/80">
                 <button
                   type="button"
                   onClick={onToggleMute}
                   aria-label={soundMuted ? 'Unmute sound effects' : 'Mute sound effects'}
                   aria-pressed={soundMuted}
-                  className="p-1.5 rounded hover:bg-slate-200 dark:hover:bg-slate-700 pressable"
+                  className="p-1.5 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-800 pressable"
                   data-testid="sound-mute-btn"
                 >
                   {soundMuted ? (
                     <VolumeX className="w-4 h-4 text-rose-400" />
                   ) : (
-                    <Volume2 className="w-4 h-4 text-emerald-400" />
+                    <Volume2 className="w-4 h-4 text-amber-400" />
                   )}
                 </button>
                 <input
@@ -139,7 +169,7 @@ export const Layout: React.FC<LayoutProps> = ({
                   value={soundMuted ? 0 : soundVolume}
                   onChange={(e) => onChangeVolume(Number(e.target.value))}
                   aria-label="Sound volume"
-                  className="w-12 sm:w-20 accent-emerald-500 cursor-pointer"
+                  className="w-16 accent-amber-500 cursor-pointer"
                   data-testid="sound-volume-slider"
                 />
               </div>
@@ -150,7 +180,7 @@ export const Layout: React.FC<LayoutProps> = ({
                   soundEngine.play('tick');
                   onToggleLanguage();
                 }}
-                className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+                className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
                 aria-label="Toggle language"
                 data-testid="lang-toggle"
               >
@@ -164,53 +194,171 @@ export const Layout: React.FC<LayoutProps> = ({
                   soundEngine.play('tick');
                   onToggleDarkMode();
                 }}
-                className="p-2.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+                className="hidden sm:inline-flex p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
                 aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
                 data-testid="dark-mode-toggle"
               >
                 {darkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
               </button>
+
+              {/* Sticky Top-Right Shopping Cart Button */}
+              <motion.button
+                key={cartBounceKey}
+                type="button"
+                onClick={() => {
+                  soundEngine.play('tick');
+                  onOpenCart();
+                }}
+                animate={cartBounceKey > 0 ? { scale: [1, 1.18, 0.96, 1] } : undefined}
+                transition={{ duration: 0.28 }}
+                aria-label={`Open shopping list (${cartCount} items)`}
+                className="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs pressable min-h-[40px]"
+                data-testid="header-cart-btn"
+              >
+                <ShoppingCart className="w-4 h-4" />
+                <motion.span
+                  key={`badge-${cartCount}`}
+                  initial={{ scale: 0.7 }}
+                  animate={{ scale: 1 }}
+                  transition={{ duration: 0.18 }}
+                  data-testid="header-cart-badge"
+                >
+                  {cartCount}
+                </motion.span>
+              </motion.button>
             </div>
           </div>
         </header>
 
-        <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-5">{children}</main>
+        <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-5">{children}</main>
 
-        {/* Thumb-friendly bottom navigation for small phones */}
+        {/* Thumb-friendly bottom navigation for small phones: Home, Favourites, Shopping, Settings */}
         <nav
           aria-label="Mobile bottom navigation"
-          className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur px-4 py-2 flex gap-3"
+          className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-2 py-1.5 grid grid-cols-4 gap-1"
         >
           <NavLink
             to="/"
             end
             onClick={() => soundEngine.play('tick')}
             className={({ isActive }) =>
-              `flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold pressable ${
-                isActive
-                  ? 'bg-emerald-600 text-white'
-                  : 'text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800'
+              `flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold min-h-[44px] ${
+                isActive ? 'text-amber-500' : 'text-slate-500 dark:text-slate-400'
               }`
             }
           >
-            <Search className="w-4 h-4" />
-            <span>{labels.navHome}</span>
+            <Home className="w-4 h-4 mb-0.5" />
+            <span>Home</span>
           </NavLink>
+
           <NavLink
             to="/pantry"
             onClick={() => soundEngine.play('tick')}
             className={({ isActive }) =>
-              `flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold pressable ${
-                isActive
-                  ? 'bg-emerald-600 text-white'
-                  : 'text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800'
+              `flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold min-h-[44px] ${
+                isActive ? 'text-amber-500' : 'text-slate-500 dark:text-slate-400'
               }`
             }
           >
-            <Heart className="w-4 h-4" />
-            <span>{labels.navPantry}</span>
+            <Heart className="w-4 h-4 mb-0.5" />
+            <span>Favourites</span>
           </NavLink>
+
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.play('tick');
+              onOpenCart();
+            }}
+            className="flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold text-slate-500 dark:text-slate-400 min-h-[44px]"
+          >
+            <ShoppingCart className="w-4 h-4 mb-0.5" />
+            <span>Shopping ({cartCount})</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.play('tick');
+              setSettingsOpen(true);
+            }}
+            className="flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold text-slate-500 dark:text-slate-400 min-h-[44px]"
+          >
+            <Settings className="w-4 h-4 mb-0.5" />
+            <span>Settings</span>
+          </button>
         </nav>
+
+        {/* Mobile Settings Sheet */}
+        {settingsOpen && (
+          <div
+            className="fixed inset-0 z-50 bg-black/60 flex items-end sm:items-center justify-center p-4"
+            onClick={(e) => {
+              if (e.target === e.currentTarget) setSettingsOpen(false);
+            }}
+          >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-label="App Settings"
+              className="w-full max-w-sm rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 space-y-4"
+            >
+              <div className="flex items-center justify-between">
+                <h2 className="font-bold text-base">Settings</h2>
+                <button
+                  type="button"
+                  onClick={() => setSettingsOpen(false)}
+                  aria-label="Close settings"
+                  className="p-2 rounded-lg"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-sm font-medium">Theme</span>
+                <button
+                  type="button"
+                  onClick={onToggleDarkMode}
+                  className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold"
+                >
+                  {darkMode ? 'Dark Mode' : 'Light Mode'}
+                </button>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-sm font-medium">Language</span>
+                <button
+                  type="button"
+                  onClick={onToggleLanguage}
+                  className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold"
+                >
+                  {language === 'en' ? 'English' : 'தமிழ்'}
+                </button>
+              </div>
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-sm font-medium">Sound</span>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={onToggleMute}
+                    className="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold"
+                  >
+                    {soundMuted ? 'Muted' : 'On'}
+                  </button>
+                  <input
+                    type="range"
+                    min={0}
+                    max={1}
+                    step={0.05}
+                    value={soundMuted ? 0 : soundVolume}
+                    onChange={(e) => onChangeVolume(Number(e.target.value))}
+                    aria-label="Mobile sound volume"
+                    className="w-24 accent-amber-500"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </MotionConfig>
   );

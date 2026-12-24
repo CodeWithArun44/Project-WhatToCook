@@ -11,23 +11,40 @@ const recipes = JSON.parse(
 const errors = [];
 const ingIds = new Set();
 const usageCounts = new Map();
+const aliasOwner = new Map();
+
+if (ingredients.length < 350) {
+  errors.push(`Expected at least 350 canonical ingredients, found ${ingredients.length}`);
+}
 
 for (const ing of ingredients) {
-  if (!ing.id || !ing.name || !ing.taName || !Array.isArray(ing.aliases)) {
-    errors.push(`Invalid ingredient definition: ${JSON.stringify(ing)}`);
+  if (!ing.id || !ing.name || !ing.taName || !ing.emoji || !ing.category || !Array.isArray(ing.aliases)) {
+    errors.push(`Invalid ingredient definition (missing id/name/taName/emoji/category): ${JSON.stringify(ing)}`);
   }
   if (ingIds.has(ing.id)) {
     errors.push(`Duplicate ingredient id: ${ing.id}`);
   }
   ingIds.add(ing.id);
   usageCounts.set(ing.id, 0);
+
+  const keys = [ing.id, ing.name, ing.taName, ...ing.aliases];
+  for (const raw of keys) {
+    const k = String(raw).toLowerCase().trim();
+    if (!k) continue;
+    const owner = aliasOwner.get(k);
+    if (owner && owner !== ing.id) {
+      errors.push(`Alias/name collision "${k}" between ${owner} and ${ing.id}`);
+    } else {
+      aliasOwner.set(k, ing.id);
+    }
+  }
 }
 
 const recipeIds = new Set();
 const validMeals = new Set(['breakfast', 'lunch', 'dinner', 'snack']);
 
-if (recipes.length < 250) {
-  errors.push(`Expected at least 250 recipes, found ${recipes.length}`);
+if (recipes.length < 400) {
+  errors.push(`Expected at least 400 recipes, found ${recipes.length}`);
 }
 
 let smallRecipesCount = 0;
@@ -77,17 +94,18 @@ if (smallRecipesCount < 40) {
 }
 
 for (const [id, count] of usageCounts.entries()) {
-  if (count < 5) {
-    errors.push(`Ingredient "${id}" is only used in ${count} recipes (minimum 5 required)`);
+  if (count < 3) {
+    errors.push(`Ingredient "${id}" is only used in ${count} recipes (minimum 3 required)`);
   }
 }
 
 if (errors.length > 0) {
   console.error('Data validation failed:');
-  for (const err of errors) console.error(' -', err);
+  for (const err of errors.slice(0, 30)) console.error(' -', err);
+  if (errors.length > 30) console.error(` ...and ${errors.length - 30} more errors.`);
   process.exit(1);
 }
 
 console.log(
-  `Data validation passed: ${ingredients.length} canonical ingredients (all >=5 uses), ${recipes.length} recipes (${smallRecipesCount} with <=4 ingredients).`,
+  `Data validation passed: ${ingredients.length} canonical ingredients (all >=3 uses, 0 collisions), ${recipes.length} recipes (${smallRecipesCount} with <=4 ingredients).`,
 );

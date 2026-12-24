@@ -6,6 +6,7 @@ import {
 } from '../lib/matching';
 import { parseIngredientInput } from '../lib/ingredientInput';
 import { scaleQuantity } from '../lib/scale';
+import { DEFAULT_PERSISTED_STATE, loadPersistedState, savePersistedState } from '../lib/storage';
 import type { IngredientDef, Recipe } from '../types';
 
 const INGREDIENTS: IngredientDef[] = [
@@ -210,5 +211,23 @@ describe('Enter key ingredient input parser', () => {
   it('signals scroll to results when Enter is pressed on empty input', () => {
     const parsed = parseIngredientInput('   ', ['onion'], INGREDIENTS);
     expect(parsed.shouldScrollToResults).toBe(true);
+  });
+});
+
+describe('shopping list persistence', () => {
+  it('saves and loads shopping list items with quantities', () => {
+    const store = new Map<string, string>();
+    (globalThis as unknown as { window: unknown }).window = {
+      localStorage: {
+        getItem: (k: string) => store.get(k) ?? null,
+        setItem: (k: string, v: string) => store.set(k, v),
+      },
+    };
+    savePersistedState({
+      ...DEFAULT_PERSISTED_STATE,
+      shoppingList: [{ id: 'onion', qty: '2 medium', checked: false }],
+    });
+    const loaded = loadPersistedState();
+    expect(loaded.shoppingList).toEqual([{ id: 'onion', qty: '2 medium', checked: false }]);
   });
 });

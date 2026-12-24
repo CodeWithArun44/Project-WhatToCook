@@ -4,14 +4,14 @@ An offline-first, installable web app (PWA) where you select the ingredients you
 
 ## The Problem
 
-Most recipe sites force you to browse dozens of dishes only to discover you are missing a key ingredient, or fail to recognize regional ingredient names (like *vengayam* for onion or *thayir* for curd). WhatToCook matches your actual kitchen inventory against **287 everyday home-style recipes** (South/North Indian, street food, dals, millet meals, 10-minute dishes, sweets, and simple international meals), ranks dishes using ingredients that will spoil soon, and keeps working offline even in a kitchen with poor signal.
+Most recipe sites force you to browse dozens of dishes only to discover you are missing a key ingredient, or fail to recognize regional ingredient names (like *vengayam* for onion or *thayir* for curd). WhatToCook matches your actual kitchen inventory against **1,133 everyday home-style recipes** across **366 canonical ingredients** (South/North Indian, street food, dals, millet meals, 10-minute dishes, sweets, non-veg, and simple international meals), ranks dishes using ingredients that will spoil soon, and keeps working offline even in a kitchen with poor signal.
 
 ## Features
 
-1. **Enter-Key Ingredient Flow with Aliases & Category Chips**: Type one or comma-separated ingredients (`onion, tomato, rice` or Tamil aliases like `vengayam`) and press **Enter**, or tap popular chips grouped by Vegetables, Grains, Dairy, Protein, and Spices.
+1. **Keyboard-Accessible Combobox & Category Tabs**: `role="combobox"` search with `ArrowUp`/`ArrowDown` (or `W`/`S` in list mode), `Home`/`End`, `Escape`, comma-separated Enter input, Tamil/Hindi aliases, and category tabs (`Vegetables`, `Non-Veg`, `Spices`, `Grains & Pulses`, `Dairy`, `Other`).
 2. **Smart Non-Staple Matching**: Staples (`Salt`, `Water`, `Cooking Oil`) never count toward qualifying a recipe—a dish only appears if its main ingredient and at least 2 non-staple ingredients (or all if fewer) are in your pantry.
 3. **Instant Results, Progress Rings & "Surprise Me"**: Live **Available now** and **Possible with 1-2 more items** sections with `"you have X/Y"` progress rings, **"Show more"** pagination, a sticky summary bar, and a **"Surprise me"** picker.
-4. **How to Cook Preview & Shopping List**: Expand steps inline on any card, or open the full recipe for scaled quantities, step times, a chef tip, and one-tap **+ Shopping list** for missing items.
+4. **Shopping List Drawer & Fly-to-Cart Animation**: Sticky top-right cart icon with live badge, category-grouped drawer (bottom sheet on mobile), quantity editing, "I bought it" move-to-pantry, Copy list, Clear all + Undo toast, and animated fly-to-cart arc (`prefers-reduced-motion` aware).
 5. **Collapsible Filters & Use It Soon Ranking**: Filter by Veg / Non-Veg, Meal type, Max time, and Allergens (shown as removable chips), plus **Use it soon** priority ranking.
 6. **Substitution Hints**: Helpful swaps (e.g., whisked curd instead of buttermilk) shown as tips—never counted as exact matches.
 7. **Cooking Mode with Wake Lock & Timer Sound**: One step at a time with large text, progress bar, built-in countdown timer with completion chime, Wake Lock API to keep the screen awake, and a last-step celebration.

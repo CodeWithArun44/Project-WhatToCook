@@ -1,4 +1,4 @@
-import type { Language } from '../types';
+import type { Language, ShoppingItem } from '../types';
 
 const STORAGE_KEY = 'whattocook-state-v1';
 
@@ -7,7 +7,7 @@ export interface PersistedState {
   useItSoonIds: string[];
   includeStaples: boolean;
   favouriteIds: string[];
-  shoppingListIds: string[];
+  shoppingList: ShoppingItem[];
   language: Language;
   darkMode: boolean;
   soundMuted: boolean;
@@ -19,7 +19,7 @@ export const DEFAULT_PERSISTED_STATE: PersistedState = {
   useItSoonIds: [],
   includeStaples: true,
   favouriteIds: [],
-  shoppingListIds: [],
+  shoppingList: [],
   language: 'en',
   darkMode: true,
   soundMuted: false,
@@ -30,16 +30,31 @@ export function loadPersistedState(): PersistedState {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_PERSISTED_STATE;
-    const parsed = JSON.parse(raw) as Partial<PersistedState>;
+    const parsed = JSON.parse(raw) as Partial<PersistedState> & {
+      shoppingListIds?: string[];
+    };
+
+    let shoppingList: ShoppingItem[] = [];
+    if (Array.isArray(parsed.shoppingList)) {
+      shoppingList = parsed.shoppingList.filter(
+        (item): item is ShoppingItem =>
+          Boolean(item && typeof item.id === 'string'),
+      );
+    } else if (Array.isArray(parsed.shoppingListIds)) {
+      shoppingList = parsed.shoppingListIds.map((id) => ({
+        id,
+        qty: '1',
+        checked: false,
+      }));
+    }
+
     return {
       pantryIds: Array.isArray(parsed.pantryIds) ? parsed.pantryIds : [],
       useItSoonIds: Array.isArray(parsed.useItSoonIds) ? parsed.useItSoonIds : [],
       includeStaples:
         typeof parsed.includeStaples === 'boolean' ? parsed.includeStaples : true,
       favouriteIds: Array.isArray(parsed.favouriteIds) ? parsed.favouriteIds : [],
-      shoppingListIds: Array.isArray(parsed.shoppingListIds)
-        ? parsed.shoppingListIds
-        : [],
+      shoppingList,
       language: parsed.language === 'ta' ? 'ta' : 'en',
       darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : true,
       soundMuted: typeof parsed.soundMuted === 'boolean' ? parsed.soundMuted : false,

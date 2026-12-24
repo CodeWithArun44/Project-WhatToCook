@@ -1,9 +1,9 @@
 import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Clock, Heart, Trash2, X } from 'lucide-react';
+import { Clock, Heart, ShoppingBag, Trash2, X } from 'lucide-react';
 import { getIngredientName, getMealLabel, getRecipeName, t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
-import type { IngredientDef, Language, Recipe } from '../types';
+import type { IngredientDef, Language, Recipe, ShoppingItem } from '../types';
 
 interface PantryPageProps {
   recipes: Recipe[];
@@ -11,15 +11,13 @@ interface PantryPageProps {
   pantryIds: string[];
   useItSoonIds: string[];
   favouriteIds: string[];
-  shoppingListIds: string[];
+  shoppingList: ShoppingItem[];
   language: Language;
   onRemoveIngredient: (id: string) => void;
   onToggleUseItSoon: (id: string) => void;
   onClearPantry: () => void;
   onToggleFavourite: (id: string) => void;
-  onMoveShoppingToPantry: (id: string) => void;
-  onRemoveShoppingItem: (id: string) => void;
-  onClearShoppingList: () => void;
+  onOpenCart: () => void;
 }
 
 export const PantryPage: React.FC<PantryPageProps> = ({
@@ -28,15 +26,13 @@ export const PantryPage: React.FC<PantryPageProps> = ({
   pantryIds,
   useItSoonIds,
   favouriteIds,
-  shoppingListIds,
+  shoppingList,
   language,
   onRemoveIngredient,
   onToggleUseItSoon,
   onClearPantry,
   onToggleFavourite,
-  onMoveShoppingToPantry,
-  onRemoveShoppingItem,
-  onClearShoppingList,
+  onOpenCart,
 }) => {
   const labels = t(language);
   const ingMap = useMemo(
@@ -51,22 +47,32 @@ export const PantryPage: React.FC<PantryPageProps> = ({
 
   return (
     <div className="space-y-8">
-      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
+      <section className="glass-panel rounded-2xl p-5 space-y-4">
         <div className="flex items-center justify-between gap-2">
           <h1 className="text-xl font-bold">{labels.myPantry}</h1>
-          {pantryIds.length > 0 && (
+          <div className="flex items-center gap-2">
             <button
               type="button"
-              onClick={() => {
-                soundEngine.play('tick');
-                onClearPantry();
-              }}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-200 dark:border-rose-800 text-rose-600 dark:text-rose-400 text-xs font-semibold hover:bg-rose-50 dark:hover:bg-rose-950 pressable"
+              onClick={onOpenCart}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 text-xs font-bold pressable"
             >
-              <Trash2 className="w-3.5 h-3.5" />
-              {labels.clearPantry}
+              <ShoppingBag className="w-3.5 h-3.5" />
+              {labels.shoppingList} ({shoppingList.length})
             </button>
-          )}
+            {pantryIds.length > 0 && (
+              <button
+                type="button"
+                onClick={() => {
+                  soundEngine.play('tick');
+                  onClearPantry();
+                }}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-500/40 text-rose-400 text-xs font-semibold pressable"
+              >
+                <Trash2 className="w-3.5 h-3.5" />
+                {labels.clearPantry}
+              </button>
+            )}
+          </div>
         </div>
 
         {pantryIds.length === 0 ? (
@@ -108,62 +114,6 @@ export const PantryPage: React.FC<PantryPageProps> = ({
         )}
       </section>
 
-      <section
-        className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4"
-        data-testid="shopping-list-section"
-      >
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="text-xl font-bold">{labels.shoppingList}</h2>
-          {shoppingListIds.length > 0 && (
-            <button
-              type="button"
-              onClick={onClearShoppingList}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-rose-200 dark:border-rose-800 text-rose-600 dark:text-rose-400 text-xs font-semibold pressable"
-            >
-              <Trash2 className="w-3.5 h-3.5" />
-              {labels.clearShopping}
-            </button>
-          )}
-        </div>
-
-        {shoppingListIds.length === 0 ? (
-          <p className="text-sm text-slate-500">{labels.noShopping}</p>
-        ) : (
-          <ul className="divide-y divide-slate-100 dark:divide-slate-800 text-sm">
-            {shoppingListIds.map((id) => {
-              const ing = ingMap.get(id);
-              if (!ing) return null;
-              return (
-                <li key={id} className="py-2 flex items-center justify-between gap-2">
-                  <span className="font-medium">{getIngredientName(ing, language)}</span>
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        soundEngine.play('pop');
-                        onMoveShoppingToPantry(id);
-                      }}
-                      className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-lg bg-emerald-600 text-white pressable"
-                    >
-                      <Check className="w-3.5 h-3.5" />
-                      {labels.moveToPantry}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => onRemoveShoppingItem(id)}
-                      aria-label={`Remove ${ing.name} from shopping list`}
-                      className="p-1 text-slate-400 hover:text-rose-500"
-                    >
-                      <X className="w-4 h-4" />
-                    </button>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-
       <section className="space-y-3" data-testid="favourites-section">
         <h2 className="text-xl font-bold">{labels.favourites}</h2>
         {favRecipes.length === 0 ? (
@@ -173,12 +123,12 @@ export const PantryPage: React.FC<PantryPageProps> = ({
             {favRecipes.map((recipe) => (
               <article
                 key={recipe.id}
-                className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 flex items-start justify-between gap-2"
+                className="glass-panel rounded-xl p-4 flex items-start justify-between gap-2"
               >
                 <div>
                   <Link
                     to={`/recipe/${recipe.id}`}
-                    className="font-bold text-base hover:text-emerald-600"
+                    className="font-bold text-base hover:text-amber-500"
                   >
                     {getRecipeName(recipe, language)}
                   </Link>

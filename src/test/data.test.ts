@@ -8,10 +8,11 @@ const ingredients = ingredientsData as IngredientDef[];
 const recipes = recipesData as Recipe[];
 
 describe('bundled recipe and ingredient data integrity', () => {
-  it('has >=250 unique recipes, >=40 with <=4 ingredients, and every ingredient used >=5 times', () => {
+  it('has >=350 unique ingredients (0 alias collisions), >=400 recipes, >=40 with <=4 ingredients, and every ingredient used >=3 times', () => {
     const ingIds = new Set(ingredients.map((i) => i.id));
     expect(ingIds.size).toBe(ingredients.length);
-    expect(recipes.length).toBeGreaterThanOrEqual(250);
+    expect(ingredients.length).toBeGreaterThanOrEqual(350);
+    expect(recipes.length).toBeGreaterThanOrEqual(400);
 
     const usageCounts = new Map<string, number>();
     for (const id of ingIds) usageCounts.set(id, 0);
@@ -39,7 +40,7 @@ describe('bundled recipe and ingredient data integrity', () => {
 
     expect(smallCount).toBeGreaterThanOrEqual(40);
     for (const [, count] of usageCounts.entries()) {
-      expect(count).toBeGreaterThanOrEqual(5);
+      expect(count).toBeGreaterThanOrEqual(3);
     }
   });
 

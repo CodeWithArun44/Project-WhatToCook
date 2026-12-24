@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ChevronDown, Clock, Heart, Sparkles } from 'lucide-react';
+import { Check, ChevronDown, Clock, Heart, Plus, Sparkles } from 'lucide-react';
 import { getIngredientName, getMealLabel, getRecipeName, t } from '../lib/i18n';
+import { launchFlyToCart } from '../lib/flyToCart';
 import { soundEngine } from '../lib/sound';
 import type { IngredientDef, Language, MatchResult, MealType } from '../types';
 
@@ -17,7 +18,7 @@ const DISH_VISUALS: Record<MealType, { emoji: string; gradient: string }> = {
   },
   dinner: {
     emoji: '🍲',
-    gradient: 'from-indigo-500/20 to-emerald-500/10',
+    gradient: 'from-amber-500/15 to-indigo-500/15',
   },
   snack: {
     emoji: '🥟',
@@ -30,8 +31,11 @@ interface RecipeCardProps {
   index?: number;
   ingredientMap: Map<string, IngredientDef>;
   isFavourite: boolean;
+  shoppingSet: Set<string>;
   language: Language;
   onToggleFavourite: (id: string) => void;
+  onAddToShoppingList: (id: string, qty?: string) => void;
+  onCartLand: () => void;
 }
 
 export const RecipeCard: React.FC<RecipeCardProps> = ({
@@ -39,8 +43,11 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
   index = 0,
   ingredientMap,
   isFavourite,
+  shoppingSet,
   language,
   onToggleFavourite,
+  onAddToShoppingList,
+  onCartLand,
 }) => {
   const labels = t(language);
   const [previewOpen, setPreviewOpen] = useState(false);
@@ -54,6 +61,14 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
   } = result;
 
   const visual = DISH_VISUALS[recipe.mealType];
+  const hasEgg = recipe.ingredients.some((i) => i.id.includes('egg'));
+  const dietLabel = recipe.isVeg ? 'Veg' : hasEgg ? 'Egg' : 'Non-Veg';
+  const dietDot = recipe.isVeg
+    ? 'bg-emerald-500'
+    : hasEgg
+      ? 'bg-amber-400'
+      : 'bg-rose-500';
+
   const ratio =
     totalNonStapleCount > 0 ? matchedNonStapleCount / totalNonStapleCount : 1;
   const radius = 14;
@@ -66,31 +81,25 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
       initial={{ opacity: 0, scale: 0.95 }}
       animate={{ opacity: 1, scale: 1 }}
       exit={{ opacity: 0, scale: 0.95 }}
+      whileHover={{ y: -2 }}
       transition={{ duration: 0.2, delay: Math.min(index * 0.02, 0.16) }}
-      className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden flex flex-col justify-between hover:border-emerald-500/60 transition-colors"
+      className="glass-panel rounded-2xl overflow-hidden flex flex-col justify-between hover:border-amber-500/50 transition-colors"
       data-testid={`recipe-card-${recipe.id}`}
     >
-      {/* Dish gradient banner */}
       <div
-        className={`bg-gradient-to-r ${visual.gradient} px-4 py-3 flex items-center justify-between border-b border-slate-200/50 dark:border-slate-800`}
+        className={`bg-gradient-to-r ${visual.gradient} px-4 py-3 flex items-center justify-between border-b border-slate-200/40 dark:border-slate-800/80`}
       >
         <div className="flex items-center gap-2">
           <span className="text-xl" aria-hidden="true">
             {visual.emoji}
           </span>
           <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200">
-            <span
-              className={`inline-block w-2.5 h-2.5 rounded-full ${
-                recipe.isVeg ? 'bg-emerald-500' : 'bg-rose-500'
-              }`}
-              title={recipe.isVeg ? labels.vegOnly : labels.nonVegOnly}
-            />
+            <span className={`inline-block w-2.5 h-2.5 rounded-full ${dietDot}`} title={dietLabel} />
             {getMealLabel(recipe.mealType, language)}
           </span>
         </div>
 
         <div className="flex items-center gap-2">
-          {/* Progress ring: "you have X/Y" */}
           <div
             className="inline-flex items-center gap-1.5"
             title={`${labels.youHave} ${matchedNonStapleCount}/${totalNonStapleCount}`}
@@ -117,7 +126,7 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
                 initial={{ strokeDashoffset: circumference }}
                 animate={{ strokeDashoffset: dashOffset }}
                 transition={{ duration: 0.35 }}
-                className="text-emerald-500"
+                className="text-amber-500"
               />
             </svg>
             <span className="text-[11px] font-bold">
@@ -135,7 +144,7 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
             transition={{ duration: 0.22 }}
             aria-label={isFavourite ? 'Remove from favourites' : 'Add to favourites'}
             aria-pressed={isFavourite}
-            className={`p-1.5 rounded-lg pressable ${
+            className={`p-2 rounded-lg pressable ${
               isFavourite
                 ? 'text-rose-500'
                 : 'text-slate-400 hover:text-rose-500'
@@ -152,7 +161,7 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
           <Link
             to={`/recipe/${recipe.id}`}
             onClick={() => soundEngine.play('tick')}
-            className="block font-bold text-base leading-snug hover:text-emerald-600 dark:hover:text-emerald-400"
+            className="block font-bold text-base leading-snug hover:text-amber-500 transition-colors"
           >
             <motion.span layoutId={`recipe-title-${recipe.id}`}>
               {getRecipeName(recipe, language)}
@@ -165,7 +174,7 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
               {recipe.timeMin} {labels.mins}
             </span>
             {usesSpoilingCount > 0 && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-amber-500/20 text-amber-300">
                 <Sparkles className="w-3 h-3" />
                 {labels.usesExpiring}
               </span>
@@ -173,15 +182,39 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
           </div>
 
           {missingIds.length > 0 && (
-            <p className="text-xs text-slate-600 dark:text-slate-300">
-              <strong className="text-rose-600 dark:text-rose-400">{labels.missingLabel} </strong>
-              {missingIds
-                .map((id) => {
+            <div className="space-y-1.5">
+              <p className="text-xs font-semibold text-rose-500 dark:text-rose-400">
+                {labels.missingLabel}
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {missingIds.map((id) => {
                   const ing = ingredientMap.get(id);
-                  return ing ? getIngredientName(ing, language) : id;
-                })
-                .join(', ')}
-            </p>
+                  const inCart = shoppingSet.has(id);
+                  const recItem = recipe.ingredients.find((ri) => ri.id === id);
+                  const qtyStr = recItem ? `${recItem.qty} ${recItem.unit}` : '1';
+                  return (
+                    <button
+                      key={id}
+                      type="button"
+                      disabled={inCart}
+                      onClick={(e) => {
+                        onAddToShoppingList(id, qtyStr);
+                        launchFlyToCart(e.currentTarget, ing?.emoji ?? '🛒', onCartLand);
+                      }}
+                      className={`inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold border pressable ${
+                        inCart
+                          ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-400'
+                          : 'border-slate-300 dark:border-slate-700 hover:border-amber-500'
+                      }`}
+                      data-testid={`card-add-shop-${recipe.id}-${id}`}
+                    >
+                      {inCart ? <Check className="w-3 h-3" /> : <Plus className="w-3 h-3" />}
+                      <span>{ing ? getIngredientName(ing, language) : id}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           )}
 
           {matchingSubstitutions.length > 0 && (
@@ -200,7 +233,7 @@ export const RecipeCard: React.FC<RecipeCardProps> = ({
               setPreviewOpen((o) => !o);
             }}
             aria-expanded={previewOpen}
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline pressable"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-amber-600 dark:text-amber-400 hover:underline pressable py-1"
             data-testid={`how-to-cook-btn-${recipe.id}`}
           >
             <span>{previewOpen ? labels.hideSteps : labels.howToCook}</span>

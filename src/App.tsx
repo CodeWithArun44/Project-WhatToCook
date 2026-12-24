@@ -6,11 +6,12 @@ import recipesData from './data/recipes.json';
 import { loadPersistedState, savePersistedState, type PersistedState } from './lib/storage';
 import { soundEngine } from './lib/sound';
 import { Layout } from './components/Layout';
+import { ShoppingDrawer } from './components/ShoppingDrawer';
 import { HomePage } from './pages/HomePage';
 import { RecipePage } from './pages/RecipePage';
 import { CookModePage } from './pages/CookModePage';
 import { PantryPage } from './pages/PantryPage';
-import type { IngredientDef, Recipe } from './types';
+import type { IngredientDef, Recipe, ShoppingItem } from './types';
 
 const ingredients = ingredientsData as IngredientDef[];
 const recipes = recipesData as Recipe[];
@@ -23,6 +24,9 @@ const AnimatedRoutes: React.FC<{
   toggleUseItSoon: (id: string) => void;
   toggleStaples: () => void;
   toggleFavourite: (id: string) => void;
+  addToShoppingList: (id: string, qty?: string) => void;
+  onCartLand: () => void;
+  onOpenCart: () => void;
 }> = ({
   state,
   setState,
@@ -31,6 +35,9 @@ const AnimatedRoutes: React.FC<{
   toggleUseItSoon,
   toggleStaples,
   toggleFavourite,
+  addToShoppingList,
+  onCartLand,
+  onOpenCart,
 }) => {
   const location = useLocation();
   return (
@@ -53,12 +60,15 @@ const AnimatedRoutes: React.FC<{
                 useItSoonIds={state.useItSoonIds}
                 includeStaples={state.includeStaples}
                 favouriteIds={state.favouriteIds}
+                shoppingList={state.shoppingList}
                 language={state.language}
                 onAddIngredients={addIngredients}
                 onRemoveIngredient={removeIngredient}
                 onToggleUseItSoon={toggleUseItSoon}
                 onToggleStaples={toggleStaples}
                 onToggleFavourite={toggleFavourite}
+                onAddToShoppingList={addToShoppingList}
+                onCartLand={onCartLand}
               />
             }
           />
@@ -71,16 +81,11 @@ const AnimatedRoutes: React.FC<{
                 pantryIds={state.pantryIds}
                 includeStaples={state.includeStaples}
                 favouriteIds={state.favouriteIds}
-                shoppingListIds={state.shoppingListIds}
+                shoppingList={state.shoppingList}
                 language={state.language}
                 onToggleFavourite={toggleFavourite}
-                onAddToShoppingList={(id) =>
-                  setState((prev) =>
-                    prev.shoppingListIds.includes(id)
-                      ? prev
-                      : { ...prev, shoppingListIds: [...prev.shoppingListIds, id] },
-                  )
-                }
+                onAddToShoppingList={addToShoppingList}
+                onCartLand={onCartLand}
               />
             }
           />
@@ -97,7 +102,7 @@ const AnimatedRoutes: React.FC<{
                 pantryIds={state.pantryIds}
                 useItSoonIds={state.useItSoonIds}
                 favouriteIds={state.favouriteIds}
-                shoppingListIds={state.shoppingListIds}
+                shoppingList={state.shoppingList}
                 language={state.language}
                 onRemoveIngredient={removeIngredient}
                 onToggleUseItSoon={toggleUseItSoon}
@@ -105,24 +110,7 @@ const AnimatedRoutes: React.FC<{
                   setState((prev) => ({ ...prev, pantryIds: [], useItSoonIds: [] }))
                 }
                 onToggleFavourite={toggleFavourite}
-                onMoveShoppingToPantry={(id) =>
-                  setState((prev) => ({
-                    ...prev,
-                    pantryIds: prev.pantryIds.includes(id)
-                      ? prev.pantryIds
-                      : [...prev.pantryIds, id],
-                    shoppingListIds: prev.shoppingListIds.filter((x) => x !== id),
-                  }))
-                }
-                onRemoveShoppingItem={(id) =>
-                  setState((prev) => ({
-                    ...prev,
-                    shoppingListIds: prev.shoppingListIds.filter((x) => x !== id),
-                  }))
-                }
-                onClearShoppingList={() =>
-                  setState((prev) => ({ ...prev, shoppingListIds: [] }))
-                }
+                onOpenCart={onOpenCart}
               />
             }
           />
@@ -134,6 +122,12 @@ const AnimatedRoutes: React.FC<{
 
 export const App: React.FC = () => {
   const [state, setState] = useState<PersistedState>(() => loadPersistedState());
+  const [cartOpen, setCartOpen] = useState(false);
+  const [cartBounceKey, setCartBounceKey] = useState(0);
+  const [toast, setToast] = useState<{
+    text: string;
+    undoList?: ShoppingItem[];
+  } | null>(null);
 
   useEffect(() => {
     savePersistedState(state);
@@ -172,40 +166,19 @@ export const App: React.FC = () => {
     }));
   };
 
-  const toggleStaples = () => {
-    setState((prev) => ({ ...prev, includeStaples: !prev.includeStaples }));
+  const addToShoppingList = (id: string, qty = '1') => {
+    setState((prev) => {
+      if (prev.shoppingList.some((s) => s.id === id)) return prev;
+      return {
+        ...prev,
+        shoppingList: [...prev.shoppingList, { id, qty, checked: false }],
+      };
+    });
   };
 
-  const toggleFavourite = (id: string) => {
-    setState((prev) => ({
-      ...prev,
-      favouriteIds: prev.favouriteIds.includes(id)
-        ? prev.favouriteIds.filter((x) => x !== id)
-        : [...prev.favouriteIds, id],
-    }));
-  };
-
-  const toggleLanguage = () => {
-    setState((prev) => ({
-      ...prev,
-      language: prev.language === 'en' ? 'ta' : 'en',
-    }));
-  };
-
-  const toggleDarkMode = () => {
-    setState((prev) => ({ ...prev, darkMode: !prev.darkMode }));
-  };
-
-  const toggleMute = () => {
-    setState((prev) => ({ ...prev, soundMuted: !prev.soundMuted }));
-  };
-
-  const changeVolume = (vol: number) => {
-    setState((prev) => ({
-      ...prev,
-      soundVolume: vol,
-      soundMuted: vol <= 0 ? true : false,
-    }));
+  const handleCartLand = () => {
+    soundEngine.play('pop');
+    setCartBounceKey((k) => k + 1);
   };
 
   return (
@@ -215,10 +188,28 @@ export const App: React.FC = () => {
         darkMode={state.darkMode}
         soundMuted={state.soundMuted}
         soundVolume={state.soundVolume}
-        onToggleLanguage={toggleLanguage}
-        onToggleDarkMode={toggleDarkMode}
-        onToggleMute={toggleMute}
-        onChangeVolume={changeVolume}
+        cartCount={state.shoppingList.length}
+        cartBounceKey={cartBounceKey}
+        onOpenCart={() => setCartOpen(true)}
+        onToggleLanguage={() =>
+          setState((prev) => ({
+            ...prev,
+            language: prev.language === 'en' ? 'ta' : 'en',
+          }))
+        }
+        onToggleDarkMode={() =>
+          setState((prev) => ({ ...prev, darkMode: !prev.darkMode }))
+        }
+        onToggleMute={() =>
+          setState((prev) => ({ ...prev, soundMuted: !prev.soundMuted }))
+        }
+        onChangeVolume={(vol) =>
+          setState((prev) => ({
+            ...prev,
+            soundVolume: vol,
+            soundMuted: vol <= 0,
+          }))
+        }
       >
         <AnimatedRoutes
           state={state}
@@ -226,9 +217,94 @@ export const App: React.FC = () => {
           addIngredients={addIngredients}
           removeIngredient={removeIngredient}
           toggleUseItSoon={toggleUseItSoon}
-          toggleStaples={toggleStaples}
-          toggleFavourite={toggleFavourite}
+          toggleStaples={() =>
+            setState((prev) => ({ ...prev, includeStaples: !prev.includeStaples }))
+          }
+          toggleFavourite={(id) =>
+            setState((prev) => ({
+              ...prev,
+              favouriteIds: prev.favouriteIds.includes(id)
+                ? prev.favouriteIds.filter((x) => x !== id)
+                : [...prev.favouriteIds, id],
+            }))
+          }
+          addToShoppingList={addToShoppingList}
+          onCartLand={handleCartLand}
+          onOpenCart={() => setCartOpen(true)}
         />
+
+        <ShoppingDrawer
+          open={cartOpen}
+          items={state.shoppingList}
+          ingredients={ingredients}
+          language={state.language}
+          onClose={() => setCartOpen(false)}
+          onToggleChecked={(id) =>
+            setState((prev) => ({
+              ...prev,
+              shoppingList: prev.shoppingList.map((s) =>
+                s.id === id ? { ...s, checked: !s.checked } : s,
+              ),
+            }))
+          }
+          onUpdateQty={(id, qty) =>
+            setState((prev) => ({
+              ...prev,
+              shoppingList: prev.shoppingList.map((s) =>
+                s.id === id ? { ...s, qty } : s,
+              ),
+            }))
+          }
+          onRemoveItem={(id) =>
+            setState((prev) => ({
+              ...prev,
+              shoppingList: prev.shoppingList.filter((s) => s.id !== id),
+            }))
+          }
+          onMoveToPantry={(id) =>
+            setState((prev) => ({
+              ...prev,
+              pantryIds: prev.pantryIds.includes(id)
+                ? prev.pantryIds
+                : [...prev.pantryIds, id],
+              shoppingList: prev.shoppingList.filter((s) => s.id !== id),
+            }))
+          }
+          onClearChecked={() =>
+            setState((prev) => ({
+              ...prev,
+              shoppingList: prev.shoppingList.filter((s) => !s.checked),
+            }))
+          }
+          onClearAll={() => {
+            const snapshot = state.shoppingList;
+            setState((prev) => ({ ...prev, shoppingList: [] }));
+            setToast({ text: 'Shopping list cleared.', undoList: snapshot });
+            window.setTimeout(() => setToast(null), 4000);
+          }}
+        />
+
+        {toast && (
+          <div
+            role="status"
+            className="fixed bottom-20 sm:bottom-5 right-4 z-50 rounded-xl bg-slate-900 text-white border border-slate-700 px-4 py-2.5 shadow-xl flex items-center gap-3 text-xs font-semibold"
+          >
+            <span>{toast.text}</span>
+            {toast.undoList && (
+              <button
+                type="button"
+                onClick={() => {
+                  const restore = toast.undoList ?? [];
+                  setState((prev) => ({ ...prev, shoppingList: restore }));
+                  setToast(null);
+                }}
+                className="text-amber-400 underline font-bold"
+              >
+                Undo
+              </button>
+            )}
+          </div>
+        )}
       </Layout>
     </HashRouter>
   );

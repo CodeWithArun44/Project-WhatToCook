@@ -7,11 +7,12 @@ import { soundEngine } from '../lib/sound';
 import type { IngredientCategory, IngredientDef, Language } from '../types';
 
 const POPULAR_BY_CATEGORY: { category: IngredientCategory; ids: string[] }[] = [
-  { category: 'vegetables', ids: ['onion', 'tomato', 'potato', 'garlic', 'spinach'] },
-  { category: 'grains', ids: ['rice', 'idli_batter', 'wheat_flour', 'bread', 'millet'] },
-  { category: 'dairy', ids: ['curd', 'paneer', 'milk', 'butter', 'cheese'] },
-  { category: 'protein', ids: ['egg', 'toor_dal', 'moong_dal', 'chicken', 'chickpeas'] },
-  { category: 'spices', ids: ['turmeric', 'cumin_seeds', 'mustard_seeds', 'chilli_powder', 'black_pepper'] },
+  { category: 'vegetables', ids: ['onion', 'tomato', 'potato', 'garlic', 'spinach', 'okra', 'brinjal', 'carrot', 'cauliflower', 'drumstick'] },
+  { category: 'non-veg', ids: ['egg', 'chicken', 'chicken_curry_cut', 'mutton_curry_cut', 'fish', 'seer_fish', 'prawns', 'crab'] },
+  { category: 'spices', ids: ['turmeric', 'cumin_seeds', 'mustard_seeds', 'chilli_powder', 'black_pepper', 'garam_masala', 'sambar_powder', 'curry_leaves'] },
+  { category: 'grains', ids: ['rice', 'basmati_rice', 'idli_batter', 'wheat_flour', 'toor_dal', 'moong_dal', 'bread', 'millet', 'poha', 'oats'] },
+  { category: 'dairy', ids: ['curd', 'paneer', 'milk', 'butter', 'ghee', 'cheese', 'buttermilk', 'coconut_milk'] },
+  { category: 'other', ids: ['peanut', 'cashew', 'jaggery', 'coconut', 'tamarind', 'lemon', 'soy_sauce', 'tofu'] },
 ];
 
 interface IngredientPickerProps {
@@ -41,8 +42,12 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
 }) => {
   const labels = t(language);
   const inputRef = useRef<HTMLInputElement | null>(null);
+  const optionRefs = useRef<Map<string, HTMLButtonElement>>(new Map());
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(-1);
+  const [listMode, setListMode] = useState(false);
+  const [activeCatTab, setActiveCatTab] = useState<IngredientCategory>('vegetables');
   const [shaking, setShaking] = useState(false);
   const [feedback, setFeedback] = useState<{
     type: 'error' | 'info';
@@ -59,10 +64,11 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
 
   const categoryLabels: Record<IngredientCategory, string> = {
     vegetables: labels.catVegetables,
+    'non-veg': labels.catNonVeg,
+    spices: labels.catSpices,
     grains: labels.catGrains,
     dairy: labels.catDairy,
-    protein: labels.catProtein,
-    spices: labels.catSpices,
+    other: labels.catOther,
   };
 
   const suggestions = useMemo(() => {
@@ -83,6 +89,17 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
     window.requestAnimationFrame(() => setShaking(true));
   };
 
+  const moveHighlight = (nextIdx: number) => {
+    if (suggestions.length === 0) return;
+    const wrapped =
+      ((nextIdx % suggestions.length) + suggestions.length) % suggestions.length;
+    setActiveIndex(wrapped);
+    const target = suggestions[wrapped];
+    if (target) {
+      optionRefs.current.get(target.id)?.scrollIntoView({ block: 'nearest' });
+    }
+  };
+
   const handleSelectSuggestion = (id: string) => {
     if (pantrySet.has(id)) {
       const ing = ingMap.get(id);
@@ -98,10 +115,17 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
     }
     setQuery('');
     setOpen(false);
+    setActiveIndex(-1);
+    setListMode(false);
     inputRef.current?.focus();
   };
 
   const handleEnter = () => {
+    if (open && activeIndex >= 0 && suggestions[activeIndex]) {
+      handleSelectSuggestion(suggestions[activeIndex].id);
+      return;
+    }
+
     const parsed = parseIngredientInput(query, pantryIds, ingredients);
 
     if (parsed.shouldScrollToResults) {
@@ -201,25 +225,95 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
         <input
           ref={inputRef}
           type="text"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded={open && suggestions.length > 0}
+          aria-controls="ingredient-suggestions-listbox"
+          aria-activedescendant={
+            open && activeIndex >= 0 && suggestions[activeIndex]
+              ? `suggestion-opt-${suggestions[activeIndex].id}`
+              : undefined
+          }
           value={query}
           onFocus={() => setOpen(true)}
           onChange={(e) => {
             setQuery(e.target.value);
             setFeedback(null);
             setOpen(true);
+            setActiveIndex(-1);
+            setListMode(false);
           }}
           onKeyDown={(e) => {
+            const hasSuggestions = open && suggestions.length > 0;
+
+            if (e.key === 'ArrowDown') {
+              if (hasSuggestions) {
+                e.preventDefault();
+                setListMode(true);
+                moveHighlight(activeIndex < 0 ? 0 : activeIndex + 1);
+              }
+              return;
+            }
+            if (e.key === 'ArrowUp') {
+              if (hasSuggestions) {
+                e.preventDefault();
+                setListMode(true);
+                moveHighlight(activeIndex < 0 ? suggestions.length - 1 : activeIndex - 1);
+              }
+              return;
+            }
+            if (e.key === 'Tab' && hasSuggestions && !e.shiftKey && !listMode) {
+              e.preventDefault();
+              setListMode(true);
+              moveHighlight(0);
+              return;
+            }
+            if (e.key === 'Home' && hasSuggestions) {
+              e.preventDefault();
+              moveHighlight(0);
+              return;
+            }
+            if (e.key === 'End' && hasSuggestions) {
+              e.preventDefault();
+              moveHighlight(suggestions.length - 1);
+              return;
+            }
+            if (listMode && (e.key === 'w' || e.key === 'W') && hasSuggestions) {
+              e.preventDefault();
+              moveHighlight(activeIndex < 0 ? suggestions.length - 1 : activeIndex - 1);
+              return;
+            }
+            if (listMode && (e.key === 's' || e.key === 'S') && hasSuggestions) {
+              e.preventDefault();
+              moveHighlight(activeIndex < 0 ? 0 : activeIndex + 1);
+              return;
+            }
+            if (listMode && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+              // Any other letter exits list mode and resumes normal typing
+              setListMode(false);
+              setActiveIndex(-1);
+              return;
+            }
             if (e.key === 'Enter') {
               e.preventDefault();
               handleEnter();
-            } else if (e.key === 'Backspace' && query === '' && pantryIds.length > 0) {
-              const lastId = pantryIds[pantryIds.length - 1];
-              if (lastId) {
-                onRemoveIngredient(lastId);
-                soundEngine.play('tick');
+            } else if (e.key === 'Backspace') {
+              if (listMode) {
+                setListMode(false);
+                setActiveIndex(-1);
+              }
+              if (query === '' && pantryIds.length > 0) {
+                const lastId = pantryIds[pantryIds.length - 1];
+                if (lastId) {
+                  onRemoveIngredient(lastId);
+                  soundEngine.play('tick');
+                }
               }
             } else if (e.key === 'Escape') {
               setOpen(false);
+              setActiveIndex(-1);
+              setListMode(false);
+              inputRef.current?.focus();
             }
           }}
           placeholder={labels.searchPlaceholder}
@@ -228,32 +322,55 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
           data-testid="ingredient-search-input"
         />
 
+        <div className="sr-only" aria-live="polite" data-testid="suggestions-live-region">
+          {open && query.trim() ? `${suggestions.length} suggestions` : ''}
+        </div>
+
         {open && suggestions.length > 0 && (
           <ul
+            id="ingredient-suggestions-listbox"
             role="listbox"
+            aria-label="Ingredient suggestions"
             className="absolute z-20 mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-lg max-h-60 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800"
           >
-            {suggestions.map((ing) => (
-              <li key={ing.id}>
-                <button
-                  type="button"
-                  role="option"
-                  onClick={() => handleSelectSuggestion(ing.id)}
-                  className="w-full text-left px-3.5 py-2.5 text-sm hover:bg-emerald-50 dark:hover:bg-emerald-950/50 flex items-center justify-between pressable"
-                  data-testid={`suggestion-${ing.id}`}
-                >
-                  <span className="font-medium">
-                    {getIngredientName(ing, language)}
-                  </span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400">
-                    {ing.aliases.slice(0, 2).join(', ')}
-                  </span>
-                </button>
-              </li>
-            ))}
+            {suggestions.map((ing, idx) => {
+              const isHighlighted = idx === activeIndex;
+              return (
+                <li key={ing.id}>
+                  <button
+                    ref={(el) => {
+                      if (el) optionRefs.current.set(ing.id, el);
+                      else optionRefs.current.delete(ing.id);
+                    }}
+                    id={`suggestion-opt-${ing.id}`}
+                    type="button"
+                    role="option"
+                    aria-selected={isHighlighted}
+                    onClick={() => handleSelectSuggestion(ing.id)}
+                    className={`w-full text-left px-3.5 py-2.5 text-sm flex items-center justify-between pressable ${
+                      isHighlighted
+                        ? 'bg-emerald-600/20 text-emerald-300 ring-1 ring-inset ring-emerald-500/50'
+                        : 'hover:bg-emerald-50 dark:hover:bg-emerald-950/50'
+                    }`}
+                    data-testid={`suggestion-${ing.id}`}
+                  >
+                    <span className="font-medium">
+                      {getIngredientName(ing, language)}
+                    </span>
+                    <span className="text-xs text-slate-500 dark:text-slate-400">
+                      {ing.aliases.slice(0, 2).join(', ')}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
           </ul>
         )}
       </div>
+
+      <p className="text-[11px] text-slate-500 dark:text-slate-400">
+        ↑↓ or W/S to move, Enter to add
+      </p>
 
       {feedback && (
         <div
@@ -343,36 +460,53 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
         </div>
       )}
 
-      {/* Popular tap-to-add chips grouped by type */}
-      <div className="pt-2 border-t border-slate-200/70 dark:border-slate-800 space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-          {labels.popularIngredients}
-        </p>
-        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
-          {POPULAR_BY_CATEGORY.map(({ category, ids }) => (
-            <div key={category} className="space-y-1">
-              <p className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+      {/* Popular tap-to-add chips with category tabs */}
+      <div className="pt-2 border-t border-slate-200/70 dark:border-slate-800 space-y-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            {labels.popularIngredients}
+          </p>
+          <div className="flex flex-wrap gap-1" role="tablist" aria-label="Ingredient categories">
+            {POPULAR_BY_CATEGORY.map(({ category }) => (
+              <button
+                key={category}
+                type="button"
+                role="tab"
+                aria-selected={activeCatTab === category}
+                onClick={() => {
+                  soundEngine.play('tick');
+                  setActiveCatTab(category);
+                }}
+                className={`px-2.5 py-1 rounded-lg text-xs font-semibold pressable ${
+                  activeCatTab === category
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
+                }`}
+                data-testid={`cat-tab-${category}`}
+              >
                 {categoryLabels[category]}
-              </p>
-              <div className="flex flex-wrap gap-1.5">
-                {ids.map((id) => {
-                  const ing = ingMap.get(id);
-                  if (!ing || pantrySet.has(id)) return null;
-                  return (
-                    <button
-                      key={id}
-                      type="button"
-                      onClick={() => handleSelectSuggestion(id)}
-                      className="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 hover:border-emerald-500 text-xs font-medium pressable"
-                      data-testid={`quick-add-${id}`}
-                    >
-                      + {getIngredientName(ing, language)}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          ))}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5" role="tabpanel">
+          {(POPULAR_BY_CATEGORY.find((c) => c.category === activeCatTab)?.ids ?? []).map((id) => {
+            const ing = ingMap.get(id);
+            if (!ing || pantrySet.has(id)) return null;
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => handleSelectSuggestion(id)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 hover:border-amber-500 text-xs font-medium pressable"
+                data-testid={`quick-add-${id}`}
+              >
+                {ing.emoji && <span aria-hidden="true">{ing.emoji}</span>}
+                <span>+ {getIngredientName(ing, language)}</span>
+              </button>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -8,7 +8,7 @@ import { soundEngine } from '../lib/sound';
 import { IngredientPicker } from '../components/IngredientPicker';
 import { FilterBar } from '../components/FilterBar';
 import { RecipeCard } from '../components/RecipeCard';
-import type { IngredientDef, Language, MatchFilters, Recipe } from '../types';
+import type { IngredientDef, Language, MatchFilters, Recipe, ShoppingItem } from '../types';
 
 const PAGE_SIZE = 12;
 
@@ -19,12 +19,15 @@ interface HomePageProps {
   useItSoonIds: string[];
   includeStaples: boolean;
   favouriteIds: string[];
+  shoppingList: ShoppingItem[];
   language: Language;
   onAddIngredients: (ids: string[]) => void;
   onRemoveIngredient: (id: string) => void;
   onToggleUseItSoon: (id: string) => void;
   onToggleStaples: () => void;
   onToggleFavourite: (id: string) => void;
+  onAddToShoppingList: (id: string, qty?: string) => void;
+  onCartLand: () => void;
 }
 
 export const HomePage: React.FC<HomePageProps> = ({
@@ -34,12 +37,15 @@ export const HomePage: React.FC<HomePageProps> = ({
   useItSoonIds,
   includeStaples,
   favouriteIds,
+  shoppingList,
   language,
   onAddIngredients,
   onRemoveIngredient,
   onToggleUseItSoon,
   onToggleStaples,
   onToggleFavourite,
+  onAddToShoppingList,
+  onCartLand,
 }) => {
   const labels = t(language);
   const navigate = useNavigate();
@@ -54,6 +60,10 @@ export const HomePage: React.FC<HomePageProps> = ({
     [ingredients],
   );
   const favSet = useMemo(() => new Set(favouriteIds), [favouriteIds]);
+  const shoppingSet = useMemo(
+    () => new Set(shoppingList.map((s) => s.id)),
+    [shoppingList],
+  );
 
   const results = useMemo(
     () =>
@@ -133,165 +143,177 @@ export const HomePage: React.FC<HomePageProps> = ({
         onScrollToResults={scrollToResults}
       />
 
-      <FilterBar filters={filters} language={language} onChange={setFilters} />
+      <div className="grid gap-5 lg:grid-cols-[270px_1fr] items-start">
+        <aside className="lg:sticky lg:top-20">
+          <FilterBar filters={filters} language={language} onChange={setFilters} />
+        </aside>
 
-      {/* Sticky summary bar */}
-      {pantryIds.length > 0 && (
-        <div
-          className="sticky top-14 z-20 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 shadow-sm"
-          data-testid="sticky-summary-bar"
-        >
-          <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
-            <span className="font-bold text-emerald-600 dark:text-emerald-400">
-              {pantryIds.length} selected
-            </span>
-            <span className="text-slate-400">·</span>
-            <span className="font-semibold">
-              {cookNow.length + almostThere.length} dishes found
-            </span>
-          </div>
-
-          {(cookNow.length > 0 || almostThere.length > 0) && (
-            <button
-              type="button"
-              onClick={handleSurpriseMe}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold pressable"
-              data-testid="surprise-me-btn"
+        <div className="space-y-5 min-w-0">
+          {/* Sticky summary bar */}
+          {pantryIds.length > 0 && (
+            <div
+              className="sticky top-14 z-20 glass-panel rounded-xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2"
+              data-testid="sticky-summary-bar"
             >
-              <Dices className="w-4 h-4" />
-              {labels.surpriseMe}
-            </button>
-          )}
-        </div>
-      )}
-
-      <div ref={resultsRef} id="results-section" className="space-y-8">
-        {cookNow.length === 0 && almostThere.length === 0 ? (
-          <div
-            className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center space-y-2"
-            data-testid="empty-results-state"
-          >
-            <p className="font-semibold text-slate-700 dark:text-slate-200">
-              {labels.noMatches}
-            </p>
-            <p className="text-xs text-slate-500 dark:text-slate-400">
-              {labels.searchPlaceholder}
-            </p>
-          </div>
-        ) : (
-          <>
-            <section
-              aria-label={labels.cookNow}
-              data-testid="group-cook-now"
-              className="space-y-3"
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="text-lg font-bold flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
-                  {labels.cookNow}
-                  {celebrating && (
-                    <motion.span
-                      initial={{ scale: 0.6, opacity: 0 }}
-                      animate={{ scale: [1, 1.25, 1], opacity: 1 }}
-                      transition={{ duration: 0.35 }}
-                      className="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-400"
-                    >
-                      <Sparkles className="w-3.5 h-3.5" /> Ready!
-                    </motion.span>
-                  )}
-                </h2>
-                <motion.span
-                  key={cookNow.length}
-                  initial={{ scale: 0.9, opacity: 0.6 }}
-                  animate={{ scale: 1, opacity: 1 }}
-                  transition={{ duration: 0.18 }}
-                  className="text-sm font-semibold text-emerald-600 dark:text-emerald-400"
-                  data-testid="cook-now-count"
-                >
-                  {cookNowCountLabel}
-                </motion.span>
+              <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+                <span className="font-bold text-amber-500">
+                  {pantryIds.length} selected
+                </span>
+                <span className="text-slate-400">·</span>
+                <span className="font-semibold">
+                  {cookNow.length + almostThere.length} dishes found
+                </span>
               </div>
 
-              {visibleCookNow.length > 0 && (
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  <AnimatePresence mode="popLayout">
-                    {visibleCookNow.map((res, idx) => (
-                      <RecipeCard
-                        key={res.recipe.id}
-                        result={res}
-                        index={idx}
-                        ingredientMap={ingredientMap}
-                        isFavourite={favSet.has(res.recipe.id)}
-                        language={language}
-                        onToggleFavourite={onToggleFavourite}
-                      />
-                    ))}
-                  </AnimatePresence>
-                </div>
+              {(cookNow.length > 0 || almostThere.length > 0) && (
+                <button
+                  type="button"
+                  onClick={handleSurpriseMe}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold pressable"
+                  data-testid="surprise-me-btn"
+                >
+                  <Dices className="w-4 h-4" />
+                  {labels.surpriseMe}
+                </button>
               )}
+            </div>
+          )}
 
-              {cookNow.length > cookNowLimit && (
-                <div className="flex justify-center pt-2">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      soundEngine.play('tick');
-                      setCookNowLimit((n) => n + PAGE_SIZE);
-                    }}
-                    className="px-5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
-                    data-testid="show-more-cook-now"
-                  >
-                    {labels.showMore} ({cookNow.length - cookNowLimit} left)
-                  </button>
-                </div>
-              )}
-            </section>
+          <div ref={resultsRef} id="results-section" className="space-y-8">
+            {cookNow.length === 0 && almostThere.length === 0 ? (
+              <div
+                className="glass-panel rounded-2xl border-dashed p-8 text-center space-y-2"
+                data-testid="empty-results-state"
+              >
+                <p className="font-semibold text-slate-700 dark:text-slate-200">
+                  {labels.noMatches}
+                </p>
+                <p className="text-xs text-slate-500 dark:text-slate-400">
+                  {labels.searchPlaceholder}
+                </p>
+              </div>
+            ) : (
+              <>
+                <section
+                  aria-label={labels.cookNow}
+                  data-testid="group-cook-now"
+                  className="space-y-3"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h2 className="text-lg font-bold flex items-center gap-2">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
+                      {labels.cookNow}
+                      {celebrating && (
+                        <motion.span
+                          initial={{ scale: 0.6, opacity: 0 }}
+                          animate={{ scale: [1, 1.25, 1], opacity: 1 }}
+                          transition={{ duration: 0.35 }}
+                          className="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-400"
+                        >
+                          <Sparkles className="w-3.5 h-3.5" /> Ready!
+                        </motion.span>
+                      )}
+                    </h2>
+                    <motion.span
+                      key={cookNow.length}
+                      initial={{ scale: 0.9, opacity: 0.6 }}
+                      animate={{ scale: 1, opacity: 1 }}
+                      transition={{ duration: 0.18 }}
+                      className="text-sm font-semibold text-emerald-500"
+                      data-testid="cook-now-count"
+                    >
+                      {cookNowCountLabel}
+                    </motion.span>
+                  </div>
 
-            <section
-              aria-label={labels.almostThere}
-              data-testid="group-almost-there"
-              className="space-y-3"
-            >
-              <h2 className="text-lg font-bold flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
-                {labels.almostThere} ({almostThere.length})
-              </h2>
-              {visibleAlmost.length > 0 && (
-                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  <AnimatePresence mode="popLayout">
-                    {visibleAlmost.map((res, idx) => (
-                      <RecipeCard
-                        key={res.recipe.id}
-                        result={res}
-                        index={idx}
-                        ingredientMap={ingredientMap}
-                        isFavourite={favSet.has(res.recipe.id)}
-                        language={language}
-                        onToggleFavourite={onToggleFavourite}
-                      />
-                    ))}
-                  </AnimatePresence>
-                </div>
-              )}
+                  {visibleCookNow.length > 0 && (
+                    <div className="grid gap-3 sm:grid-cols-2">
+                      <AnimatePresence mode="popLayout">
+                        {visibleCookNow.map((res, idx) => (
+                          <RecipeCard
+                            key={res.recipe.id}
+                            result={res}
+                            index={idx}
+                            ingredientMap={ingredientMap}
+                            isFavourite={favSet.has(res.recipe.id)}
+                            shoppingSet={shoppingSet}
+                            language={language}
+                            onToggleFavourite={onToggleFavourite}
+                            onAddToShoppingList={onAddToShoppingList}
+                            onCartLand={onCartLand}
+                          />
+                        ))}
+                      </AnimatePresence>
+                    </div>
+                  )}
 
-              {almostThere.length > almostLimit && (
-                <div className="flex justify-center pt-2">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      soundEngine.play('tick');
-                      setAlmostLimit((n) => n + PAGE_SIZE);
-                    }}
-                    className="px-5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
-                    data-testid="show-more-almost"
-                  >
-                    {labels.showMore} ({almostThere.length - almostLimit} left)
-                  </button>
-                </div>
-              )}
-            </section>
-          </>
-        )}
+                  {cookNow.length > cookNowLimit && (
+                    <div className="flex justify-center pt-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundEngine.play('tick');
+                          setCookNowLimit((n) => n + PAGE_SIZE);
+                        }}
+                        className="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+                        data-testid="show-more-cook-now"
+                      >
+                        {labels.showMore} ({cookNow.length - cookNowLimit} left)
+                      </button>
+                    </div>
+                  )}
+                </section>
+
+                <section
+                  aria-label={labels.almostThere}
+                  data-testid="group-almost-there"
+                  className="space-y-3"
+                >
+                  <h2 className="text-lg font-bold flex items-center gap-2">
+                    <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
+                    {labels.almostThere} ({almostThere.length})
+                  </h2>
+                  {visibleAlmost.length > 0 && (
+                    <div className="grid gap-3 sm:grid-cols-2">
+                      <AnimatePresence mode="popLayout">
+                        {visibleAlmost.map((res, idx) => (
+                          <RecipeCard
+                            key={res.recipe.id}
+                            result={res}
+                            index={idx}
+                            ingredientMap={ingredientMap}
+                            isFavourite={favSet.has(res.recipe.id)}
+                            shoppingSet={shoppingSet}
+                            language={language}
+                            onToggleFavourite={onToggleFavourite}
+                            onAddToShoppingList={onAddToShoppingList}
+                            onCartLand={onCartLand}
+                          />
+                        ))}
+                      </AnimatePresence>
+                    </div>
+                  )}
+
+                  {almostThere.length > almostLimit && (
+                    <div className="flex justify-center pt-2">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          soundEngine.play('tick');
+                          setAlmostLimit((n) => n + PAGE_SIZE);
+                        }}
+                        className="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+                        data-testid="show-more-almost"
+                      >
+                        {labels.showMore} ({almostThere.length - almostLimit} left)
+                      </button>
+                    </div>
+                  )}
+                </section>
+              </>
+            )}
+          </div>
+        </div>
       </div>
     </div>
   );

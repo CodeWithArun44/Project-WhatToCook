@@ -6,10 +6,11 @@ export type MatchGroup = 'cook_now' | 'almost_there' | 'need_more';
 
 export type IngredientCategory =
   | 'vegetables'
+  | 'non-veg'
+  | 'spices'
   | 'grains'
   | 'dairy'
-  | 'protein'
-  | 'spices';
+  | 'other';
 
 export interface IngredientDef {
   id: string;
@@ -18,6 +19,13 @@ export interface IngredientDef {
   aliases: string[];
   isStaple: boolean;
   category?: IngredientCategory;
+  emoji?: string;
+}
+
+export interface ShoppingItem {
+  id: string;
+  qty: string;
+  checked: boolean;
 }
 
 export interface RecipeIngredient {
