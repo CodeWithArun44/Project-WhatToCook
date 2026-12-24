@@ -12,10 +12,10 @@ Most recipe sites force you to browse dozens of dishes only to discover you are 
 2. **Smart Non-Staple Matching**: Staples (`Salt`, `Water`, `Cooking Oil`) never count toward qualifying a recipe—a dish only appears if its main ingredient and at least 2 non-staple ingredients (or all if fewer) are in your pantry.
 3. **Instant Results, Progress Rings & "Surprise Me"**: Live **Available now** and **Possible with 1-2 more items** sections with `"you have X/Y"` progress rings, **"Show more"** pagination, a sticky summary bar, and a **"Surprise me"** picker.
 4. **Shopping List Drawer & Fly-to-Cart Animation**: Sticky top-right cart icon with live badge, category-grouped drawer (bottom sheet on mobile), quantity editing, "I bought it" move-to-pantry, Copy list, Clear all + Undo toast, and animated fly-to-cart arc (`prefers-reduced-motion` aware).
-5. **Collapsible Filters & Use It Soon Ranking**: Filter by Veg / Non-Veg, Meal type, Max time, and Allergens (shown as removable chips), plus **Use it soon** priority ranking.
-6. **Substitution Hints**: Helpful swaps (e.g., whisked curd instead of buttermilk) shown as tips—never counted as exact matches.
-7. **Cooking Mode with Wake Lock & Timer Sound**: One step at a time with large text, progress bar, built-in countdown timer with completion chime, Wake Lock API to keep the screen awake, and a last-step celebration.
-8. **Web Audio Sound Effects**: Lightweight synthesized tones (`pop`, `buzz`, `whoosh`, `tick`, `chime`, `timerDone`) with persistent Mute/Unmute and volume slider.
+5. **Top Recipe Search Bar (`/` or `Ctrl+K`)**: Instant 150 ms debounced recipe search with fuzzy matching (`panner` → `Paneer`), highlighted matches, recent searches, and a non-repeating **"Surprise me"** button.
+6. **A–Z Recipes Catalogue**: Collapsible left sidebar on laptops and mobile bottom nav opening all 1,133 recipes sorted A–Z / Z–A with sticky letter headings, A–Z jump bar, and lazy batch rendering.
+7. **Cooking Mode with SVG Scenes & Wake Lock**: 6–8 structured steps per recipe (`Step X of Y`), swipe & arrow-key navigation, step list & ingredients drawers, countdown timers with completion chime, Wake Lock API, and 13 original SVG cooking scenes behind each step.
+8. **Web Audio Sound Effects & Reduce Animations**: Lightweight synthesized tones (`pop`, `buzz`, `whoosh`, `tick`, `chime`, `timerDone`) with persistent Mute/Unmute, volume slider, and a global **Reduce animations** setting.
 9. **Favourites, My Pantry & Shopping List**: Saved locally on your device (`localStorage`).
 10. **Dark Theme by Default, English/Tamil & Mobile Bottom Nav**: WCAG AA contrast, visible focus rings, thumb-friendly mobile bottom navigation, EN/TA toggle, and offline-ready PWA.
 

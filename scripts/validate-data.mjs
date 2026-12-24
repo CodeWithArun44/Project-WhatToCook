@@ -42,6 +42,11 @@ for (const ing of ingredients) {
 
 const recipeIds = new Set();
 const validMeals = new Set(['breakfast', 'lunch', 'dinner', 'snack']);
+const validActions = new Set([
+  'prep', 'wash', 'soak', 'chop', 'grind', 'mix', 'marinate', 'knead', 'rest',
+  'heat', 'temper', 'fry', 'saute', 'roast', 'boil', 'simmer', 'pressure-cook',
+  'steam', 'bake', 'deep-fry', 'grill', 'stir', 'mash', 'blend', 'garnish', 'serve',
+]);
 
 if (recipes.length < 400) {
   errors.push(`Expected at least 400 recipes, found ${recipes.length}`);
@@ -64,8 +69,20 @@ for (const recipe of recipes) {
   if (typeof recipe.isVeg !== 'boolean' || !recipe.timeMin || recipe.timeMin <= 0 || !recipe.servings || recipe.servings <= 0) {
     errors.push(`Invalid metadata (isVeg/timeMin/servings) in ${recipe.id}`);
   }
-  if (!Array.isArray(recipe.steps) || recipe.steps.length === 0) {
-    errors.push(`Recipe ${recipe.id} has no steps`);
+  if (!Array.isArray(recipe.steps) || recipe.steps.length < 6) {
+    errors.push(`Recipe ${recipe.id} has fewer than 6 steps (${recipe.steps?.length ?? 0})`);
+  } else {
+    for (const [idx, step] of recipe.steps.entries()) {
+      if (!step.text || step.text.length > 280) {
+        errors.push(`Recipe ${recipe.id} step ${idx + 1} text missing or >280 chars`);
+      }
+      if (!step.action || !validActions.has(step.action)) {
+        errors.push(`Recipe ${recipe.id} step ${idx + 1} missing/invalid action tag`);
+      }
+      if (step.timerSec && (!step.minutes || step.minutes <= 0)) {
+        errors.push(`Recipe ${recipe.id} step ${idx + 1} has timerSec without minutes`);
+      }
+    }
   }
   if (!Array.isArray(recipe.ingredients) || recipe.ingredients.length === 0) {
     errors.push(`Recipe ${recipe.id} has no ingredients`);

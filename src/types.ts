@@ -41,9 +41,42 @@ export interface RecipeSubstitution {
   note: string;
 }
 
+export type CookAction =
+  | 'prep'
+  | 'wash'
+  | 'soak'
+  | 'chop'
+  | 'grind'
+  | 'mix'
+  | 'marinate'
+  | 'knead'
+  | 'rest'
+  | 'heat'
+  | 'temper'
+  | 'fry'
+  | 'saute'
+  | 'roast'
+  | 'boil'
+  | 'simmer'
+  | 'pressure-cook'
+  | 'steam'
+  | 'bake'
+  | 'deep-fry'
+  | 'grill'
+  | 'stir'
+  | 'mash'
+  | 'blend'
+  | 'garnish'
+  | 'serve';
+
+export type HeatLevel = 'low' | 'medium' | 'high' | 'none';
+
 export interface RecipeStep {
   text: string;
   timerSec?: number;
+  minutes?: number;
+  heat?: HeatLevel;
+  action?: CookAction;
 }
 
 export interface Recipe {

@@ -90,4 +90,42 @@ test.describe('WhatToCook Update 4 E2E', () => {
     await expect(page.getByTestId('header-cart-badge')).toHaveText('1');
     await context.setOffline(false);
   });
+
+  test('top recipe search bar (fuzzy + shortcut), A-Z catalogue, and 6+ step cook mode with SVG scene', async ({
+    page,
+  }) => {
+    await page.goto('/what-to-cook/');
+
+    // "/" shortcut focuses top search bar, fuzzy "panner" finds Paneer dishes
+    await page.locator('h1').click();
+    await page.keyboard.press('/');
+    const topSearch = page.getByTestId('top-search-input');
+    await expect(topSearch).toBeFocused();
+    await topSearch.fill('panner');
+    await expect(page.getByTestId('top-search-dropdown')).toBeVisible();
+    await expect(page.getByTestId('top-search-dropdown')).toContainText('Paneer');
+
+    // ArrowDown + Enter opens highlighted recipe
+    await topSearch.click();
+    await topSearch.press('ArrowDown');
+    await expect(
+      page.getByTestId('top-search-dropdown').getByRole('option').first(),
+    ).toHaveAttribute('aria-selected', 'true');
+    await topSearch.press('Enter');
+    await expect(page.getByTestId('start-cooking-btn')).toBeVisible();
+
+    // Cook mode shows >= 6 steps and an SVG scene
+    await page.getByTestId('start-cooking-btn').click();
+    await expect(page.getByTestId('cook-step-counter')).toContainText('Step 1 of');
+    const counterText = await page.getByTestId('cook-step-counter').innerText();
+    const totalSteps = Number(counterText.split('of ')[1]);
+    expect(totalSteps).toBeGreaterThanOrEqual(6);
+    await expect(page.locator('[data-testid^="cook-scene-"]')).toBeVisible();
+
+    // A-Z Recipes catalogue
+    await page.getByTestId('nav-recipes-link').click();
+    await expect(page.getByTestId('catalogue-count')).toContainText('1133 recipes');
+    await page.getByTestId('jump-P').click();
+    await expect(page.getByTestId('letter-group-P')).toBeVisible();
+  });
 });

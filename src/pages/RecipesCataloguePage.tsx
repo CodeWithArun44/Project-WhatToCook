@@ -1,0 +1,288 @@
+import React, { useMemo, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { Clock, Heart, Search } from 'lucide-react';
+import { getMealLabel, getRecipeName, t } from '../lib/i18n';
+import { soundEngine } from '../lib/sound';
+import type { Language, MealType, Recipe } from '../types';
+
+const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+const BATCH_SIZE = 80;
+
+interface RecipesCataloguePageProps {
+  recipes: Recipe[];
+  favouriteIds: string[];
+  language: Language;
+  onToggleFavourite: (id: string) => void;
+}
+
+function normalizeTitle(name: string): string {
+  return name
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim();
+}
+
+export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
+  recipes,
+  favouriteIds,
+  language,
+  onToggleFavourite,
+}) => {
+  const labels = t(language);
+  const [search, setSearch] = useState('');
+  const [diet, setDiet] = useState<'all' | 'veg' | 'nonveg'>('all');
+  const [mealType, setMealType] = useState<MealType | 'all'>('all');
+  const [maxTime, setMaxTime] = useState<number | null>(null);
+  const [sortOrder, setSortOrder] = useState<'az' | 'za'>('az');
+  const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
+  const letterRefs = useRef<Map<string, HTMLElement>>(new Map());
+  const favSet = useMemo(() => new Set(favouriteIds), [favouriteIds]);
+
+  const filtered = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    const list = recipes.filter((r) => {
+      if (diet === 'veg' && !r.isVeg) return false;
+      if (diet === 'nonveg' && r.isVeg) return false;
+      if (mealType !== 'all' && r.mealType !== mealType) return false;
+      if (maxTime && r.timeMin > maxTime) return false;
+      if (q) {
+        return (
+          r.name.toLowerCase().includes(q) ||
+          r.taName.toLowerCase().includes(q)
+        );
+      }
+      return true;
+    });
+
+    return list.sort((a, b) => {
+      const cmp = normalizeTitle(a.name).localeCompare(normalizeTitle(b.name), 'en', {
+        sensitivity: 'base',
+      });
+      return sortOrder === 'az' ? cmp : -cmp;
+    });
+  }, [recipes, search, diet, mealType, maxTime, sortOrder]);
+
+  const visibleRecipes = filtered.slice(0, visibleCount);
+
+  const grouped = useMemo(() => {
+    const groups = new Map<string, Recipe[]>();
+    for (const r of visibleRecipes) {
+      const ch = normalizeTitle(r.name).charAt(0).toUpperCase();
+      const letter = /[A-Z]/.test(ch) ? ch : '#';
+      const arr = groups.get(letter) ?? [];
+      arr.push(r);
+      groups.set(letter, arr);
+    }
+    return Array.from(groups.entries());
+  }, [visibleRecipes]);
+
+  const allAvailableLetters = useMemo(() => {
+    const set = new Set<string>();
+    for (const r of filtered) {
+      const ch = normalizeTitle(r.name).charAt(0).toUpperCase();
+      if (/[A-Z]/.test(ch)) set.add(ch);
+    }
+    return set;
+  }, [filtered]);
+
+  const jumpToLetter = (letter: string) => {
+    soundEngine.play('tick');
+    // Ensure enough items are rendered so the letter section exists
+    const idx = filtered.findIndex(
+      (r) => normalizeTitle(r.name).charAt(0).toUpperCase() === letter,
+    );
+    if (idx >= visibleCount) {
+      setVisibleCount(idx + BATCH_SIZE);
+      window.setTimeout(() => {
+        letterRefs.current.get(letter)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    } else {
+      letterRefs.current.get(letter)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  };
+
+  return (
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-extrabold tracking-tight">All Recipes (A–Z)</h1>
+          <p className="text-xs text-slate-500" data-testid="catalogue-count">
+            Showing {filtered.length} of {recipes.length} recipes
+          </p>
+        </div>
+
+        <button
+          type="button"
+          onClick={() => {
+            soundEngine.play('tick');
+            setSortOrder((s) => (s === 'az' ? 'za' : 'az'));
+          }}
+          className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold pressable"
+          data-testid="catalogue-sort-btn"
+        >
+          Sort: {sortOrder === 'az' ? 'A → Z' : 'Z → A'}
+        </button>
+      </div>
+
+      {/* Simple filters + inline search */}
+      <div className="glass-panel rounded-2xl p-3.5 flex flex-wrap items-center gap-3">
+        <div className="relative flex-1 min-w-[200px]">
+          <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => {
+              setSearch(e.target.value);
+              setVisibleCount(BATCH_SIZE);
+            }}
+            placeholder="Filter catalogue..."
+            aria-label="Filter recipe catalogue"
+            className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-xs sm:text-sm"
+            data-testid="catalogue-search-input"
+          />
+        </div>
+
+        <select
+          aria-label="Diet filter"
+          value={diet}
+          onChange={(e) => setDiet(e.target.value as 'all' | 'veg' | 'nonveg')}
+          className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold"
+          data-testid="catalogue-diet-select"
+        >
+          <option value="all">{labels.allDiet}</option>
+          <option value="veg">{labels.vegOnly}</option>
+          <option value="nonveg">{labels.nonVegOnly}</option>
+        </select>
+
+        <select
+          aria-label="Meal type filter"
+          value={mealType}
+          onChange={(e) => setMealType(e.target.value as MealType | 'all')}
+          className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold"
+        >
+          <option value="all">{labels.allMeals}</option>
+          <option value="breakfast">{getMealLabel('breakfast', language)}</option>
+          <option value="lunch">{getMealLabel('lunch', language)}</option>
+          <option value="dinner">{getMealLabel('dinner', language)}</option>
+          <option value="snack">{getMealLabel('snack', language)}</option>
+        </select>
+
+        <select
+          aria-label="Max cooking time"
+          value={maxTime ?? ''}
+          onChange={(e) => setMaxTime(e.target.value ? Number(e.target.value) : null)}
+          className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-semibold"
+        >
+          <option value="">{labels.anyTime}</option>
+          <option value="15">≤ 15 {labels.mins}</option>
+          <option value="25">≤ 25 {labels.mins}</option>
+        </select>
+      </div>
+
+      <div className="flex gap-4 items-start">
+        <div className="flex-1 space-y-6 min-w-0">
+          {grouped.length === 0 ? (
+            <p className="text-sm text-slate-500 py-8 text-center">No recipes match.</p>
+          ) : (
+            grouped.map(([letter, list]) => (
+              <section
+                key={letter}
+                ref={(el) => {
+                  if (el) letterRefs.current.set(letter, el);
+                  else letterRefs.current.delete(letter);
+                }}
+                className="space-y-2"
+                data-testid={`letter-group-${letter}`}
+              >
+                <h2 className="sticky top-14 z-10 bg-slate-50/95 dark:bg-slate-950/95 backdrop-blur py-1 px-2 text-sm font-extrabold text-amber-500 border-b border-slate-200 dark:border-slate-800">
+                  {letter}
+                </h2>
+                <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {list.map((recipe) => {
+                    const isFav = favSet.has(recipe.id);
+                    const hasEgg = recipe.ingredients.some((i) => i.id.includes('egg'));
+                    const dot = recipe.isVeg
+                      ? 'bg-emerald-500'
+                      : hasEgg
+                        ? 'bg-amber-400'
+                        : 'bg-rose-500';
+                    return (
+                      <div
+                        key={recipe.id}
+                        className="glass-panel rounded-xl px-3.5 py-3 flex items-center justify-between gap-2 hover:border-amber-500/50"
+                      >
+                        <Link to={`/recipe/${recipe.id}`} className="min-w-0 flex-1">
+                          <p className="font-bold text-sm truncate hover:text-amber-500">
+                            {getRecipeName(recipe, language)}
+                          </p>
+                          <p className="text-[11px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                            <span className={`inline-block w-2 h-2 rounded-full ${dot}`} />
+                            <span>{getMealLabel(recipe.mealType, language)}</span>
+                            <span>·</span>
+                            <Clock className="w-3 h-3" />
+                            <span>
+                              {recipe.timeMin} {labels.mins}
+                            </span>
+                          </p>
+                        </Link>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            soundEngine.play('tick');
+                            onToggleFavourite(recipe.id);
+                          }}
+                          aria-label={isFav ? 'Remove from favourites' : 'Add to favourites'}
+                          className={`p-1.5 rounded-lg ${isFav ? 'text-rose-500' : 'text-slate-400'}`}
+                        >
+                          <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
+                        </button>
+                      </div>
+                    );
+                  })}
+                </div>
+              </section>
+            ))
+          )}
+
+          {filtered.length > visibleCount && (
+            <div className="flex justify-center pt-2">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((c) => c + BATCH_SIZE)}
+                className="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold pressable"
+              >
+                Load more ({filtered.length - visibleCount} remaining)
+              </button>
+            </div>
+          )}
+        </div>
+
+        {/* A-Z Letter Jump Bar */}
+        <aside
+          aria-label="A to Z letter jump bar"
+          className="sticky top-20 flex flex-col gap-0.5 text-[11px] font-bold shrink-0"
+        >
+          {LETTERS.map((l) => {
+            const hasItems = allAvailableLetters.has(l);
+            return (
+              <button
+                key={l}
+                type="button"
+                disabled={!hasItems}
+                onClick={() => jumpToLetter(l)}
+                className={`w-6 h-5 rounded flex items-center justify-center ${
+                  hasItems
+                    ? 'text-slate-200 hover:bg-amber-500 hover:text-slate-950'
+                    : 'text-slate-600 opacity-35 cursor-default'
+                }`}
+                data-testid={`jump-${l}`}
+              >
+                {l}
+              </button>
+            );
+          })}
+        </aside>
+      </div>
+    </div>
+  );
+};

@@ -2,7 +2,9 @@ import { describe, expect, it } from 'vitest';
 import ingredientsData from '../data/ingredients.json';
 import recipesData from '../data/recipes.json';
 import { matchRecipes } from '../lib/matching';
-import type { IngredientDef, Recipe } from '../types';
+import { pickRandomRecipe, searchRecipes } from '../lib/recipeSearch';
+import { resolveSceneKind } from '../components/CookScene';
+import type { CookAction, IngredientDef, Recipe } from '../types';
 
 const ingredients = ingredientsData as IngredientDef[];
 const recipes = recipesData as Recipe[];
@@ -23,7 +25,7 @@ describe('bundled recipe and ingredient data integrity', () => {
     for (const r of recipes) {
       expect(recipeIds.has(r.id)).toBe(false);
       recipeIds.add(r.id);
-      expect(r.steps.length).toBeGreaterThan(0);
+      expect(r.steps.length).toBeGreaterThanOrEqual(6);
       expect(r.ingredients.length).toBeGreaterThan(0);
       expect(r.timeMin).toBeGreaterThan(0);
       expect(r.servings).toBeGreaterThan(0);
@@ -106,6 +108,31 @@ describe('bundled recipe and ingredient data integrity', () => {
     const maxAllowed = Math.floor(sets.length * 0.4);
     for (const [id, count] of appearanceCounts.entries()) {
       expect(count, `Recipe ${id} appeared in ${count}/30 sets`).toBeLessThanOrEqual(maxAllowed);
+    }
+  });
+
+  it('top search supports fuzzy match (panner -> paneer) and random never repeats back-to-back', () => {
+    const hits = searchRecipes('panner', recipes, ingredients);
+    expect(hits.length).toBeGreaterThan(0);
+    expect(hits.some((h) => h.recipe.name.toLowerCase().includes('paneer'))).toBe(true);
+
+    let lastId: string | null = null;
+    for (let i = 0; i < 15; i += 1) {
+      const picked = pickRandomRecipe(recipes, lastId);
+      expect(picked).not.toBeNull();
+      expect(picked?.id).not.toBe(lastId);
+      lastId = picked?.id ?? null;
+    }
+  });
+
+  it('maps every CookAction tag to a valid SVG scene', () => {
+    const actions: CookAction[] = [
+      'prep', 'wash', 'soak', 'chop', 'grind', 'mix', 'marinate', 'knead', 'rest',
+      'heat', 'temper', 'fry', 'saute', 'roast', 'boil', 'simmer', 'pressure-cook',
+      'steam', 'bake', 'deep-fry', 'grill', 'stir', 'mash', 'blend', 'garnish', 'serve',
+    ];
+    for (const act of actions) {
+      expect(resolveSceneKind(act)).toBeTruthy();
     }
   });
 });

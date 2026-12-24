@@ -8,10 +8,13 @@ export interface PersistedState {
   includeStaples: boolean;
   favouriteIds: string[];
   shoppingList: ShoppingItem[];
+  recentSearches: string[];
   language: Language;
   darkMode: boolean;
   soundMuted: boolean;
   soundVolume: number;
+  ambientCookSound: boolean;
+  reduceAnimations: boolean;
 }
 
 export const DEFAULT_PERSISTED_STATE: PersistedState = {
@@ -20,10 +23,13 @@ export const DEFAULT_PERSISTED_STATE: PersistedState = {
   includeStaples: true,
   favouriteIds: [],
   shoppingList: [],
+  recentSearches: [],
   language: 'en',
   darkMode: true,
   soundMuted: false,
   soundVolume: 0.25,
+  ambientCookSound: false,
+  reduceAnimations: false,
 };
 
 export function loadPersistedState(): PersistedState {
@@ -55,6 +61,9 @@ export function loadPersistedState(): PersistedState {
         typeof parsed.includeStaples === 'boolean' ? parsed.includeStaples : true,
       favouriteIds: Array.isArray(parsed.favouriteIds) ? parsed.favouriteIds : [],
       shoppingList,
+      recentSearches: Array.isArray(parsed.recentSearches)
+        ? parsed.recentSearches.filter((s): s is string => typeof s === 'string').slice(0, 8)
+        : [],
       language: parsed.language === 'ta' ? 'ta' : 'en',
       darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : true,
       soundMuted: typeof parsed.soundMuted === 'boolean' ? parsed.soundMuted : false,
@@ -62,6 +71,10 @@ export function loadPersistedState(): PersistedState {
         typeof parsed.soundVolume === 'number'
           ? Math.min(1, Math.max(0, parsed.soundVolume))
           : 0.25,
+      ambientCookSound:
+        typeof parsed.ambientCookSound === 'boolean' ? parsed.ambientCookSound : false,
+      reduceAnimations:
+        typeof parsed.reduceAnimations === 'boolean' ? parsed.reduceAnimations : false,
     };
   } catch {
     return DEFAULT_PERSISTED_STATE;

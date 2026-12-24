@@ -11,6 +11,8 @@ import { HomePage } from './pages/HomePage';
 import { RecipePage } from './pages/RecipePage';
 import { CookModePage } from './pages/CookModePage';
 import { PantryPage } from './pages/PantryPage';
+import { RecipesCataloguePage } from './pages/RecipesCataloguePage';
+import { SearchResultsPage } from './pages/SearchResultsPage';
 import type { IngredientDef, Recipe, ShoppingItem } from './types';
 
 const ingredients = ingredientsData as IngredientDef[];
@@ -90,8 +92,36 @@ const AnimatedRoutes: React.FC<{
             }
           />
           <Route
+            path="/recipes"
+            element={
+              <RecipesCataloguePage
+                recipes={recipes}
+                favouriteIds={state.favouriteIds}
+                language={state.language}
+                onToggleFavourite={toggleFavourite}
+              />
+            }
+          />
+          <Route
+            path="/search"
+            element={
+              <SearchResultsPage
+                recipes={recipes}
+                ingredients={ingredients}
+                language={state.language}
+              />
+            }
+          />
+          <Route
             path="/cook/:id"
-            element={<CookModePage recipes={recipes} language={state.language} />}
+            element={
+              <CookModePage
+                recipes={recipes}
+                ingredients={ingredients}
+                language={state.language}
+                reduceAnimations={state.reduceAnimations}
+              />
+            }
           />
           <Route
             path="/pantry"
@@ -184,12 +214,25 @@ export const App: React.FC = () => {
   return (
     <HashRouter>
       <Layout
+        recipes={recipes}
+        ingredients={ingredients}
+        recentSearches={state.recentSearches}
         language={state.language}
         darkMode={state.darkMode}
         soundMuted={state.soundMuted}
         soundVolume={state.soundVolume}
+        reduceAnimations={state.reduceAnimations}
         cartCount={state.shoppingList.length}
         cartBounceKey={cartBounceKey}
+        onSaveRecentSearch={(q) =>
+          setState((prev) => ({
+            ...prev,
+            recentSearches: [q, ...prev.recentSearches.filter((x) => x !== q)].slice(0, 8),
+          }))
+        }
+        onClearRecentSearches={() =>
+          setState((prev) => ({ ...prev, recentSearches: [] }))
+        }
         onOpenCart={() => setCartOpen(true)}
         onToggleLanguage={() =>
           setState((prev) => ({
@@ -208,6 +251,12 @@ export const App: React.FC = () => {
             ...prev,
             soundVolume: vol,
             soundMuted: vol <= 0,
+          }))
+        }
+        onToggleReduceAnimations={() =>
+          setState((prev) => ({
+            ...prev,
+            reduceAnimations: !prev.reduceAnimations,
           }))
         }
       >

@@ -1,13 +1,15 @@
 import React, { useEffect, useState } from 'react';
-import { NavLink, useNavigate } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import { motion, MotionConfig } from 'framer-motion';
 import {
+  BookOpen,
   ChefHat,
   Heart,
   Home,
   Languages,
   Moon,
-  Search,
+  PanelLeftClose,
+  PanelLeftOpen,
   Settings,
   ShoppingCart,
   Sun,
@@ -18,39 +20,54 @@ import {
 } from 'lucide-react';
 import { t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
-import type { Language } from '../types';
+import { TopSearchBar } from './TopSearchBar';
+import type { IngredientDef, Language, Recipe } from '../types';
 
 interface LayoutProps {
+  recipes: Recipe[];
+  ingredients: IngredientDef[];
+  recentSearches: string[];
   language: Language;
   darkMode: boolean;
   soundMuted: boolean;
   soundVolume: number;
+  reduceAnimations: boolean;
   cartCount: number;
   cartBounceKey: number;
+  onSaveRecentSearch: (q: string) => void;
+  onClearRecentSearches: () => void;
   onOpenCart: () => void;
   onToggleLanguage: () => void;
   onToggleDarkMode: () => void;
   onToggleMute: () => void;
   onChangeVolume: (vol: number) => void;
+  onToggleReduceAnimations: () => void;
   children: React.ReactNode;
 }
 
 export const Layout: React.FC<LayoutProps> = ({
+  recipes,
+  ingredients,
+  recentSearches,
   language,
   darkMode,
   soundMuted,
   soundVolume,
+  reduceAnimations,
   cartCount,
   cartBounceKey,
+  onSaveRecentSearch,
+  onClearRecentSearches,
   onOpenCart,
   onToggleLanguage,
   onToggleDarkMode,
   onToggleMute,
   onChangeVolume,
+  onToggleReduceAnimations,
   children,
 }) => {
   const labels = t(language);
-  const navigate = useNavigate();
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [online, setOnline] = useState(() =>
     typeof navigator !== 'undefined' ? navigator.onLine : true,
@@ -67,86 +84,44 @@ export const Layout: React.FC<LayoutProps> = ({
     };
   }, []);
 
-  const focusSearch = () => {
-    soundEngine.play('tick');
-    navigate('/');
-    window.setTimeout(() => {
-      const el = document.querySelector('[data-testid="ingredient-search-input"]') as HTMLInputElement | null;
-      el?.focus();
-    }, 60);
-  };
-
   return (
-    <MotionConfig reducedMotion="user">
+    <MotionConfig reducedMotion={reduceAnimations ? 'always' : 'user'}>
       <div className="min-h-screen flex flex-col text-slate-900 dark:text-slate-100 pb-20 sm:pb-0">
         <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/90 dark:bg-slate-950/85 backdrop-blur-md">
-          <div className="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-2">
-            <div className="flex items-center gap-4">
-              <NavLink
-                to="/"
-                onClick={() => soundEngine.play('tick')}
-                className="flex items-center gap-2 font-extrabold text-base pressable rounded-lg px-1"
-              >
-                <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-slate-950 shadow-sm">
-                  <ChefHat className="w-4 h-4" />
-                </span>
-                <span>{labels.appName}</span>
-              </NavLink>
+          <div className="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-2.5">
+            <NavLink
+              to="/"
+              onClick={() => soundEngine.play('tick')}
+              className="flex items-center gap-2 font-extrabold text-base pressable rounded-lg px-1 shrink-0"
+            >
+              <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-amber-500 text-slate-950 shadow-sm">
+                <ChefHat className="w-4 h-4" />
+              </span>
+              <span className="hidden sm:inline">{labels.appName}</span>
+            </NavLink>
 
-              <nav aria-label="Primary navigation" className="hidden sm:flex items-center gap-1">
-                <NavLink
-                  to="/"
-                  end
-                  onClick={() => soundEngine.play('tick')}
-                  className={({ isActive }) =>
-                    `px-3 py-1.5 rounded-lg text-sm font-semibold pressable ${
-                      isActive
-                        ? 'bg-amber-500 text-slate-950'
-                        : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
-                    }`
-                  }
-                >
-                  {labels.navHome}
-                </NavLink>
-                <NavLink
-                  to="/pantry"
-                  onClick={() => soundEngine.play('tick')}
-                  className={({ isActive }) =>
-                    `inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-semibold pressable ${
-                      isActive
-                        ? 'bg-amber-500 text-slate-950'
-                        : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
-                    }`
-                  }
-                >
-                  <Heart className="w-3.5 h-3.5" />
-                  {labels.navPantry}
-                </NavLink>
-              </nav>
-            </div>
+            <TopSearchBar
+              recipes={recipes}
+              ingredients={ingredients}
+              recentSearches={recentSearches}
+              language={language}
+              onSaveRecentSearch={onSaveRecentSearch}
+              onClearRecentSearches={onClearRecentSearches}
+            />
 
-            <div className="flex items-center gap-1.5 sm:gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
               {!online && (
                 <span
-                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300"
+                  className="inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300"
                   role="status"
                   data-testid="offline-indicator"
                 >
                   <WifiOff className="w-3.5 h-3.5" />
-                  {labels.offline}
+                  <span className="hidden md:inline">{labels.offline}</span>
                 </span>
               )}
 
-              <button
-                type="button"
-                onClick={focusSearch}
-                aria-label="Jump to ingredient search"
-                className="hidden md:inline-flex p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
-              >
-                <Search className="w-4 h-4" />
-              </button>
-
-              <div className="hidden sm:inline-flex items-center gap-1.5 px-2 py-1 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/80">
+              <div className="hidden md:inline-flex items-center gap-1.5 px-2 py-1 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/80">
                 <button
                   type="button"
                   onClick={onToggleMute}
@@ -201,7 +176,6 @@ export const Layout: React.FC<LayoutProps> = ({
                 {darkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
               </button>
 
-              {/* Sticky Top-Right Shopping Cart Button */}
               <motion.button
                 key={cartBounceKey}
                 type="button"
@@ -216,27 +190,115 @@ export const Layout: React.FC<LayoutProps> = ({
                 data-testid="header-cart-btn"
               >
                 <ShoppingCart className="w-4 h-4" />
-                <motion.span
-                  key={`badge-${cartCount}`}
-                  initial={{ scale: 0.7 }}
-                  animate={{ scale: 1 }}
-                  transition={{ duration: 0.18 }}
-                  data-testid="header-cart-badge"
-                >
-                  {cartCount}
-                </motion.span>
+                <span data-testid="header-cart-badge">{cartCount}</span>
               </motion.button>
             </div>
           </div>
         </header>
 
-        <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-5">{children}</main>
+        <div className="flex-1 max-w-7xl w-full mx-auto flex">
+          {/* Left collapsible sidebar on laptops */}
+          <aside
+            aria-label="Left sidebar navigation"
+            className={`hidden sm:flex flex-col border-r border-slate-200/80 dark:border-slate-800/80 p-2.5 gap-1.5 shrink-0 transition-all duration-200 ${
+              sidebarCollapsed ? 'w-16' : 'w-52'
+            }`}
+          >
+            <NavLink
+              to="/recipes"
+              onClick={() => soundEngine.play('tick')}
+              className={({ isActive }) =>
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`
+              }
+              data-testid="nav-recipes-link"
+            >
+              <BookOpen className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>Recipes</span>}
+            </NavLink>
 
-        {/* Thumb-friendly bottom navigation for small phones: Home, Favourites, Shopping, Settings */}
+            <NavLink
+              to="/"
+              end
+              onClick={() => soundEngine.play('tick')}
+              className={({ isActive }) =>
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`
+              }
+            >
+              <Home className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>{labels.navHome}</span>}
+            </NavLink>
+
+            <NavLink
+              to="/pantry"
+              onClick={() => soundEngine.play('tick')}
+              className={({ isActive }) =>
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`
+              }
+            >
+              <Heart className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>{labels.navPantry}</span>}
+            </NavLink>
+
+            <button
+              type="button"
+              onClick={() => setSettingsOpen(true)}
+              className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+              data-testid="sidebar-settings-btn"
+            >
+              <Settings className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>Settings</span>}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setSidebarCollapsed((c) => !c)}
+              aria-label={sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'}
+              className="mt-auto flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+            >
+              {sidebarCollapsed ? (
+                <PanelLeftOpen className="w-4 h-4 shrink-0" />
+              ) : (
+                <>
+                  <PanelLeftClose className="w-4 h-4 shrink-0" />
+                  <span>Collapse</span>
+                </>
+              )}
+            </button>
+          </aside>
+
+          <main className="flex-1 min-w-0 px-4 py-5">{children}</main>
+        </div>
+
+        {/* Thumb-friendly bottom navigation for small phones: Recipes first */}
         <nav
           aria-label="Mobile bottom navigation"
           className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md px-2 py-1.5 grid grid-cols-4 gap-1"
         >
+          <NavLink
+            to="/recipes"
+            onClick={() => soundEngine.play('tick')}
+            className={({ isActive }) =>
+              `flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold min-h-[44px] ${
+                isActive ? 'text-amber-500' : 'text-slate-500 dark:text-slate-400'
+              }`
+            }
+          >
+            <BookOpen className="w-4 h-4 mb-0.5" />
+            <span>Recipes</span>
+          </NavLink>
+
           <NavLink
             to="/"
             end
@@ -268,18 +330,6 @@ export const Layout: React.FC<LayoutProps> = ({
             type="button"
             onClick={() => {
               soundEngine.play('tick');
-              onOpenCart();
-            }}
-            className="flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold text-slate-500 dark:text-slate-400 min-h-[44px]"
-          >
-            <ShoppingCart className="w-4 h-4 mb-0.5" />
-            <span>Shopping ({cartCount})</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => {
-              soundEngine.play('tick');
               setSettingsOpen(true);
             }}
             className="flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-semibold text-slate-500 dark:text-slate-400 min-h-[44px]"
@@ -289,7 +339,6 @@ export const Layout: React.FC<LayoutProps> = ({
           </button>
         </nav>
 
-        {/* Mobile Settings Sheet */}
         {settingsOpen && (
           <div
             className="fixed inset-0 z-50 bg-black/60 flex items-end sm:items-center justify-center p-4"
@@ -332,6 +381,22 @@ export const Layout: React.FC<LayoutProps> = ({
                   className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-semibold"
                 >
                   {language === 'en' ? 'English' : 'தமிழ்'}
+                </button>
+              </div>
+              <div className="flex items-center justify-between">
+                <span className="text-sm font-medium">Reduce animations</span>
+                <button
+                  type="button"
+                  onClick={onToggleReduceAnimations}
+                  aria-pressed={reduceAnimations}
+                  className={`px-3 py-2 rounded-xl border text-xs font-semibold ${
+                    reduceAnimations
+                      ? 'bg-amber-500 text-slate-950 border-amber-500'
+                      : 'border-slate-300 dark:border-slate-700'
+                  }`}
+                  data-testid="reduce-animations-toggle"
+                >
+                  {reduceAnimations ? 'On' : 'Off'}
                 </button>
               </div>
               <div className="flex items-center justify-between gap-3">
