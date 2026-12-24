@@ -85,4 +85,4 @@ Once deployed from your repository, the live URL will be:
 - **Nutrition Facts**: Per-serving and per-100g calories, macros, micronutrients, and Good/Excellent source chips computed from ingredient data, with a "How we calculate this" panel and disclaimer.
 
 ## Live Demo
-- **Vercel**: `https://<your-project>.vercel.app` (see [DEPLOY_VERCEL.md](./DEPLOY_VERCEL.md))
+- **Vercel**: https://project-what-to-cook.vercel.app (see [DEPLOY_VERCEL.md](./DEPLOY_VERCEL.md))
