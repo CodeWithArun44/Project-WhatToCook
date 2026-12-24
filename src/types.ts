@@ -176,3 +176,25 @@ export interface MatchResult {
   usesSpoilingCount: number;
   matchingSubstitutions: RecipeSubstitution[];
 }
+
+export type DayOfWeek = 'Mon' | 'Tue' | 'Wed' | 'Thu' | 'Fri' | 'Sat' | 'Sun';
+
+export interface MealPlanSlot {
+  day: DayOfWeek;
+  meal: MealType;
+  recipeId: string;
+}
+
+export interface DietProfile {
+  diet: 'all' | 'veg' | 'vegan';
+  allergies: string[];
+  dailyCalories: number;
+  dailyProteinG: number;
+}
+
+export interface CookHistoryEntry {
+  recipeId: string;
+  cookedAt: string;
+  rating: number;
+  note?: string;
+}

@@ -3,6 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { motion, MotionConfig } from 'framer-motion';
 import {
   BookOpen,
+  Calendar,
   ChefHat,
   Globe,
   Heart,
@@ -273,6 +274,23 @@ export const Layout: React.FC<LayoutProps> = ({
             >
               <Globe className="w-4 h-4 shrink-0" />
               {!sidebarCollapsed && <span>Cuisines</span>}
+            </NavLink>
+
+            <NavLink
+              to="/planner"
+              onClick={() => soundEngine.play('tick')}
+              title="Meal Planner"
+              className={({ isActive }) =>
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`
+              }
+              data-testid="nav-planner-link"
+            >
+              <Calendar className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>Meal Planner</span>}
             </NavLink>
 
             <NavLink

@@ -16,6 +16,7 @@ import { SearchResultsPage } from './pages/SearchResultsPage';
 import { CuisinesPage } from './pages/CuisinesPage';
 import { QuickAccessPage } from './pages/QuickAccessPage';
 import { CreditsPage } from './pages/CreditsPage';
+import { PlannerPage } from './pages/PlannerPage';
 import type { IngredientDef, Recipe, ShoppingItem } from './types';
 
 const ingredients = ingredientsData as unknown as IngredientDef[];
@@ -108,6 +109,20 @@ const AnimatedRoutes: React.FC<{
           <Route
             path="/cuisines"
             element={<CuisinesPage recipes={recipes} />}
+          />
+          <Route
+            path="/planner"
+            element={
+              <PlannerPage
+                recipes={recipes}
+                ingredients={ingredients}
+                pantryIds={state.pantryIds}
+                onAddMissingToShopping={(ids) => {
+                  ids.forEach((id) => addToShoppingList(id));
+                  onOpenCart();
+                }}
+              />
+            }
           />
           <Route
             path="/quick"

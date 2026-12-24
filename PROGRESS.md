@@ -105,3 +105,6 @@
 ## Update 15
 - **Generated Dish Illustrations (`<DishArt />`)**: Added `src/lib/dishArtConfig.ts` (vessel-by-dishType mapping, cuisine palettes, ingredient shape/color lookup, deterministic PRNG) and `src/components/DishArt.tsx` (original flat/rounded SVG illustrations with optional steam for hot dishes).
 - **Card Redesign**: Updated `RecipesCataloguePage.tsx` to use a `4:3` art area with `<DishArt recipe={recipe} />` as the fallback when no licensed or local photo is present.
+
+## Update 16
+- **Tasks 1–4 (Verified)**: Audit (`validate:data`, `typecheck`, `vitest` 17/17, `playwright` 3/3, `vite build`), Clean Catalogue (582 archived, 40 fresh juices, 1,692 total), `<DishArt />` 4:3 cards, and 14 uniform 16:9 video clips (`6.23 MB`) are all in place and passing.
