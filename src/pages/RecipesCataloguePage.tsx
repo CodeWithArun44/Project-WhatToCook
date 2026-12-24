@@ -1,9 +1,30 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Clock, Heart, Search } from 'lucide-react';
+import { Clock, Heart, LayoutGrid, List, Search } from 'lucide-react';
 import { getMealLabel, getRecipeName, t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
-import type { Language, MealType, Recipe } from '../types';
+import { formatRecipeCount } from '../lib/format';
+import type { DishType, Language, MealType, Recipe } from '../types';
+
+const DISH_TYPES: DishType[] = [
+  'Breakfast',
+  'Main Course',
+  'Rice & Biryani',
+  'Noodles & Pasta',
+  'Curries & Gravies',
+  'Soups & Stews',
+  'Salads',
+  'Sandwiches & Wraps',
+  'Snacks & Starters',
+  'Breads & Flatbreads',
+  'Sides',
+  'Egg Dishes',
+  'Seafood',
+  'Desserts & Sweets',
+  'Drinks & Smoothies',
+  'Sauces, Dips & Chutneys',
+  'Baking',
+];
 
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const BATCH_SIZE = 80;
@@ -35,11 +56,37 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
   const [diet, setDiet] = useState<'all' | 'veg' | 'nonveg'>('all');
   const [mealType, setMealType] = useState<MealType | 'all'>('all');
   const [cuisine, setCuisine] = useState<string>(initialCuisine);
+  const [dishType, setDishType] = useState<DishType | 'all'>('all');
+  const [groupBy, setGroupBy] = useState<'az' | 'dishType' | 'cuisine'>('az');
+  const [viewMode, setViewMode] = useState<'grid' | 'list'>(() => {
+    try {
+      return localStorage.getItem('wtc_recipes_view') === 'list' ? 'list' : 'grid';
+    } catch {
+      return 'grid';
+    }
+  });
   const [maxTime, setMaxTime] = useState<number | null>(null);
-  const [sortOrder, setSortOrder] = useState<'az' | 'za'>('az');
+  const [sortOrder, setSortOrder] = useState<'az' | 'za' | 'quickest'>('az');
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
   const letterRefs = useRef<Map<string, HTMLElement>>(new Map());
   const favSet = useMemo(() => new Set(favouriteIds), [favouriteIds]);
+
+  const dishTypeCounts = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const r of recipes) {
+      if (r.dishType) map.set(r.dishType, (map.get(r.dishType) ?? 0) + 1);
+    }
+    return map;
+  }, [recipes]);
+
+  const toggleView = (mode: 'grid' | 'list') => {
+    setViewMode(mode);
+    try {
+      localStorage.setItem('wtc_recipes_view', mode);
+    } catch {
+      // ignore storage errors
+    }
+  };
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -47,38 +94,48 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
       if (diet === 'veg' && !r.isVeg) return false;
       if (diet === 'nonveg' && r.isVeg) return false;
       if (mealType !== 'all' && r.mealType !== mealType) return false;
+      if (dishType !== 'all' && r.dishType !== dishType) return false;
       if (cuisine !== 'all' && (r.cuisine || 'International') !== cuisine) return false;
       if (maxTime && r.timeMin > maxTime) return false;
       if (q) {
         return (
           r.name.toLowerCase().includes(q) ||
-          r.taName.toLowerCase().includes(q)
+          r.taName.toLowerCase().includes(q) ||
+          (r.aliases?.some((a) => a.toLowerCase().includes(q)) ?? false)
         );
       }
       return true;
     });
 
     return list.sort((a, b) => {
+      if (sortOrder === 'quickest') return a.timeMin - b.timeMin;
       const cmp = normalizeTitle(a.name).localeCompare(normalizeTitle(b.name), 'en', {
         sensitivity: 'base',
       });
       return sortOrder === 'az' ? cmp : -cmp;
     });
-  }, [recipes, search, diet, mealType, cuisine, maxTime, sortOrder]);
+  }, [recipes, search, diet, mealType, dishType, cuisine, maxTime, sortOrder]);
 
   const visibleRecipes = filtered.slice(0, visibleCount);
 
   const grouped = useMemo(() => {
     const groups = new Map<string, Recipe[]>();
     for (const r of visibleRecipes) {
-      const ch = normalizeTitle(r.name).charAt(0).toUpperCase();
-      const letter = /[A-Z]/.test(ch) ? ch : '#';
-      const arr = groups.get(letter) ?? [];
+      let key: string;
+      if (groupBy === 'dishType') {
+        key = r.dishType || 'Main Course';
+      } else if (groupBy === 'cuisine') {
+        key = r.cuisine || 'International';
+      } else {
+        const ch = normalizeTitle(r.name).charAt(0).toUpperCase();
+        key = /[A-Z]/.test(ch) ? ch : '#';
+      }
+      const arr = groups.get(key) ?? [];
       arr.push(r);
-      groups.set(letter, arr);
+      groups.set(key, arr);
     }
     return Array.from(groups.entries());
-  }, [visibleRecipes]);
+  }, [visibleRecipes, groupBy]);
 
   const allAvailableLetters = useMemo(() => {
     const set = new Set<string>();
@@ -109,23 +166,101 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-extrabold tracking-tight">All Recipes (A–Z)</h1>
+          <h1 className="text-2xl font-extrabold tracking-tight">Recipes</h1>
           <p className="text-xs text-slate-500" data-testid="catalogue-count">
-            Showing {filtered.length} of {recipes.length} recipes
+            Showing {filtered.length} of {formatRecipeCount(recipes.length)}
           </p>
         </div>
 
+        <div className="flex items-center gap-2">
+          <div className="inline-flex rounded-xl border border-slate-300 dark:border-slate-700 overflow-hidden">
+            {(['az', 'dishType', 'cuisine'] as const).map((g) => (
+              <button
+                key={g}
+                type="button"
+                onClick={() => setGroupBy(g)}
+                className={`px-2.5 py-1.5 text-xs font-semibold ${
+                  groupBy === g
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`}
+              >
+                {g === 'az' ? 'A–Z' : g === 'dishType' ? 'Dish type' : 'Cuisine'}
+              </button>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            onClick={() => {
+              soundEngine.play('tick');
+              setSortOrder((s) =>
+                s === 'az' ? 'za' : s === 'za' ? 'quickest' : 'az',
+              );
+            }}
+            className="px-3 py-1.5 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold pressable"
+            data-testid="catalogue-sort-btn"
+          >
+            Sort: {sortOrder === 'az' ? 'A → Z' : sortOrder === 'za' ? 'Z → A' : 'Quickest'}
+          </button>
+
+          <div className="inline-flex rounded-xl border border-slate-300 dark:border-slate-700 overflow-hidden">
+            <button
+              type="button"
+              onClick={() => toggleView('grid')}
+              aria-label="Grid view"
+              className={`p-1.5 ${viewMode === 'grid' ? 'bg-amber-500 text-slate-950' : ''}`}
+            >
+              <LayoutGrid className="w-4 h-4" />
+            </button>
+            <button
+              type="button"
+              onClick={() => toggleView('list')}
+              aria-label="List view"
+              className={`p-1.5 ${viewMode === 'list' ? 'bg-amber-500 text-slate-950' : ''}`}
+            >
+              <List className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Horizontally scrollable Dish Type pill row */}
+      <div className="flex items-center gap-2 overflow-x-auto pb-1">
         <button
           type="button"
           onClick={() => {
-            soundEngine.play('tick');
-            setSortOrder((s) => (s === 'az' ? 'za' : 'az'));
+            setDishType('all');
+            setVisibleCount(BATCH_SIZE);
           }}
-          className="px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 text-xs font-bold pressable"
-          data-testid="catalogue-sort-btn"
+          className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition ${
+            dishType === 'all'
+              ? 'bg-amber-500 text-slate-950 border-amber-500'
+              : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
+          }`}
         >
-          Sort: {sortOrder === 'az' ? 'A → Z' : 'Z → A'}
+          All ({recipes.length})
         </button>
+        {DISH_TYPES.map((dt) => {
+          const count = dishTypeCounts.get(dt) ?? 0;
+          return (
+            <button
+              key={dt}
+              type="button"
+              onClick={() => {
+                setDishType(dt);
+                setVisibleCount(BATCH_SIZE);
+              }}
+              className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition ${
+                dishType === dt
+                  ? 'bg-amber-500 text-slate-950 border-amber-500'
+                  : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
+              }`}
+            >
+              {dt} ({count})
+            </button>
+          );
+        })}
       </div>
 
       {/* Simple filters + inline search */}

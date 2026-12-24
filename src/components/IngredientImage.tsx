@@ -13,10 +13,22 @@ export const IngredientImage: React.FC<IngredientImageProps> = ({
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(false);
 
+  if (ingredient?.emoji) {
+    return (
+      <span
+        className={`${sizeClass} inline-flex items-center justify-center shrink-0 rounded-md bg-slate-800/40 text-sm leading-none`}
+        role="img"
+        aria-label={ingredient.name}
+      >
+        {ingredient.emoji}
+      </span>
+    );
+  }
+
   if (!ingredient?.image || failed) {
     return (
       <span className="inline-flex items-center justify-center shrink-0" aria-hidden="true">
-        {ingredient?.emoji ?? '🥗'}
+        🥗
       </span>
     );
   }

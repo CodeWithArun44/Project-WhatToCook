@@ -106,10 +106,31 @@ export interface RecipeStep {
   action?: CookAction;
 }
 
+export type DishType =
+  | 'Breakfast'
+  | 'Main Course'
+  | 'Rice & Biryani'
+  | 'Noodles & Pasta'
+  | 'Curries & Gravies'
+  | 'Soups & Stews'
+  | 'Salads'
+  | 'Sandwiches & Wraps'
+  | 'Snacks & Starters'
+  | 'Breads & Flatbreads'
+  | 'Sides'
+  | 'Egg Dishes'
+  | 'Seafood'
+  | 'Desserts & Sweets'
+  | 'Drinks & Smoothies'
+  | 'Sauces, Dips & Chutneys'
+  | 'Baking';
+
 export interface Recipe {
   id: string;
   name: string;
   taName: string;
+  aliases?: string[];
+  dishType?: DishType;
   cuisine?: string;
   country?: string;
   mealType: MealType;

@@ -33,3 +33,12 @@
 - **Quick Access**: Added `src/lib/quickAccess.ts` with 12 rule-derived categories (`QUICK_ACCESS_RULES` & `QUICK_ACCESS_THRESHOLDS`), `src/pages/QuickAccessPage.tsx`, left sidebar links above Recipes, and mobile horizontal scroll row on Home.
 - **Nutrition Engine**: Added `src/lib/nutrition.ts` computing per-serving and per-100g calories, macros, and micronutrients from per-100g ingredient data, unit-to-gram conversions, 12% deep-fry oil absorption rule, Good/Excellent source chips, `"How we calculate this"` panel, and `docs/NUTRITION_REVIEW.md`.
 - **PWA**: Increased Workbox `maximumFileSizeToCacheInBytes` to 6 MiB in `vite.config.ts` so the expanded bundle is precached for offline use.
+
+## Update 7
+- **Part 1 — Sidebar & Quick Access Hub**: Removed the nested scrollable Quick Access list from the sidebar. Sidebar now has a clean flat list: Find Recipes, Recipes, Quick Access, Cuisines, My Pantry & Favourites, Settings, Credits. Added `/quick` hub page with category cards, breadcrumbs (`Quick Access > ...`), and back link.
+- **Part 2 — Recipes Page & Dish Types**: Added required `dishType` (17 fixed categories) to all 2,234 recipes. Upgraded `RecipesCataloguePage.tsx` with horizontally scrollable dish type pill tabs with counts, `Group by` (`A–Z`, `Dish type`, `Cuisine`), `Sort` (`A–Z`, `Z–A`, `Quickest`), and persisted `Grid`/`List` view toggle.
+- **Part 3 — Worldwide Recipe Names**: Renamed **362** recipes to plain Title Case names (removing banned origin/marketing prefixes), kept **5** established regional exceptions in `docs/NAMING_REVIEW.md`, preserved original names in `aliases`, and ensured case-insensitive unique names with stable IDs.
+- **Part 4 — Chinese, Japanese & World Cuisines**:
+  - **Root cause**: `Chinese` only had 20 recipes and `Japanese` (along with Korean, Thai, Vietnamese, Mexican, French, Spanish, Greek, Turkish, Lebanese, Moroccan, Ethiopian) only had 6 each.
+  - Added **303** new world recipes (total **2,234**), bringing **Chinese** to **60**, **Japanese** to **60**, and all 11 other key cuisines to **25+** each.
+- **Part 5 — Small Bugs**: Added `src/lib/format.ts` for proper singular/plural formatting and updated `IngredientImage.tsx` to display each ingredient's own distinct emoji instead of the shared generic category leaf SVG.
