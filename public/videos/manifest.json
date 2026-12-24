@@ -1,0 +1,6 @@
+{
+  "clips": [],
+  "budgetPerClipBytes": 716800,
+  "budgetTotalBytes": 20971520,
+  "note": "Place raw free-licence clips in public/videos/raw/ (see docs/VIDEO_TODO.md) and run node scripts/process-videos.mjs."
+}

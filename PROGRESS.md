@@ -49,3 +49,8 @@
   - Added `textTa?: string` to `RecipeStep` (`src/types.ts`) and full Tamil/English keys to `src/lib/i18n.ts` (`recipeNotFound`, `stepConnector`, `allSteps`, `quickIngredients`, `heatLabel`, `heatLow`, `heatMedium`, `heatHigh`, `heatNone`, `tamilComingSoon`).
 - **Part 2 (Simple Dish Names)**:
   - Stripped nationality/region/style words from **329** additional recipe names (total 2,234 recipes), kept origins in `cuisine`, kept old names in `aliases`, kept IDs stable, and preserved only the short exception list.
+
+## Update 8 — Checkpoint 2
+- **Part 1 (Real Video Backgrounds)**:
+  - `ffmpeg` is not installed on this machine; created `public/videos/manifest.json` (ready for clips), `docs/VIDEO_TODO.md` (all 26 action tags with search phrases and target filenames), and `scripts/process-videos.mjs` (4–8s seamless loop, 720p max, no audio, H.264 MP4 + WebM + JPG poster, 700 KB/clip and 20 MB total budget).
+  - SVG `CookScene` stays active as the fallback until raw clips are placed in `public/videos/raw/` and processed.
