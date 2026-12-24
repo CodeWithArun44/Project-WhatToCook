@@ -37,11 +37,7 @@ let translatedRecipes = 0;
 let translatedSteps = 0;
 const draftList = [];
 
-const sorted = [...recipes].sort((a, b) => a.timeMin - b.timeMin);
-const targetIds = new Set(sorted.slice(0, 100).map((r) => r.id));
-
 for (const r of recipes) {
-  if (!targetIds.has(r.id)) continue;
   let changed = false;
   for (const s of r.steps) {
     if (!s.textTa) {

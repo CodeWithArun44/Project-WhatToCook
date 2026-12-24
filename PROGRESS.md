@@ -77,3 +77,6 @@
 - Added `CookVideoBackground` (`src/components/CookVideoBackground.tsx`) with `manifest.json` loading, dark gradient overlay, `visibilitychange` pause/resume, `prefers-reduced-motion` / `Save-Data` / `reduceAnimations` checks, and automatic fallback to `CookScene` SVG.
 - Added `backgroundVideos` to `PersistedState` (`src/lib/storage.ts`).
 - `public/videos/raw/` has 0 clips (and `ffmpeg` is not installed); all 26 action tags remain listed in `docs/VIDEO_TODO.md` with SVG fallback active.
+
+### Task 3 — Tamil Steps for All Remaining Recipes
+- Updated `scripts/add-tamil-steps.mjs` and populated draft `textTa` steps for all remaining **2,134** recipes (total **2,234** recipes with Tamil steps, **100%** coverage), preserving exact minute numbers and marking `translationStatus: "draft"` in `docs/TAMIL_REVIEW.md`.
