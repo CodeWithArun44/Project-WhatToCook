@@ -6,6 +6,26 @@ import { soundEngine } from '../lib/sound';
 import { formatRecipeCount } from '../lib/format';
 import type { DishType, Language, MealType, Recipe } from '../types';
 
+const DISH_VISUAL: Record<string, { emoji: string; gradient: string }> = {
+  Breakfast: { emoji: '🍳', gradient: 'from-amber-500/25 via-orange-500/15 to-slate-900' },
+  'Main Course': { emoji: '🍽️', gradient: 'from-emerald-500/25 via-teal-500/15 to-slate-900' },
+  'Rice & Biryani': { emoji: '🍚', gradient: 'from-yellow-500/25 via-amber-500/15 to-slate-900' },
+  'Noodles & Pasta': { emoji: '🍜', gradient: 'from-orange-500/25 via-red-500/15 to-slate-900' },
+  'Curries & Gravies': { emoji: '🍛', gradient: 'from-rose-500/25 via-amber-500/15 to-slate-900' },
+  'Soups & Stews': { emoji: '🥣', gradient: 'from-sky-500/25 via-cyan-500/15 to-slate-900' },
+  Salads: { emoji: '🥗', gradient: 'from-lime-500/25 via-emerald-500/15 to-slate-900' },
+  'Sandwiches & Wraps': { emoji: '🥪', gradient: 'from-amber-500/25 via-yellow-500/15 to-slate-900' },
+  'Snacks & Starters': { emoji: '🥟', gradient: 'from-violet-500/25 via-fuchsia-500/15 to-slate-900' },
+  'Breads & Flatbreads': { emoji: '🫓', gradient: 'from-yellow-600/25 via-amber-500/15 to-slate-900' },
+  Sides: { emoji: '🥦', gradient: 'from-green-500/25 via-teal-500/15 to-slate-900' },
+  'Egg Dishes': { emoji: '🥚', gradient: 'from-amber-400/25 via-yellow-500/15 to-slate-900' },
+  Seafood: { emoji: '🐟', gradient: 'from-blue-500/25 via-cyan-500/15 to-slate-900' },
+  'Desserts & Sweets': { emoji: '🍮', gradient: 'from-pink-500/25 via-rose-500/15 to-slate-900' },
+  'Drinks & Smoothies': { emoji: '🥤', gradient: 'from-cyan-500/25 via-sky-500/15 to-slate-900' },
+  'Sauces, Dips & Chutneys': { emoji: '🥣', gradient: 'from-red-500/25 via-orange-500/15 to-slate-900' },
+  Baking: { emoji: '🥐', gradient: 'from-amber-500/25 via-rose-500/15 to-slate-900' },
+};
+
 const DISH_TYPES: DishType[] = [
   'Breakfast',
   'Main Course',
@@ -225,8 +245,8 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
         </div>
       </div>
 
-      {/* Horizontally scrollable Dish Type pill row */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-1">
+      {/* Horizontally scrollable Dish Type pill row (no ugly native scrollbar) */}
+      <div className="flex items-center gap-2 overflow-x-auto pb-1 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
         <button
           type="button"
           onClick={() => {
