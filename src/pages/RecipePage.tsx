@@ -4,8 +4,10 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, Check, Clock, Heart, Lightbulb, Minus, Play, Plus, ShoppingCart } from 'lucide-react';
 import { getIngredientName, getMealLabel, getRecipeName, t } from '../lib/i18n';
 import { launchFlyToCart } from '../lib/flyToCart';
+import { computeRecipeNutrition } from '../lib/nutrition';
 import { scaleQuantity } from '../lib/scale';
 import { soundEngine } from '../lib/sound';
+import { IngredientImage } from '../components/IngredientImage';
 import type { IngredientDef, Language, Recipe, ShoppingItem } from '../types';
 
 interface RecipePageProps {
@@ -38,6 +40,8 @@ export const RecipePage: React.FC<RecipePageProps> = ({
   const recipe = recipes.find((r) => r.id === id);
 
   const [servings, setServings] = useState<number>(() => recipe?.servings ?? 2);
+  const [nutritionMode, setNutritionMode] = useState<'serving' | '100g'>('serving');
+  const [showCalcInfo, setShowCalcInfo] = useState(false);
 
   const ingMap = useMemo(
     () => new Map(ingredients.map((i) => [i.id, i])),
@@ -71,6 +75,15 @@ export const RecipePage: React.FC<RecipePageProps> = ({
   }
 
   const isFav = favouriteIds.includes(recipe.id);
+  const nutrition = useMemo(
+    () => computeRecipeNutrition(recipe, ingMap),
+    [recipe, ingMap],
+  );
+  const activeNut = nutritionMode === 'serving' ? nutrition.perServing : nutrition.per100g;
+  const macroTotal = Math.max(1, activeNut.protein + activeNut.carbs + activeNut.fat);
+  const pPct = Math.round((activeNut.protein / macroTotal) * 100);
+  const cPct = Math.round((activeNut.carbs / macroTotal) * 100);
+  const fPct = Math.max(0, 100 - pPct - cPct);
   const missingItems = recipe.ingredients.filter(
     (item) => !item.optional && !availableSet.has(item.id) && !shoppingSet.has(item.id),
   );
@@ -223,15 +236,17 @@ export const RecipePage: React.FC<RecipePageProps> = ({
                 key={item.id}
                 className="py-2.5 flex flex-wrap items-center justify-between gap-2"
               >
-                <span>
-                  {def?.emoji && <span className="mr-1.5">{def.emoji}</span>}
-                  <strong>
-                    {scaled} {item.unit}
-                  </strong>{' '}
-                  {def ? getIngredientName(def, language) : item.id}
-                  {item.optional && (
-                    <span className="ml-1.5 text-xs text-slate-400">({labels.optional})</span>
-                  )}
+                <span className="flex items-center gap-2">
+                  <IngredientImage ingredient={def} sizeClass="w-6 h-6" />
+                  <span>
+                    <strong>
+                      {scaled} {item.unit}
+                    </strong>{' '}
+                    {def ? getIngredientName(def, language) : item.id}
+                    {item.optional && (
+                      <span className="ml-1.5 text-xs text-slate-400">({labels.optional})</span>
+                    )}
+                  </span>
                 </span>
 
                 <div className="flex items-center gap-2">
@@ -306,6 +321,134 @@ export const RecipePage: React.FC<RecipePageProps> = ({
             </div>
           </div>
         )}
+      </section>
+
+      {/* Nutrition Panel */}
+      <section className="glass-panel rounded-2xl p-5 space-y-4" data-testid="nutrition-panel">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-lg font-bold">Nutrition Facts</h2>
+          <div className="inline-flex rounded-lg border border-slate-700 overflow-hidden text-xs font-semibold">
+            <button
+              type="button"
+              onClick={() => setNutritionMode('serving')}
+              className={`px-3 py-1 ${
+                nutritionMode === 'serving' ? 'bg-amber-500 text-slate-950' : ''
+              }`}
+              data-testid="nut-mode-serving"
+            >
+              Per serving
+            </button>
+            <button
+              type="button"
+              onClick={() => setNutritionMode('100g')}
+              className={`px-3 py-1 ${
+                nutritionMode === '100g' ? 'bg-amber-500 text-slate-950' : ''
+              }`}
+              data-testid="nut-mode-100g"
+            >
+              Per 100 g
+            </button>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-6">
+          {/* Calorie Ring */}
+          <div className="relative w-24 h-24 flex items-center justify-center shrink-0">
+            <svg width="96" height="96" className="-rotate-90">
+              <circle cx="48" cy="48" r="40" fill="none" stroke="currentColor" strokeWidth="8" className="text-slate-800" />
+              <motion.circle
+                cx="48"
+                cy="48"
+                r="40"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="8"
+                strokeLinecap="round"
+                strokeDasharray={251}
+                initial={{ strokeDashoffset: 251 }}
+                animate={{ strokeDashoffset: Math.max(0, 251 * (1 - Math.min(1, activeNut.calories / 800))) }}
+                transition={{ duration: 0.35 }}
+                className="text-amber-500"
+              />
+            </svg>
+            <div className="absolute text-center">
+              <p className="text-lg font-extrabold leading-none" data-testid="nut-calories">
+                {Math.round(activeNut.calories)}
+              </p>
+              <p className="text-[10px] text-slate-400">kcal</p>
+            </div>
+          </div>
+
+          {/* Macro Bar */}
+          <div className="flex-1 min-w-[200px] space-y-2">
+            <div className="h-3 rounded-full overflow-hidden flex bg-slate-800">
+              <div style={{ width: `${pPct}%` }} className="bg-emerald-500" title={`Protein ${pPct}%`} />
+              <div style={{ width: `${cPct}%` }} className="bg-amber-500" title={`Carbs ${cPct}%`} />
+              <div style={{ width: `${fPct}%` }} className="bg-rose-500" title={`Fat ${fPct}%`} />
+            </div>
+            <div className="grid grid-cols-3 gap-2 text-xs">
+              <div>
+                <span className="text-emerald-400 font-bold">Protein {activeNut.protein}g</span>
+                <p className="text-[11px] text-slate-400">{pPct}%</p>
+              </div>
+              <div>
+                <span className="text-amber-400 font-bold">Carbs {activeNut.carbs}g</span>
+                <p className="text-[11px] text-slate-400">{cPct}%</p>
+              </div>
+              <div>
+                <span className="text-rose-400 font-bold">Fat {activeNut.fat}g</span>
+                <p className="text-[11px] text-slate-400">{fPct}%</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs pt-2 border-t border-slate-800">
+          <div>Fibre: <strong>{activeNut.fibre}g</strong></div>
+          <div>Sat. Fat: <strong>{activeNut.satFat}g</strong></div>
+          <div>Sugar: <strong>{activeNut.sugar}g</strong></div>
+          <div>Sodium: <strong>{Math.round(activeNut.sodiumMg)}mg</strong></div>
+          <div>Iron: <strong>{activeNut.ironMg}mg</strong></div>
+          <div>Calcium: <strong>{Math.round(activeNut.calciumMg)}mg</strong></div>
+          <div>Potassium: <strong>{Math.round(activeNut.potassiumMg)}mg</strong></div>
+          <div>Vit C: <strong>{activeNut.vitCMg}mg</strong></div>
+        </div>
+
+        {(nutrition.excellentSources.length > 0 || nutrition.goodSources.length > 0) && (
+          <div className="flex flex-wrap gap-1.5 text-[11px]">
+            {nutrition.excellentSources.map((s) => (
+              <span key={s} className="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-semibold">
+                Excellent source of {s}
+              </span>
+            ))}
+            {nutrition.goodSources.map((s) => (
+              <span key={s} className="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-semibold">
+                Good source of {s}
+              </span>
+            ))}
+          </div>
+        )}
+
+        <div className="pt-2 border-t border-slate-800 space-y-2">
+          <button
+            type="button"
+            onClick={() => setShowCalcInfo((o) => !o)}
+            className="text-xs font-semibold text-amber-400 hover:underline"
+          >
+            {showCalcInfo ? 'Hide calculation details' : 'How we calculate this'}
+          </button>
+          {showCalcInfo && (
+            <p className="text-[11px] text-slate-400 leading-relaxed">
+              Values are computed from per-100 g ingredient data (USDA FoodData Central for core
+              staples/proteins and category estimates otherwise), converted using standard unit
+              weights and a 12% oil-absorption rule for deep-frying, compared against a 2,000 kcal
+              Daily Value reference.
+            </p>
+          )}
+          <p className="text-[11px] text-slate-500 italic">
+            Approximate values for general information, not medical or dietary advice.
+          </p>
+        </div>
       </section>
     </div>
   );

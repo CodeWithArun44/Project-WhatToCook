@@ -1,5 +1,5 @@
 import React, { useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Clock, Heart, Search } from 'lucide-react';
 import { getMealLabel, getRecipeName, t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
@@ -29,9 +29,12 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
   onToggleFavourite,
 }) => {
   const labels = t(language);
+  const [searchParams] = useSearchParams();
+  const initialCuisine = searchParams.get('cuisine') ?? 'all';
   const [search, setSearch] = useState('');
   const [diet, setDiet] = useState<'all' | 'veg' | 'nonveg'>('all');
   const [mealType, setMealType] = useState<MealType | 'all'>('all');
+  const [cuisine, setCuisine] = useState<string>(initialCuisine);
   const [maxTime, setMaxTime] = useState<number | null>(null);
   const [sortOrder, setSortOrder] = useState<'az' | 'za'>('az');
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
@@ -44,6 +47,7 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
       if (diet === 'veg' && !r.isVeg) return false;
       if (diet === 'nonveg' && r.isVeg) return false;
       if (mealType !== 'all' && r.mealType !== mealType) return false;
+      if (cuisine !== 'all' && (r.cuisine || 'International') !== cuisine) return false;
       if (maxTime && r.timeMin > maxTime) return false;
       if (q) {
         return (
@@ -60,7 +64,7 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
       });
       return sortOrder === 'az' ? cmp : -cmp;
     });
-  }, [recipes, search, diet, mealType, maxTime, sortOrder]);
+  }, [recipes, search, diet, mealType, cuisine, maxTime, sortOrder]);
 
   const visibleRecipes = filtered.slice(0, visibleCount);
 

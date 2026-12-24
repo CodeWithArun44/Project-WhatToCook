@@ -1,0 +1,343 @@
+# Tamil Label Review
+
+The following 339 world ingredients currently fall back to their English name and need native Tamil review:
+
+- `miso_paste` (Miso Paste) — other
+- `gochujang` (Gochujang) — spices
+- `gochugaru` (Gochugaru) — spices
+- `fish_sauce` (Fish Sauce) — other
+- `coconut_aminos` (Coconut Aminos) — other
+- `bok_choy` (Bok Choy) — vegetables
+- `napa_cabbage` (Napa Cabbage) — vegetables
+- `daikon` (Daikon Radish) — vegetables
+- `shiitake` (Shiitake Mushroom) — vegetables
+- `enoki` (Enoki Mushroom) — vegetables
+- `bamboo_shoots_canned` (Sliced Bamboo Shoots) — vegetables
+- `water_chestnut` (Water Chestnut) — vegetables
+- `edamame` (Edamame) — grains
+- `tempeh` (Tempeh) — other
+- `seitan` (Seitan) — other
+- `nori` (Nori Seaweed) — other
+- `kombu` (Kombu Kelp) — other
+- `mirin` (Mirin) — other
+- `rice_vinegar` (Rice Vinegar) — other
+- `sesame_paste` (Chinese Sesame Paste) — other
+- `hoisin_sauce` (Hoisin Sauce) — other
+- `oyster_sauce` (Oyster Sauce) — other
+- `thai_basil` (Thai Basil) — vegetables
+- `galangal_slice` (Fresh Galangal) — spices
+- `kaffir_lime_zest` (Makrut Lime Peel) — spices
+- `shrimp_paste` (Shrimp Paste) — other
+- `palm_sugar` (Thai Palm Sugar) — other
+- `udon_noodles` (Udon Noodles) — grains
+- `soba_noodles` (Soba Noodles) — grains
+- `glass_noodles` (Glass Noodles) — grains
+- `rice_paper` (Rice Paper Wrappers) — grains
+- `wonton_wrappers` (Wonton Wrappers) — grains
+- `jasmine_rice` (Jasmine Rice) — grains
+- `sushi_rice` (Japanese Short-Grain Rice) — grains
+- `kimchi` (Kimchi) — vegetables
+- `tahini` (Tahini) — other
+- `harissa` (Harissa Paste) — spices
+- `zaatar` (Zaatar) — spices
+- `berbere` (Berbere Spice) — spices
+- `ras_el_hanout` (Ras el Hanout) — spices
+- `dukkah` (Dukkah) — spices
+- `preserved_lemon` (Preserved Lemon) — vegetables
+- `pomegranate_molasses` (Pomegranate Molasses) — other
+- `kalamata_olives` (Black Olives) — vegetables
+- `green_olives` (Green Olives) — vegetables
+- `capers` (Capers) — vegetables
+- `artichoke` (Artichoke Hearts) — vegetables
+- `eggplant_globe` (Globe Eggplant) — vegetables
+- `bulgur` (Bulgur Wheat) — grains
+- `freekeh` (Freekeh) — grains
+- `farro` (Farro) — grains
+- `polenta` (Polenta (Cornmeal)) — grains
+- `orzo` (Orzo Pasta) — grains
+- `halloumi` (Halloumi Cheese) — dairy
+- `labneh` (Labneh) — dairy
+- `parmesan` (Parmesan Cheese) — dairy
+- `pecorino` (Pecorino Romano) — dairy
+- `mascarpone` (Mascarpone) — dairy
+- `prosciutto` (Prosciutto) — non-veg
+- `chorizo` (Chorizo Sausage) — non-veg
+- `pancetta` (Pancetta) — non-veg
+- `lamb_shoulder` (Lamb Shoulder) — non-veg
+- `anchovy_fillet` (Cured Anchovy Fillets) — non-veg
+- `pine_nuts` (Pine Nuts) — other
+- `hazelnut` (Hazelnuts) — other
+- `phyllo_dough` (Phyllo Pastry) — grains
+- `injera_base` (Teff Flour) — grains
+- `plantain_green` (Green Plantain) — vegetables
+- `cassava_yuca` (Yuca Root) — vegetables
+- `corn_tortilla` (Corn Tortillas) — grains
+- `flour_tortilla` (Flour Tortillas) — grains
+- `masa_harina` (Masa Harina) — grains
+- `black_beans` (Black Beans) — grains
+- `pinto_beans` (Pinto Beans) — grains
+- `cannellini_beans` (Cannellini Beans) — grains
+- `jalapeno` (Jalapeno Pepper) — vegetables
+- `poblano` (Poblano Pepper) — vegetables
+- `chipotle` (Chipotle in Adobo) — spices
+- `tomatillo` (Tomatillo) — vegetables
+- `aji_amarillo` (Aji Amarillo Paste) — spices
+- `queso_fresco` (Queso Fresco) — dairy
+- `cotija` (Cotija Cheese) — dairy
+- `maple_syrup` (Maple Syrup) — other
+- `molasses` (Blackstrap Molasses) — other
+- `allspice` (Allspice (Pimento)) — spices
+- `scotch_bonnet` (Scotch Bonnet Pepper) — vegetables
+- `jerk_seasoning` (Jerk Seasoning) — spices
+- `cajun_spice` (Cajun Seasoning) — spices
+- `old_bay` (Seafood Seasoning) — spices
+- `worcestershire` (Worcestershire Sauce) — other
+- `bbq_sauce` (Barbecue Sauce) — other
+- `dijon_mustard` (Dijon Mustard) — other
+- `apple_cider` (Apple Cider) — other
+- `cranberries` (Dried Cranberries) — other
+- `pecans` (Pecans) — other
+- `sweet_pickle_relish` (Dill Pickles) — vegetables
+- `bacon` (Smoked Bacon) — non-veg
+- `ground_turkey` (Ground Turkey) — non-veg
+- `cod_fillet` (Cod Fillet) — non-veg
+- `shrimp_large` (Jumbo Shrimp) — non-veg
+- `scallops` (Sea Scallops) — non-veg
+- `kale` (Kale) — vegetables
+- `brussels_sprouts` (Brussels Sprouts) — vegetables
+- `asparagus` (Asparagus) — vegetables
+- `fennel_bulb` (Fennel Bulb) — vegetables
+- `shallot_french` (French Banana Shallot) — vegetables
+- `chives` (Fresh Chives) — vegetables
+- `tarragon` (Tarragon) — spices
+- `sage` (Fresh Sage) — spices
+- `marjoram` (Marjoram) — spices
+- `caraway` (Caraway Seeds) — spices
+- `juniper_berries` (Juniper Berries) — spices
+- `sauerkraut` (Sauerkraut) — vegetables
+- `beet_pickled` (Golden Beetroot) — vegetables
+- `celeriac` (Celeriac) — vegetables
+- `swede` (Rutabaga (Swede)) — vegetables
+- `rye_flour` (Dark Rye Flour) — grains
+- `spelt_flour` (Spelt Flour) — grains
+- `buckwheat` (Buckwheat Groats) — grains
+- `pearl_barley` (Pearl Barley) — grains
+- `sourdough_bread` (Sourdough Bread) — grains
+- `baguette` (French Baguette) — grains
+- `brioche` (Brioche Bun) — grains
+- `puff_pastry` (Puff Pastry Sheet) — grains
+- `egg_noodles_wide` (Wide Egg Noodles) — grains
+- `gruyere` (Gruyere Cheese) — dairy
+- `brie` (Brie Cheese) — dairy
+- `blue_cheese` (Blue Cheese) — dairy
+- `crème_fraiche` (Creme Fraiche) — dairy
+- `buttermilk_cultured` (Kefir / Cultured Milk) — dairy
+- `smoked_salmon` (Smoked Salmon) — non-veg
+- `herring` (Pickled Herring) — non-veg
+- `trout` (Rainbow Trout) — non-veg
+- `sausage_pork` (Bratwurst / Pork Sausage) — non-veg
+- `veal_cutlet` (Beef Sirloin Steak) — non-veg
+- `vegemite` (Yeast Extract Spread) — other
+- `macadamia` (Macadamia Nuts) — other
+- `watercress` (Watercress) — vegetables
+- `arugula` (Arugula (Rocket)) — vegetables
+- `radicchio` (Radicchio) — vegetables
+- `endive` (Belgian Endive) — vegetables
+- `swiss_chard` (Swiss Chard) — vegetables
+- `collard_greens` (Collard Greens) — vegetables
+- `mustard_greens` (Mustard Greens (Sarson)) — vegetables
+- `turnip_greens` (Turnip Greens) — vegetables
+- `okra_baby` (Baby Okra) — vegetables
+- `pattypan_squash` (Pattypan Squash) — vegetables
+- `butternut_squash` (Butternut Squash) — vegetables
+- `acorn_squash` (Acorn Squash) — vegetables
+- `spaghetti_squash` (Spaghetti Squash) — vegetables
+- `delicata_squash` (Delicata Squash) — vegetables
+- `sun_dried_tomato` (Sun-Dried Tomatoes) — vegetables
+- `roasted_red_pepper` (Roasted Red Pepper) — vegetables
+- `banana_pepper` (Banana Pepper) — vegetables
+- `serrano_chilli` (Serrano Chilli) — vegetables
+- `habanero` (Habanero Pepper) — vegetables
+- `thai_bird_chilli` (Bird Eye Chilli) — vegetables
+- `pearl_onion` (Pearl Onions) — vegetables
+- `sweet_onion` (Vidalia Sweet Onion) — vegetables
+- `red_radish_french` (Breakfast Radish) — vegetables
+- `horseradish` (Fresh Horseradish) — vegetables
+- `ginger_young` (Young Pickled Ginger) — vegetables
+- `taro_leaves` (Taro Leaves (Patra)) — vegetables
+- `winged_bean` (Winged Beans) — vegetables
+- `yardlong_bean` (Long Beans (Lobia)) — vegetables
+- `fava_beans` (Fava Beans) — vegetables
+- `lima_beans` (Lima Beans) — grains
+- `navy_beans` (Navy Beans) — grains
+- `adzuki_beans` (Adzuki Red Beans) — grains
+- `mung_sprouts` (Bean Sprouts) — vegetables
+- `alfalfa_sprouts` (Alfalfa Sprouts) — vegetables
+- `lotus_root_fresh` (Fresh Lotus Root) — vegetables
+- `jicama` (Jicama) — vegetables
+- `plantain_sweet` (Sweet Yellow Plantain) — vegetables
+- `passion_fruit` (Passion Fruit) — vegetables
+- `star_fruit` (Star Fruit (Carambola)) — vegetables
+- `lychee` (Lychee) — vegetables
+- `dragon_fruit` (Dragon Fruit) — vegetables
+- `persimmon` (Persimmon) — vegetables
+- `fig_fresh` (Fresh Figs) — vegetables
+- `pear` (Pear) — vegetables
+- `peach` (Peach) — vegetables
+- `plum` (Plum) — vegetables
+- `apricot_dried` (Dried Apricots) — other
+- `prune` (Prunes) — other
+- `blueberry` (Blueberries) — vegetables
+- `strawberry` (Strawberries) — vegetables
+- `raspberry` (Raspberries) — vegetables
+- `blackberry` (Blackberries) — vegetables
+- `kiwi` (Kiwi) — vegetables
+- `grapefruit` (Grapefruit) — vegetables
+- `blood_orange` (Blood Orange) — vegetables
+- `kumquat` (Kumquat) — vegetables
+- `pomelo` (Pomelo) — vegetables
+- `tamarillo` (Tamarillo) — vegetables
+- `chayote_leaf` (Chayote Shoots) — vegetables
+- `amaranth_grain` (Amaranth Grain (Rajgira)) — grains
+- `teff_grain` (Whole Teff Grain) — grains
+- `millet_proso` (Proso Millet) — grains
+- `wild_rice` (Wild Rice) — grains
+- `arborio_rice` (Arborio Risotto Rice) — grains
+- `paella_rice` (Bomba Paella Rice) — grains
+- `black_rice` (Forbidden Black Rice) — grains
+- `glutinous_flour` (Glutinous Rice Flour) — grains
+- `tapioca_starch` (Tapioca Starch) — grains
+- `potato_starch` (Potato Starch) — grains
+- `almond_flour` (Almond Flour) — grains
+- `coconut_flour` (Coconut Flour) — grains
+- `semolina_coarse` (Coarse Semolina) — grains
+- `pita_bread` (Pita Bread) — grains
+- `lavash` (Lavash Flatbread) — grains
+- `bagel` (Plain Bagel) — grains
+- `english_muffin` (English Muffin) — grains
+- `croissant` (Butter Croissant) — grains
+- `ciabatta` (Ciabatta Roll) — grains
+- `focaccia` (Focaccia Bread) — grains
+- `lasagna_sheets` (Lasagna Sheets) — grains
+- `fettuccine` (Fettuccine) — grains
+- `fusilli` (Fusilli) — grains
+- `rigatoni` (Rigatoni) — grains
+- `ramen_noodles` (Ramen Noodles) — grains
+- `vermicelli_wheat` (Roasted Wheat Vermicelli) — grains
+- `oat_milk` (Oat Milk) — dairy
+- `almond_milk` (Almond Milk) — dairy
+- `soy_milk` (Soy Milk) — dairy
+- `goat_cheese` (Goat Cheese (Chevre)) — dairy
+- `swiss_cheese` (Swiss Cheese) — dairy
+- `provolone` (Provolone) — dairy
+- `gouda` (Gouda Cheese) — dairy
+- `camembert` (Camembert) — dairy
+- `whipped_cream` (Whipping Cream) — dairy
+- `clotted_cream` (Clotted Cream) — dairy
+- `duck_breast` (Duck Breast) — non-veg
+- `goose_meat` (Roast Goose) — non-veg
+- `venison` (Venison Steak) — non-veg
+- `rabbit_meat` (Rabbit) — non-veg
+- `beef_brisket` (Beef Brisket) — non-veg
+- `beef_chuck` (Beef Chuck Roast) — non-veg
+- `pork_chop` (Pork Chops) — non-veg
+- `pork_tenderloin` (Pork Tenderloin) — non-veg
+- `ham_sliced` (Sliced Ham) — non-veg
+- `salami` (Salami) — non-veg
+- `pepperoni` (Pepperoni) — non-veg
+- `halibut` (Halibut Fillet) — non-veg
+- `haddock` (Haddock) — non-veg
+- `snapper` (Red Snapper) — non-veg
+- `sea_bass` (Sea Bass) — non-veg
+- `mahi_mahi` (Mahi Mahi) — non-veg
+- `swordfish` (Swordfish Steak) — non-veg
+- `lobster` (Lobster Tail) — non-veg
+- `crayfish` (Crawfish) — non-veg
+- `oysters` (Fresh Oysters) — non-veg
+- `smoked_paprika_hot` (Hot Smoked Paprika) — spices
+- `cayenne_pepper` (Cayenne Pepper) — spices
+- `white_mustard` (Yellow Mustard Seeds) — spices
+- `celery_salt` (Celery Salt) — spices
+- `garlic_salt` (Garlic Salt) — spices
+- `italian_seasoning` (Italian Herb Blend) — spices
+- `herbes_de_provence` (Herbes de Provence) — spices
+- `chinese_five_spice_blend` (Five Spice Blend) — spices
+- `togarashi` (Shichimi Togarashi) — spices
+- `furikake` (Furikake Rice Seasoning) — spices
+- `sumac_ground` (Ground Sumac Berry) — spices
+- `annatto` (Annatto (Achiote)) — spices
+- `epazote` (Epazote) — spices
+- `cilantro_root` (Coriander Root) — spices
+- `lemongrass_powder` (Lemongrass Powder) — spices
+- `wasabi` (Wasabi Paste) — spices
+- `horseradish_cream` (Horseradish Sauce) — other
+- `tahini_dark` (Roasted Sesame Tahini) — other
+- `almond_butter` (Almond Butter) — other
+- `cashew_butter` (Cashew Butter) — other
+- `sunflower_butter` (Sunflower Seed Butter) — other
+- `hazelnut_spread` (Chocolate Hazelnut Spread) — other
+- `balsamic_vinegar` (Balsamic Vinegar) — other
+- `red_wine_vinegar` (Red Wine Vinegar) — other
+- `sherry_vinegar` (Sherry Vinegar) — other
+- `teriyaki_sauce` (Teriyaki Sauce) — other
+- `sweet_chilli_sauce` (Thai Sweet Chilli Sauce) — other
+- `sriracha` (Sriracha Sauce) — other
+- `sambal_oelek` (Sambal Oelek) — other
+- `pesto_basil` (Basil Pesto) — other
+- `marinara_sauce` (Marinara Tomato Sauce) — other
+- `olive_tapenade` (Olive Tapenade) — other
+- `hummus` (Classic Hummus) — other
+- `guacamole` (Fresh Guacamole) — other
+- `salsa_roja` (Salsa Roja) — other
+- `coconut_cream` (Thick Coconut Cream) — other
+- `agave_nectar` (Agave Syrup) — other
+- `golden_syrup` (Golden Syrup) — other
+- `corn_syrup` (Light Corn Syrup) — other
+- `matcha` (Matcha Green Tea Powder) — other
+- `chai_spice` (Masala Chai Blend) — spices
+- `nutritional_yeast` (Nutritional Yeast) — other
+- `agar_agar` (Agar Agar) — other
+- `gelatin` (Unflavored Gelatin) — other
+- `pectin` (Fruit Pectin) — other
+- `capelin_roe` (Tobiko / Fish Roe) — non-veg
+- `surimi` (Crab Stick (Surimi)) — non-veg
+- `duck_fat` (Rendered Duck Fat) — other
+- `avocado_oil` (Avocado Oil) — other
+- `canola_oil` (Canola Oil) — other
+- `peanut_oil` (Roasted Peanut Oil) — other
+- `walnut_oil` (Walnut Oil) — other
+- `truffle_oil` (Truffle Oil) — other
+- `pine_vinegar` (Malt Vinegar) — other
+- `mirin_sweet` (Aji-Mirin) — other
+- `sake_cooking` (Cooking Sake) — other
+- `shaoxing_wine` (Shaoxing Cooking Wine) — other
+- `white_wine_cooking` (Dry White Wine) — other
+- `red_wine_cooking` (Dry Red Wine) — other
+- `vegetable_broth` (Vegetable Stock) — other
+- `chicken_broth` (Chicken Stock) — other
+- `beef_broth` (Beef Stock) — other
+- `dashi_stock` (Dashi Broth) — other
+- `miso_red` (Red Akadashi Miso) — other
+- `black_bean_paste` (Fermented Black Bean Paste) — other
+- `chili_oil` (Crispy Chili Oil) — other
+- `curry_paste_red` (Thai Red Curry Paste) — spices
+- `curry_paste_green` (Thai Green Curry Paste) — spices
+- `curry_paste_yellow` (Thai Yellow Curry Paste) — spices
+- `laksa_paste` (Laksa Paste) — spices
+- `rendang_paste` (Rendang Spice Paste) — spices
+- `tandoori_paste` (Tandoori Paste) — spices
+- `tikka_paste` (Tikka Masala Paste) — spices
+- `mole_paste` (Oaxacan Mole Paste) — spices
+- `zaatar_oil` (Herb Olive Oil) — other
+- `pickled_jalapenos` (Pickled Jalapenos) — vegetables
+- `capers_salted` (Salted Capers) — vegetables
+- `bamboo_dried` (Dried Bamboo Tips) — vegetables
+- `sea_lettuce` (Wakame Seaweed) — vegetables
+- `lotus_seeds` (Makhana (Fox Nuts)) — other
+- `water_lily_seeds` (Popped Lotus Seeds) — other
+- `pumpkin_puree` (Pumpkin Puree) — vegetables
+- `chestnuts` (Roasted Chestnuts) — other
+- `hazelnut_oil` (Hazelnut Oil) — other
+- `pecan_oil` (Toasted Pecan Meal) — other
+- `brazil_nuts` (Brazil Nuts) — other
+- `pine_kernels` (Cedar Nuts) — other

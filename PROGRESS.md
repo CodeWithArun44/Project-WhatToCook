@@ -25,3 +25,11 @@
 ## Known Issues
 - `npm.cmd` is used in this PowerShell environment because execution policy blocks `npm.ps1`.
 - Lighthouse CLI is not installed globally.
+
+## Update 6
+- **World Cuisines & Ingredients**: Expanded to **705 canonical ingredients** (with Tamil fallback to English documented in `docs/TAMIL_REVIEW.md`) and **1,931 recipes** across **39 cuisines** (including Indian, Italian, Mexican, Japanese, Thai, Chinese, Korean, French, Spanish, Greek, Turkish, Lebanese, Moroccan, Ethiopian, American, British, and more).
+- **Cuisines Browser**: Added `src/pages/CuisinesPage.tsx` with cuisine cards, recipe counts, and `?cuisine=` filtering in the A-Z catalogue.
+- **Ingredient Images & Credits**: Added 6 original category SVG illustrations in `public/ingredients/*.svg`, `src/components/IngredientImage.tsx` with fallback, `CREDITS.md`, `src/pages/CreditsPage.tsx`, and `docs/IMAGES_TODO.md`.
+- **Quick Access**: Added `src/lib/quickAccess.ts` with 12 rule-derived categories (`QUICK_ACCESS_RULES` & `QUICK_ACCESS_THRESHOLDS`), `src/pages/QuickAccessPage.tsx`, left sidebar links above Recipes, and mobile horizontal scroll row on Home.
+- **Nutrition Engine**: Added `src/lib/nutrition.ts` computing per-serving and per-100g calories, macros, and micronutrients from per-100g ingredient data, unit-to-gram conversions, 12% deep-fry oil absorption rule, Good/Excellent source chips, `"How we calculate this"` panel, and `docs/NUTRITION_REVIEW.md`.
+- **PWA**: Increased Workbox `maximumFileSizeToCacheInBytes` to 6 MiB in `vite.config.ts` so the expanded bundle is precached for offline use.

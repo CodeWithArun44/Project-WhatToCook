@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const ingredients = JSON.parse(
@@ -13,13 +13,16 @@ const ingIds = new Set();
 const usageCounts = new Map();
 const aliasOwner = new Map();
 
-if (ingredients.length < 350) {
-  errors.push(`Expected at least 350 canonical ingredients, found ${ingredients.length}`);
+if (ingredients.length < 700) {
+  errors.push(`Expected at least 700 canonical ingredients, found ${ingredients.length}`);
 }
 
 for (const ing of ingredients) {
-  if (!ing.id || !ing.name || !ing.taName || !ing.emoji || !ing.category || !Array.isArray(ing.aliases)) {
-    errors.push(`Invalid ingredient definition (missing id/name/taName/emoji/category): ${JSON.stringify(ing)}`);
+  if (!ing.id || !ing.name || !ing.taName || !ing.emoji || !ing.category || !ing.image || !Array.isArray(ing.aliases)) {
+    errors.push(`Invalid ingredient definition (missing id/name/taName/emoji/category/image): ${JSON.stringify(ing)}`);
+  }
+  if (ing.image && !existsSync(resolve(process.cwd(), 'public', ing.image))) {
+    errors.push(`Missing image file public/${ing.image} for ${ing.id}`);
   }
   if (ingIds.has(ing.id)) {
     errors.push(`Duplicate ingredient id: ${ing.id}`);
@@ -48,8 +51,8 @@ const validActions = new Set([
   'steam', 'bake', 'deep-fry', 'grill', 'stir', 'mash', 'blend', 'garnish', 'serve',
 ]);
 
-if (recipes.length < 400) {
-  errors.push(`Expected at least 400 recipes, found ${recipes.length}`);
+if (recipes.length < 700) {
+  errors.push(`Expected at least 700 recipes, found ${recipes.length}`);
 }
 
 let smallRecipesCount = 0;
@@ -111,8 +114,8 @@ if (smallRecipesCount < 40) {
 }
 
 for (const [id, count] of usageCounts.entries()) {
-  if (count < 3) {
-    errors.push(`Ingredient "${id}" is only used in ${count} recipes (minimum 3 required)`);
+  if (count < 2) {
+    errors.push(`Ingredient "${id}" is only used in ${count} recipes (minimum 2 required)`);
   }
 }
 

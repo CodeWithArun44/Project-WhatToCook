@@ -106,7 +106,7 @@ test.describe('WhatToCook Update 4 E2E', () => {
     await expect(page.getByTestId('top-search-dropdown')).toContainText('Paneer');
 
     // ArrowDown + Enter opens highlighted recipe
-    await topSearch.click();
+    await page.waitForTimeout(200);
     await topSearch.press('ArrowDown');
     await expect(
       page.getByTestId('top-search-dropdown').getByRole('option').first(),
@@ -124,8 +124,14 @@ test.describe('WhatToCook Update 4 E2E', () => {
 
     // A-Z Recipes catalogue
     await page.getByTestId('nav-recipes-link').click();
-    await expect(page.getByTestId('catalogue-count')).toContainText('1133 recipes');
+    await expect(page.getByTestId('catalogue-count')).toContainText('1931 recipes');
     await page.getByTestId('jump-P').click();
     await expect(page.getByTestId('letter-group-P')).toBeVisible();
+
+    // Cuisines browser & Quick Access
+    await page.getByTestId('nav-cuisines-link').click();
+    await expect(page.getByTestId('cuisine-card-Italian')).toBeVisible();
+    await page.getByTestId('nav-quick-rush').click();
+    await expect(page.getByTestId('quick-access-count')).toBeVisible();
   });
 });

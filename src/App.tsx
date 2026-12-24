@@ -13,6 +13,9 @@ import { CookModePage } from './pages/CookModePage';
 import { PantryPage } from './pages/PantryPage';
 import { RecipesCataloguePage } from './pages/RecipesCataloguePage';
 import { SearchResultsPage } from './pages/SearchResultsPage';
+import { CuisinesPage } from './pages/CuisinesPage';
+import { QuickAccessPage } from './pages/QuickAccessPage';
+import { CreditsPage } from './pages/CreditsPage';
 import type { IngredientDef, Recipe, ShoppingItem } from './types';
 
 const ingredients = ingredientsData as IngredientDef[];
@@ -102,6 +105,25 @@ const AnimatedRoutes: React.FC<{
               />
             }
           />
+          <Route
+            path="/cuisines"
+            element={<CuisinesPage recipes={recipes} />}
+          />
+          <Route
+            path="/quick/:category"
+            element={
+              <QuickAccessPage
+                recipes={recipes}
+                ingredients={ingredients}
+                pantryIds={state.pantryIds}
+                includeStaples={state.includeStaples}
+                favouriteIds={state.favouriteIds}
+                language={state.language}
+                onToggleFavourite={toggleFavourite}
+              />
+            }
+          />
+          <Route path="/credits" element={<CreditsPage />} />
           <Route
             path="/search"
             element={

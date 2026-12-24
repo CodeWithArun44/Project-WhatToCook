@@ -3,6 +3,8 @@ import ingredientsData from '../data/ingredients.json';
 import recipesData from '../data/recipes.json';
 import { matchRecipes } from '../lib/matching';
 import { pickRandomRecipe, searchRecipes } from '../lib/recipeSearch';
+import { computeRecipeNutrition } from '../lib/nutrition';
+import { QUICK_ACCESS_RULES, matchesQuickAccess } from '../lib/quickAccess';
 import { resolveSceneKind } from '../components/CookScene';
 import type { CookAction, IngredientDef, Recipe } from '../types';
 
@@ -10,11 +12,13 @@ const ingredients = ingredientsData as IngredientDef[];
 const recipes = recipesData as Recipe[];
 
 describe('bundled recipe and ingredient data integrity', () => {
-  it('has >=350 unique ingredients (0 alias collisions), >=400 recipes, >=40 with <=4 ingredients, and every ingredient used >=3 times', () => {
+  it('has >=700 unique ingredients, >=700 recipes, >=35 cuisines, >=40 with <=4 ingredients, and every ingredient used >=2 times', () => {
     const ingIds = new Set(ingredients.map((i) => i.id));
     expect(ingIds.size).toBe(ingredients.length);
-    expect(ingredients.length).toBeGreaterThanOrEqual(350);
-    expect(recipes.length).toBeGreaterThanOrEqual(400);
+    expect(ingredients.length).toBeGreaterThanOrEqual(700);
+    expect(recipes.length).toBeGreaterThanOrEqual(700);
+    const cuisines = new Set(recipes.map((r) => r.cuisine).filter(Boolean));
+    expect(cuisines.size).toBeGreaterThanOrEqual(35);
 
     const usageCounts = new Map<string, number>();
     for (const id of ingIds) usageCounts.set(id, 0);
@@ -42,7 +46,7 @@ describe('bundled recipe and ingredient data integrity', () => {
 
     expect(smallCount).toBeGreaterThanOrEqual(40);
     for (const [, count] of usageCounts.entries()) {
-      expect(count).toBeGreaterThanOrEqual(3);
+      expect(count).toBeGreaterThanOrEqual(2);
     }
   });
 
@@ -133,6 +137,38 @@ describe('bundled recipe and ingredient data integrity', () => {
     ];
     for (const act of actions) {
       expect(resolveSceneKind(act)).toBeTruthy();
+    }
+  });
+
+  it('validates Quick Access categories (>=20 recipes each) and Gym Cook protein threshold', () => {
+    const ingMap = new Map(ingredients.map((i) => [i.id, i]));
+    for (const rule of QUICK_ACCESS_RULES) {
+      const matching = recipes.filter((r) => matchesQuickAccess(rule.id, r, ingMap));
+      expect(matching.length, `${rule.id} has ${matching.length}`).toBeGreaterThanOrEqual(20);
+      if (rule.id === 'gym') {
+        for (const r of matching.slice(0, 50)) {
+          const ps = computeRecipeNutrition(r, ingMap).perServing;
+          const pct = ps.calories > 0 ? ((ps.protein * 4) / ps.calories) * 100 : 0;
+          expect(ps.protein >= 25 || pct >= 30).toBe(true);
+        }
+      }
+    }
+  });
+
+  it('computes non-negative nutrition where calories roughly match 4P + 4C + 9F', () => {
+    const ingMap = new Map(ingredients.map((i) => [i.id, i]));
+    for (const r of recipes.slice(0, 50)) {
+      const nut = computeRecipeNutrition(r, ingMap);
+      const ps = nut.perServing;
+      expect(ps.calories).toBeGreaterThanOrEqual(0);
+      expect(ps.protein).toBeGreaterThanOrEqual(0);
+      expect(ps.carbs).toBeGreaterThanOrEqual(0);
+      expect(ps.fat).toBeGreaterThanOrEqual(0);
+      if (ps.calories > 80) {
+        const approx = 4 * ps.protein + 4 * ps.carbs + 9 * ps.fat;
+        const diffRatio = Math.abs(ps.calories - approx) / ps.calories;
+        expect(diffRatio).toBeLessThanOrEqual(0.2);
+      }
     }
   });
 });

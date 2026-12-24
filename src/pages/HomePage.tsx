@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Dices, Sparkles } from 'lucide-react';
 import { matchRecipes } from '../lib/matching';
+import { QUICK_ACCESS_RULES } from '../lib/quickAccess';
 import { t } from '../lib/i18n';
 import { soundEngine } from '../lib/sound';
 import { IngredientPicker } from '../components/IngredientPicker';
@@ -130,6 +131,20 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   return (
     <div className="space-y-5">
+      {/* Mobile Quick Access scrollable row */}
+      <section aria-label="Quick Access categories" className="sm:hidden -mx-4 px-4 overflow-x-auto flex gap-2.5 pb-1">
+        {QUICK_ACCESS_RULES.map((rule) => (
+          <Link
+            key={rule.id}
+            to={`/quick/${rule.id}`}
+            className={`shrink-0 rounded-xl border px-3 py-2 bg-gradient-to-r ${rule.colorClass} flex items-center gap-2 text-xs font-bold pressable`}
+          >
+            <span aria-hidden="true">{rule.emoji}</span>
+            <span>{rule.title}</span>
+          </Link>
+        ))}
+      </section>
+
       <IngredientPicker
         ingredients={ingredients}
         pantryIds={pantryIds}

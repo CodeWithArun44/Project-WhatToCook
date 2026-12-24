@@ -77,3 +77,9 @@ Once deployed from your repository, the live URL will be:
 - Add JSON export/import for backing up pantry & favourites across browsers.
 - Add nutritional estimates per serving.
 - Add a shopping list view generated from "Almost there" missing items.
+
+## Update 6 Highlights
+- **39 World Cuisines & 1,931 Recipes**: Browse dishes from 39 cuisines via the **Cuisines** page or filter the A-Z **Recipes** catalogue.
+- **705 Canonical Ingredients**: Includes world ingredients, cost tiers, per-100g nutrition data, and local category SVG illustrations (`public/ingredients/`).
+- **12 Quick Access Categories**: Auto-derived collections (Bachelor's Cook, Full-Fledged Cook, Rush Cook, Low Ingredient Cook, Gym Cook, Light & Healthy, Budget Cook, Comfort Cook, Party Cook, No-Fire Cook, Kids' Lunchbox, Veg & Vegan).
+- **Nutrition Facts**: Per-serving and per-100g calories, macros, micronutrients, and Good/Excellent source chips computed from ingredient data, with a "How we calculate this" panel and disclaimer.

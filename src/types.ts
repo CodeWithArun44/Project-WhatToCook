@@ -12,6 +12,28 @@ export type IngredientCategory =
   | 'dairy'
   | 'other';
 
+export type CostTier = 'cheap' | 'medium' | 'pricey';
+
+export interface NutritionPer100g {
+  calories: number;
+  protein: number;
+  carbs: number;
+  fibre: number;
+  fat: number;
+  satFat: number;
+  sugar: number;
+  sodiumMg: number;
+  ironMg: number;
+  calciumMg: number;
+  potassiumMg: number;
+  vitAMcg: number;
+  vitCMg: number;
+  vitB12Mcg: number;
+  folateMcg: number;
+  magnesiumMg: number;
+  zincMg: number;
+}
+
 export interface IngredientDef {
   id: string;
   name: string;
@@ -20,6 +42,11 @@ export interface IngredientDef {
   isStaple: boolean;
   category?: IngredientCategory;
   emoji?: string;
+  image?: string;
+  costTier?: CostTier;
+  gramsPerUnit?: Record<string, number>;
+  nutritionPer100g?: NutritionPer100g;
+  nutritionSource?: 'USDA' | 'estimated';
 }
 
 export interface ShoppingItem {
@@ -83,6 +110,8 @@ export interface Recipe {
   id: string;
   name: string;
   taName: string;
+  cuisine?: string;
+  country?: string;
   mealType: MealType;
   isVeg: boolean;
   timeMin: number;
@@ -99,8 +128,11 @@ export interface MatchFilters {
   vegOnly?: boolean;
   nonVegOnly?: boolean;
   mealType?: MealType | 'all';
+  cuisine?: string | 'all';
   maxTimeMin?: number | null;
   avoidAllergens?: string[];
+  nutritionFilter?: 'all' | 'high_protein' | 'high_fibre' | 'low_cal' | 'low_carb';
+  nutritionSort?: 'default' | 'protein_desc' | 'fibre_desc' | 'cal_asc';
 }
 
 export interface MatchOptions {
