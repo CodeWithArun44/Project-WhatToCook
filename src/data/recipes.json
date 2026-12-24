@@ -80,7 +80,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Drinks & Smoothies",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Idli_Sambar.JPG/500px-Idli_Sambar.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "plain-dosa",
@@ -265,7 +266,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breads & Flatbreads",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Masala_Dosa_2023.jpg/500px-Masala_Dosa_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "onion-uttapam",
@@ -475,7 +477,7 @@
     "country": "India",
     "dishType": "Rice & Biryani",
     "translationStatus": "draft",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ven_pongal_with_sambar_and_chutney.jpg/330px-Ven_pongal_with_sambar_and_chutney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ven_pongal_with_sambar_and_chutney.jpg/500px-Ven_pongal_with_sambar_and_chutney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "rava-upma",
@@ -709,7 +711,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Noodles & Pasta",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/A_photo_of_Upma.jpg/500px-A_photo_of_Upma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "poha-kanda",
@@ -912,7 +915,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breakfast",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Aesthetic_Paniyaram_of_Salem.jpg/500px-Aesthetic_Paniyaram_of_Salem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "pesarattu-dosa",
@@ -1018,7 +1022,8 @@
     "cuisine": "North Indian",
     "country": "India",
     "dishType": "Breads & Flatbreads",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg/500px-Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "wheat-dosa",
@@ -1119,7 +1124,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breads & Flatbreads",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg/500px-Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "rava-dosa",
@@ -1439,7 +1445,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Sauces, Dips & Chutneys",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Chutneykarnataka.jpg/500px-Chutneykarnataka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "peanut-chutney",
@@ -1551,7 +1558,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Sauces, Dips & Chutneys",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Plain_Dosa_with_Peanut_Chutney.jpg/500px-Plain_Dosa_with_Peanut_Chutney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "mint-coriander-chutney",
