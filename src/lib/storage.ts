@@ -77,6 +77,8 @@ export function loadPersistedState(): PersistedState {
         typeof parsed.ambientCookSound === 'boolean' ? parsed.ambientCookSound : false,
       reduceAnimations:
         typeof parsed.reduceAnimations === 'boolean' ? parsed.reduceAnimations : false,
+      backgroundVideos:
+        typeof parsed.backgroundVideos === 'boolean' ? parsed.backgroundVideos : true,
     };
   } catch {
     return DEFAULT_PERSISTED_STATE;
