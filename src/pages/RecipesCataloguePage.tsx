@@ -6,24 +6,24 @@ import { soundEngine } from '../lib/sound';
 import { formatRecipeCount } from '../lib/format';
 import type { DishType, Language, MealType, Recipe } from '../types';
 
-const DISH_VISUAL: Record<string, { emoji: string; gradient: string }> = {
-  Breakfast: { emoji: '🍳', gradient: 'from-amber-500/25 via-orange-500/15 to-slate-900' },
-  'Main Course': { emoji: '🍽️', gradient: 'from-emerald-500/25 via-teal-500/15 to-slate-900' },
-  'Rice & Biryani': { emoji: '🍚', gradient: 'from-yellow-500/25 via-amber-500/15 to-slate-900' },
-  'Noodles & Pasta': { emoji: '🍜', gradient: 'from-orange-500/25 via-red-500/15 to-slate-900' },
-  'Curries & Gravies': { emoji: '🍛', gradient: 'from-rose-500/25 via-amber-500/15 to-slate-900' },
-  'Soups & Stews': { emoji: '🥣', gradient: 'from-sky-500/25 via-cyan-500/15 to-slate-900' },
-  Salads: { emoji: '🥗', gradient: 'from-lime-500/25 via-emerald-500/15 to-slate-900' },
-  'Sandwiches & Wraps': { emoji: '🥪', gradient: 'from-amber-500/25 via-yellow-500/15 to-slate-900' },
-  'Snacks & Starters': { emoji: '🥟', gradient: 'from-violet-500/25 via-fuchsia-500/15 to-slate-900' },
-  'Breads & Flatbreads': { emoji: '🫓', gradient: 'from-yellow-600/25 via-amber-500/15 to-slate-900' },
-  Sides: { emoji: '🥦', gradient: 'from-green-500/25 via-teal-500/15 to-slate-900' },
-  'Egg Dishes': { emoji: '🥚', gradient: 'from-amber-400/25 via-yellow-500/15 to-slate-900' },
-  Seafood: { emoji: '🐟', gradient: 'from-blue-500/25 via-cyan-500/15 to-slate-900' },
-  'Desserts & Sweets': { emoji: '🍮', gradient: 'from-pink-500/25 via-rose-500/15 to-slate-900' },
-  'Drinks & Smoothies': { emoji: '🥤', gradient: 'from-cyan-500/25 via-sky-500/15 to-slate-900' },
-  'Sauces, Dips & Chutneys': { emoji: '🥣', gradient: 'from-red-500/25 via-orange-500/15 to-slate-900' },
-  Baking: { emoji: '🥐', gradient: 'from-amber-500/25 via-rose-500/15 to-slate-900' },
+const DISH_VISUAL: Record<string, { emoji: string; gradient: string; photo: string }> = {
+  Breakfast: { emoji: '🍳', gradient: 'from-amber-500/25 via-orange-500/15 to-slate-900', photo: 'videos/fry.jpg' },
+  'Main Course': { emoji: '🍽️', gradient: 'from-emerald-500/25 via-teal-500/15 to-slate-900', photo: 'videos/stir.jpg' },
+  'Rice & Biryani': { emoji: '🍚', gradient: 'from-yellow-500/25 via-amber-500/15 to-slate-900', photo: 'videos/steam.jpg' },
+  'Noodles & Pasta': { emoji: '🍜', gradient: 'from-orange-500/25 via-red-500/15 to-slate-900', photo: 'videos/boiling.jpg' },
+  'Curries & Gravies': { emoji: '🍛', gradient: 'from-rose-500/25 via-amber-500/15 to-slate-900', photo: 'videos/marinatingspicies.jpg' },
+  'Soups & Stews': { emoji: '🥣', gradient: 'from-sky-500/25 via-cyan-500/15 to-slate-900', photo: 'videos/boiling.jpg' },
+  Salads: { emoji: '🥗', gradient: 'from-lime-500/25 via-emerald-500/15 to-slate-900', photo: 'videos/chopping.jpg' },
+  'Sandwiches & Wraps': { emoji: '🥪', gradient: 'from-amber-500/25 via-yellow-500/15 to-slate-900', photo: 'videos/grill.jpg' },
+  'Snacks & Starters': { emoji: '🥟', gradient: 'from-violet-500/25 via-fuchsia-500/15 to-slate-900', photo: 'videos/deepfry.jpg' },
+  'Breads & Flatbreads': { emoji: '🫓', gradient: 'from-yellow-600/25 via-amber-500/15 to-slate-900', photo: 'videos/knead.jpg' },
+  Sides: { emoji: '🥦', gradient: 'from-green-500/25 via-teal-500/15 to-slate-900', photo: 'videos/rinsing.jpg' },
+  'Egg Dishes': { emoji: '🥚', gradient: 'from-amber-400/25 via-yellow-500/15 to-slate-900', photo: 'videos/fry.jpg' },
+  Seafood: { emoji: '🐟', gradient: 'from-blue-500/25 via-cyan-500/15 to-slate-900', photo: 'videos/flame.jpg' },
+  'Desserts & Sweets': { emoji: '🍮', gradient: 'from-pink-500/25 via-rose-500/15 to-slate-900', photo: 'videos/baking.jpg' },
+  'Drinks & Smoothies': { emoji: '🥤', gradient: 'from-cyan-500/25 via-sky-500/15 to-slate-900', photo: 'videos/grind.jpg' },
+  'Sauces, Dips & Chutneys': { emoji: '🥣', gradient: 'from-red-500/25 via-orange-500/15 to-slate-900', photo: 'videos/garnish.jpg' },
+  Baking: { emoji: '🥐', gradient: 'from-amber-500/25 via-rose-500/15 to-slate-900', photo: 'videos/baking.jpg' },
 };
 
 const DISH_TYPES: DishType[] = [
@@ -419,18 +419,18 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                     return (
                       <div
                         key={recipe.id}
-                        className="glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-amber-500/50 transition"
+                        className="group glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-amber-500/60 hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-500/10 transition-all duration-300"
                       >
-                        <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[16/10] w-full">
-                          <div
-                            className={`w-full h-full bg-gradient-to-br ${vis.gradient} flex items-center justify-center`}
-                          >
-                            <span className="text-5xl drop-shadow-sm" aria-hidden="true">
-                              {vis.emoji}
-                            </span>
-                          </div>
+                        <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[16/10] w-full overflow-hidden bg-slate-900">
+                          <img
+                            src={`${import.meta.env.BASE_URL || '/'}${vis.photo}`}
+                            alt={getRecipeName(recipe, language)}
+                            loading="lazy"
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                           {recipe.cuisine && (
-                            <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/55 text-[10px] font-bold text-slate-100">
+                            <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/65 backdrop-blur-sm text-[10px] font-bold text-slate-100">
                               {recipe.cuisine}
                             </span>
                           )}
