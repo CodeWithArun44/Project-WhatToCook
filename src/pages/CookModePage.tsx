@@ -122,7 +122,7 @@ export const CookModePage: React.FC<CookModePageProps> = ({
   if (!recipe || !currentStep) {
     return (
       <div className="py-10 text-center space-y-3">
-        <p className="text-slate-500">Recipe not found.</p>
+        <p className="text-slate-500">{labels.recipeNotFound}</p>
         <Link to="/" className="text-amber-500 font-semibold underline">
           {labels.backToRecipes}
         </Link>

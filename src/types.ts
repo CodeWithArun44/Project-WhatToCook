@@ -100,6 +100,7 @@ export type HeatLevel = 'low' | 'medium' | 'high' | 'none';
 
 export interface RecipeStep {
   text: string;
+  textTa?: string;
   timerSec?: number;
   minutes?: number;
   heat?: HeatLevel;

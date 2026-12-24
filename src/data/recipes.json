@@ -47401,7 +47401,7 @@
   },
   {
     "id": "home-chicken_breast-1",
-    "name": "Chicken Breast South Indian Curry",
+    "name": "Chicken Breast Curry",
     "taName": "கோழி மார்பு குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -47501,7 +47501,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Chicken Breast South Indian Curry"
+    ]
   },
   {
     "id": "home-chicken_breast-2",
@@ -47683,7 +47686,7 @@
   },
   {
     "id": "home-chicken_curry_cut-1",
-    "name": "Chicken Curry Cut South Indian Curry",
+    "name": "Chicken Curry Cut Curry",
     "taName": "கோழி கறி துண்டு குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -47783,7 +47786,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Chicken Curry Cut South Indian Curry"
+    ]
   },
   {
     "id": "home-chicken_curry_cut-2",
@@ -47977,7 +47983,7 @@
   },
   {
     "id": "home-chicken_boneless-1",
-    "name": "Boneless Chicken South Indian Curry",
+    "name": "Boneless Chicken Curry",
     "taName": "எலும்பில்லாத கோழி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -48077,7 +48083,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Boneless Chicken South Indian Curry"
+    ]
   },
   {
     "id": "home-chicken_boneless-2",
@@ -48259,7 +48268,7 @@
   },
   {
     "id": "home-chicken_liver-1",
-    "name": "Chicken Liver South Indian Curry",
+    "name": "Chicken Liver Curry",
     "taName": "கோழி ஈரல் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -48359,7 +48368,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Chicken Liver South Indian Curry"
+    ]
   },
   {
     "id": "home-chicken_liver-2",
@@ -48544,7 +48556,7 @@
   },
   {
     "id": "home-chicken_keema-1",
-    "name": "Chicken Mince (keema) South Indian Curry",
+    "name": "Chicken Mince (keema) Curry",
     "taName": "கோழி கொத்துக்கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -48645,7 +48657,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Chicken Mince (Keema) South Indian Curry"
+      "Chicken Mince (Keema) South Indian Curry",
+      "Chicken Mince (keema) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -48832,7 +48845,7 @@
   },
   {
     "id": "home-chicken_wings-1",
-    "name": "Chicken Wings South Indian Curry",
+    "name": "Chicken Wings Curry",
     "taName": "கோழி இறக்கை குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -48932,7 +48945,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Chicken Wings South Indian Curry"
+    ]
   },
   {
     "id": "home-chicken_wings-2",
@@ -49114,7 +49130,7 @@
   },
   {
     "id": "home-chicken_drumstick-1",
-    "name": "Chicken Drumsticks South Indian Curry",
+    "name": "Chicken Drumsticks Curry",
     "taName": "சிக்கன் லெக் பீஸ் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -49214,7 +49230,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Chicken Drumsticks South Indian Curry"
+    ]
   },
   {
     "id": "home-chicken_drumstick-2",
@@ -49396,7 +49415,7 @@
   },
   {
     "id": "home-mutton_curry_cut-1",
-    "name": "Mutton Curry Cut South Indian Curry",
+    "name": "Mutton Curry Cut Curry",
     "taName": "ஆட்டுக்கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -49496,7 +49515,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Mutton Curry Cut South Indian Curry"
+    ]
   },
   {
     "id": "home-mutton_curry_cut-2",
@@ -49693,7 +49715,7 @@
   },
   {
     "id": "home-mutton_keema-1",
-    "name": "Mutton Mince (keema) South Indian Curry",
+    "name": "Mutton Mince (keema) Curry",
     "taName": "ஆட்டு கொத்துக்கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -49794,7 +49816,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Mutton Mince (Keema) South Indian Curry"
+      "Mutton Mince (Keema) South Indian Curry",
+      "Mutton Mince (keema) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -49981,7 +50004,7 @@
   },
   {
     "id": "home-mutton_liver-1",
-    "name": "Mutton Liver South Indian Curry",
+    "name": "Mutton Liver Curry",
     "taName": "ஆட்டு ஈரல் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -50081,7 +50104,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Mutton Liver South Indian Curry"
+    ]
   },
   {
     "id": "home-mutton_liver-2",
@@ -50263,7 +50289,7 @@
   },
   {
     "id": "home-mutton_bones-1",
-    "name": "Mutton Soup Bones South Indian Curry",
+    "name": "Mutton Soup Bones Curry",
     "taName": "ஆட்டு எலும்பு குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -50363,7 +50389,10 @@
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Mutton Soup Bones South Indian Curry"
+    ]
   },
   {
     "id": "home-mutton_bones-2",
@@ -50545,7 +50574,7 @@
   },
   {
     "id": "home-mutton_chops-1",
-    "name": "Mutton Chops South Indian Curry",
+    "name": "Mutton Chops Curry",
     "taName": "ஆட்டு சாப்ஸ் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -50645,7 +50674,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Mutton Chops South Indian Curry"
+    ]
   },
   {
     "id": "home-mutton_chops-2",
@@ -50827,7 +50859,7 @@
   },
   {
     "id": "home-beef_curry_cut-1",
-    "name": "Beef Curry Cut South Indian Curry",
+    "name": "Beef Curry Cut Curry",
     "taName": "மாட்டுக்கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -50927,7 +50959,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Beef Curry Cut South Indian Curry"
+    ]
   },
   {
     "id": "home-beef_curry_cut-2",
@@ -51121,7 +51156,7 @@
   },
   {
     "id": "home-beef_mince-1",
-    "name": "Beef Mince South Indian Curry",
+    "name": "Beef Mince Curry",
     "taName": "மாட்டு கொத்துக்கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -51221,7 +51256,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Beef Mince South Indian Curry"
+    ]
   },
   {
     "id": "home-beef_mince-2",
@@ -51403,7 +51441,7 @@
   },
   {
     "id": "home-pork_curry_cut-1",
-    "name": "Pork Belly / Shoulder South Indian Curry",
+    "name": "Pork Belly / Shoulder Curry",
     "taName": "பன்றிக்கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -51503,7 +51541,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Pork Belly / Shoulder South Indian Curry"
+    ]
   },
   {
     "id": "home-pork_curry_cut-2",
@@ -51685,7 +51726,7 @@
   },
   {
     "id": "home-pork_ribs-1",
-    "name": "Pork Ribs South Indian Curry",
+    "name": "Pork Ribs Curry",
     "taName": "பன்றி விலா எலும்பு குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -51785,7 +51826,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Pork Ribs South Indian Curry"
+    ]
   },
   {
     "id": "home-pork_ribs-2",
@@ -51969,7 +52013,7 @@
   },
   {
     "id": "home-duck_egg-1",
-    "name": "Duck Egg South Indian Curry",
+    "name": "Duck Egg Curry",
     "taName": "வாத்து முட்டை குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -52071,7 +52115,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "aliases": [
+      "Duck Egg South Indian Curry"
+    ]
   },
   {
     "id": "home-duck_egg-2",
@@ -52257,7 +52304,7 @@
   },
   {
     "id": "home-quail_egg-1",
-    "name": "Quail Egg South Indian Curry",
+    "name": "Quail Egg Curry",
     "taName": "காடை முட்டை குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -52359,7 +52406,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "aliases": [
+      "Quail Egg South Indian Curry"
+    ]
   },
   {
     "id": "home-quail_egg-2",
@@ -52548,7 +52598,7 @@
   },
   {
     "id": "home-seer_fish-1",
-    "name": "Seer Fish (vanjaram) South Indian Curry",
+    "name": "Seer Fish (vanjaram) Curry",
     "taName": "வஞ்சிரம் மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -52651,7 +52701,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Seer Fish (Vanjaram) South Indian Curry"
+      "Seer Fish (Vanjaram) South Indian Curry",
+      "Seer Fish (vanjaram) South Indian Curry"
     ],
     "dishType": "Seafood"
   },
@@ -52845,7 +52896,7 @@
   },
   {
     "id": "home-sardine-1",
-    "name": "Sardine (mathi) South Indian Curry",
+    "name": "Sardine (mathi) Curry",
     "taName": "மத்தி மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -52948,7 +52999,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Sardine (Mathi) South Indian Curry"
+      "Sardine (Mathi) South Indian Curry",
+      "Sardine (mathi) South Indian Curry"
     ],
     "dishType": "Seafood"
   },
@@ -53142,7 +53194,7 @@
   },
   {
     "id": "home-mackerel-1",
-    "name": "Mackerel (ayila) South Indian Curry",
+    "name": "Mackerel (ayila) Curry",
     "taName": "அயிலை மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -53245,7 +53297,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Indian Mackerel (Ayila) South Indian Curry"
+      "Indian Mackerel (Ayila) South Indian Curry",
+      "Mackerel (ayila) South Indian Curry"
     ],
     "dishType": "Seafood"
   },
@@ -53439,7 +53492,7 @@
   },
   {
     "id": "home-pomfret-1",
-    "name": "Pomfret (vaval) South Indian Curry",
+    "name": "Pomfret (vaval) Curry",
     "taName": "வாவல் மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -53542,7 +53595,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Pomfret (Vaval) South Indian Curry"
+      "Pomfret (Vaval) South Indian Curry",
+      "Pomfret (vaval) South Indian Curry"
     ],
     "dishType": "Seafood"
   },
@@ -53733,7 +53787,7 @@
   },
   {
     "id": "home-tuna-1",
-    "name": "Tuna South Indian Curry",
+    "name": "Tuna Curry",
     "taName": "சூரை மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -53835,7 +53889,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Seafood"
+    "dishType": "Seafood",
+    "aliases": [
+      "Tuna South Indian Curry"
+    ]
   },
   {
     "id": "home-tuna-2",
@@ -54021,7 +54078,7 @@
   },
   {
     "id": "home-rohu-1",
-    "name": "Rohu Fish South Indian Curry",
+    "name": "Rohu Fish Curry",
     "taName": "ரோகு மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -54123,7 +54180,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Seafood"
+    "dishType": "Seafood",
+    "aliases": [
+      "Rohu Fish South Indian Curry"
+    ]
   },
   {
     "id": "home-rohu-2",
@@ -54309,7 +54369,7 @@
   },
   {
     "id": "home-catla-1",
-    "name": "Catla Fish South Indian Curry",
+    "name": "Catla Fish Curry",
     "taName": "கட்லா மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -54411,7 +54471,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Seafood"
+    "dishType": "Seafood",
+    "aliases": [
+      "Catla Fish South Indian Curry"
+    ]
   },
   {
     "id": "home-catla-2",
@@ -54600,7 +54663,7 @@
   },
   {
     "id": "home-anchovy-1",
-    "name": "Anchovy (nethili) South Indian Curry",
+    "name": "Anchovy (nethili) Curry",
     "taName": "நெத்திலி மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -54703,7 +54766,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Anchovy (Nethili) South Indian Curry"
+      "Anchovy (Nethili) South Indian Curry",
+      "Anchovy (nethili) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -54894,7 +54958,7 @@
   },
   {
     "id": "home-basa-1",
-    "name": "Basa Fillet South Indian Curry",
+    "name": "Basa Fillet Curry",
     "taName": "பாசா மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -54996,7 +55060,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Basa Fillet South Indian Curry"
+    ]
   },
   {
     "id": "home-basa-2",
@@ -55182,7 +55249,7 @@
   },
   {
     "id": "home-salmon-1",
-    "name": "Salmon South Indian Curry",
+    "name": "Salmon Curry",
     "taName": "சால்மன் மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -55284,7 +55351,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Seafood"
+    "dishType": "Seafood",
+    "aliases": [
+      "Salmon South Indian Curry"
+    ]
   },
   {
     "id": "home-salmon-2",
@@ -55473,7 +55543,7 @@
   },
   {
     "id": "home-tilapia-1",
-    "name": "Tilapia (jalebi Fish) South Indian Curry",
+    "name": "Tilapia (jalebi Fish) Curry",
     "taName": "ஜிலேபி மீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -55576,7 +55646,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Tilapia (Jalebi Fish) South Indian Curry"
+      "Tilapia (Jalebi Fish) South Indian Curry",
+      "Tilapia (jalebi Fish) South Indian Curry"
     ],
     "dishType": "Desserts & Sweets"
   },
@@ -55770,7 +55841,7 @@
   },
   {
     "id": "home-pearl_spot-1",
-    "name": "Pearl Spot (karimeen) South Indian Curry",
+    "name": "Pearl Spot (karimeen) Curry",
     "taName": "கரிமீன் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -55873,7 +55944,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Pearl Spot (Karimeen) South Indian Curry"
+      "Pearl Spot (Karimeen) South Indian Curry",
+      "Pearl Spot (karimeen) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -56064,7 +56136,7 @@
   },
   {
     "id": "home-crab-1",
-    "name": "Crab South Indian Curry",
+    "name": "Crab Curry",
     "taName": "நண்டு குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -56166,7 +56238,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Seafood"
+    "dishType": "Seafood",
+    "aliases": [
+      "Crab South Indian Curry"
+    ]
   },
   {
     "id": "home-crab-2",
@@ -56355,7 +56430,7 @@
   },
   {
     "id": "home-squid-1",
-    "name": "Squid (calamari) South Indian Curry",
+    "name": "Squid (calamari) Curry",
     "taName": "கணவாய் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -56458,7 +56533,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Squid (Calamari) South Indian Curry"
+      "Squid (Calamari) South Indian Curry",
+      "Squid (calamari) South Indian Curry"
     ],
     "dishType": "Seafood"
   },
@@ -56652,7 +56728,7 @@
   },
   {
     "id": "home-dry_fish-1",
-    "name": "Dry Fish (karuvadu) South Indian Curry",
+    "name": "Dry Fish (karuvadu) Curry",
     "taName": "கருவாடு குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -56755,7 +56831,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Dry Fish (Karuvadu) South Indian Curry"
+      "Dry Fish (Karuvadu) South Indian Curry",
+      "Dry Fish (karuvadu) South Indian Curry"
     ],
     "dishType": "Seafood"
   },
@@ -56946,7 +57023,7 @@
   },
   {
     "id": "home-dry_prawns-1",
-    "name": "Dry Prawns South Indian Curry",
+    "name": "Dry Prawns Curry",
     "taName": "உலர்ந்த இறால் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -57048,7 +57125,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Seafood"
+    "dishType": "Seafood",
+    "aliases": [
+      "Dry Prawns South Indian Curry"
+    ]
   },
   {
     "id": "home-dry_prawns-2",
@@ -57234,7 +57314,7 @@
   },
   {
     "id": "home-octopus-1",
-    "name": "Baby Octopus South Indian Curry",
+    "name": "Baby Octopus Curry",
     "taName": "ஆக்டோபஸ் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -57336,7 +57416,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Baby Octopus South Indian Curry"
+    ]
   },
   {
     "id": "home-octopus-2",
@@ -57525,7 +57608,7 @@
   },
   {
     "id": "home-clam-1",
-    "name": "Clams (matti) South Indian Curry",
+    "name": "Clams (matti) Curry",
     "taName": "மட்டி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -57628,7 +57711,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Clams (Matti) South Indian Curry"
+      "Clams (Matti) South Indian Curry",
+      "Clams (matti) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -57822,7 +57906,7 @@
   },
   {
     "id": "home-mussel-1",
-    "name": "Mussels (kallummakkaya) South Indian Curry",
+    "name": "Mussels (kallummakkaya) Curry",
     "taName": "கல்லுமிக்காய் குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -57925,7 +58009,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Mussels (Kallummakkaya) South Indian Curry"
+      "Mussels (Kallummakkaya) South Indian Curry",
+      "Mussels (kallummakkaya) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -58117,7 +58202,7 @@
   },
   {
     "id": "home-quail_meat-1",
-    "name": "Quail (kaadai) South Indian Curry",
+    "name": "Quail (kaadai) Curry",
     "taName": "காடை இறைச்சி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -58218,7 +58303,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Quail (Kaadai) South Indian Curry"
+      "Quail (Kaadai) South Indian Curry",
+      "Quail (kaadai) South Indian Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -58405,7 +58491,7 @@
   },
   {
     "id": "home-duck_meat-1",
-    "name": "Duck Meat South Indian Curry",
+    "name": "Duck Meat Curry",
     "taName": "வாத்து இறைச்சி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -58505,7 +58591,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Duck Meat South Indian Curry"
+    ]
   },
   {
     "id": "home-duck_meat-2",
@@ -58687,7 +58776,7 @@
   },
   {
     "id": "home-turkey_mince-1",
-    "name": "Turkey Mince South Indian Curry",
+    "name": "Turkey Mince Curry",
     "taName": "வான்கோழி கறி குழம்பு",
     "mealType": "lunch",
     "isVeg": false,
@@ -58787,7 +58876,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Turkey Mince South Indian Curry"
+    ]
   },
   {
     "id": "home-turkey_mince-2",
@@ -71645,7 +71737,7 @@
   },
   {
     "id": "home-five_spice-0",
-    "name": "Chinese Five Spice Spiced Potato Roast",
+    "name": "Five Spice Spiced Potato Roast",
     "taName": "ஃபைவ் ஸ்பைஸ் உருளை வறுவல்",
     "mealType": "lunch",
     "isVeg": true,
@@ -71715,11 +71807,14 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sides"
+    "dishType": "Sides",
+    "aliases": [
+      "Chinese Five Spice Spiced Potato Roast"
+    ]
   },
   {
     "id": "home-five_spice-1",
-    "name": "Chinese Five Spice Tempered Dal Bowl",
+    "name": "Five Spice Tempered Dal Bowl",
     "taName": "ஃபைவ் ஸ்பைஸ் பருப்பு",
     "mealType": "dinner",
     "isVeg": true,
@@ -71799,11 +71894,14 @@
     "substitutions": [],
     "cuisine": "North Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Chinese Five Spice Tempered Dal Bowl"
+    ]
   },
   {
     "id": "home-five_spice-2",
-    "name": "Chinese Five Spice Seasoned Rice",
+    "name": "Five Spice Seasoned Rice",
     "taName": "ஃபைவ் ஸ்பைஸ் சாதம்",
     "mealType": "lunch",
     "isVeg": true,
@@ -71883,7 +71981,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Rice & Biryani"
+    "dishType": "Rice & Biryani",
+    "aliases": [
+      "Chinese Five Spice Seasoned Rice"
+    ]
   },
   {
     "id": "home-shahi_jeera-0",
@@ -72667,7 +72768,7 @@
   },
   {
     "id": "home-masoor_dal-0",
-    "name": "Red Lentils (masoor Dal) Homestyle Curry",
+    "name": "Red Lentils (masoor Dal) Curry",
     "taName": "மைசூர் பருப்பு கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -72760,7 +72861,8 @@
     "cuisine": "North Indian",
     "country": "India",
     "aliases": [
-      "Red Lentils (Masoor Dal) Homestyle Curry"
+      "Red Lentils (Masoor Dal) Homestyle Curry",
+      "Red Lentils (masoor Dal) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -72941,7 +73043,7 @@
   },
   {
     "id": "home-urad_gota-0",
-    "name": "Whole White Urad Homestyle Curry",
+    "name": "Whole White Urad Curry",
     "taName": "முழு உளுந்து கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -73033,7 +73135,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Whole White Urad Homestyle Curry"
+    ]
   },
   {
     "id": "home-urad_gota-1",
@@ -73206,7 +73311,7 @@
   },
   {
     "id": "home-black_urad-0",
-    "name": "Whole Black Urad Homestyle Curry",
+    "name": "Whole Black Urad Curry",
     "taName": "கருப்பு உளுந்து கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -73298,7 +73403,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Whole Black Urad Homestyle Curry"
+    ]
   },
   {
     "id": "home-black_urad-1",
@@ -73471,7 +73579,7 @@
   },
   {
     "id": "home-whole_moong-0",
-    "name": "Whole Green Moong Homestyle Curry",
+    "name": "Whole Green Moong Curry",
     "taName": "பச்சை பயறு கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -73563,7 +73671,10 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Whole Green Moong Homestyle Curry"
+    ]
   },
   {
     "id": "home-whole_moong-1",
@@ -73736,7 +73847,7 @@
   },
   {
     "id": "home-horse_gram-0",
-    "name": "Horse Gram (kollu) Homestyle Curry",
+    "name": "Horse Gram (kollu) Curry",
     "taName": "கொள்ளு கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -73829,7 +73940,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Horse Gram (Kollu) Homestyle Curry"
+      "Horse Gram (Kollu) Homestyle Curry",
+      "Horse Gram (kollu) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -74010,7 +74122,7 @@
   },
   {
     "id": "home-cowpea-0",
-    "name": "Black-eyed Peas (lobia) Homestyle Curry",
+    "name": "Black-eyed Peas (lobia) Curry",
     "taName": "காராமணி கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -74103,7 +74215,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Black-Eyed Peas (Lobia) Homestyle Curry"
+      "Black-Eyed Peas (Lobia) Homestyle Curry",
+      "Black-eyed Peas (lobia) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -74284,7 +74397,7 @@
   },
   {
     "id": "home-red_cowpea-0",
-    "name": "Red Cowpea (thatta Payaru) Homestyle Curry",
+    "name": "Red Cowpea (thatta Payaru) Curry",
     "taName": "தட்டைப்பயறு கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -74377,7 +74490,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Red Cowpea (Thatta Payaru) Homestyle Curry"
+      "Red Cowpea (Thatta Payaru) Homestyle Curry",
+      "Red Cowpea (thatta Payaru) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -74558,7 +74672,7 @@
   },
   {
     "id": "home-moth_beans-0",
-    "name": "Moth Beans (matki) Homestyle Curry",
+    "name": "Moth Beans (matki) Curry",
     "taName": "மட்கி கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -74651,7 +74765,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Moth Beans (Matki) Homestyle Curry"
+      "Moth Beans (Matki) Homestyle Curry",
+      "Moth Beans (matki) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -74832,7 +74947,7 @@
   },
   {
     "id": "home-soya_chunks-0",
-    "name": "Soya Chunks (meal Maker) Homestyle Curry",
+    "name": "Soya Chunks (meal Maker) Curry",
     "taName": "சோயா சங்ஸ் கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -74925,7 +75040,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Soya Chunks (Meal Maker) Homestyle Curry"
+      "Soya Chunks (Meal Maker) Homestyle Curry",
+      "Soya Chunks (meal Maker) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -75106,7 +75222,7 @@
   },
   {
     "id": "home-green_peas_dried-0",
-    "name": "Dried White/green Peas Homestyle Curry",
+    "name": "Dried White/green Peas Curry",
     "taName": "காய்ந்த பட்டாணி கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -75199,7 +75315,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Dried White/Green Peas Homestyle Curry"
+      "Dried White/Green Peas Homestyle Curry",
+      "Dried White/green Peas Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -78079,7 +78196,7 @@
   },
   {
     "id": "home-pearl_millet-0",
-    "name": "Pearl Millet (bajra / Kambu) Homestyle Curry",
+    "name": "Pearl Millet (bajra / Kambu) Curry",
     "taName": "கம்பு கறி",
     "mealType": "lunch",
     "isVeg": true,
@@ -78172,7 +78289,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "aliases": [
-      "Pearl Millet (Bajra / Kambu) Homestyle Curry"
+      "Pearl Millet (Bajra / Kambu) Homestyle Curry",
+      "Pearl Millet (bajra / Kambu) Homestyle Curry"
     ],
     "dishType": "Curries & Gravies"
   },
@@ -86342,7 +86460,7 @@
   },
   {
     "id": "home-greek_yogurt-0",
-    "name": "Hung Curd / Greek Yogurt Cardamom Sweet Bowl",
+    "name": "Hung Curd / Yogurt Cardamom Sweet Bowl",
     "taName": "கெட்டி தயிர் இனிப்பு",
     "mealType": "snack",
     "isVeg": true,
@@ -86412,11 +86530,14 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Desserts & Sweets"
+    "dishType": "Desserts & Sweets",
+    "aliases": [
+      "Hung Curd / Greek Yogurt Cardamom Sweet Bowl"
+    ]
   },
   {
     "id": "home-greek_yogurt-1",
-    "name": "Hung Curd / Greek Yogurt Garlic Herb Pasta",
+    "name": "Hung Curd / Yogurt Garlic Herb Pasta",
     "taName": "கெட்டி தயிர் பாஸ்தா",
     "mealType": "dinner",
     "isVeg": true,
@@ -86498,11 +86619,14 @@
     "substitutions": [],
     "cuisine": "Italian",
     "country": "Italy",
-    "dishType": "Noodles & Pasta"
+    "dishType": "Noodles & Pasta",
+    "aliases": [
+      "Hung Curd / Greek Yogurt Garlic Herb Pasta"
+    ]
   },
   {
     "id": "home-greek_yogurt-2",
-    "name": "Hung Curd / Greek Yogurt Spiced Onion Toast",
+    "name": "Hung Curd / Yogurt Spiced Onion Toast",
     "taName": "கெட்டி தயிர் டோஸ்ட்",
     "mealType": "breakfast",
     "isVeg": true,
@@ -86572,7 +86696,10 @@
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Hung Curd / Greek Yogurt Spiced Onion Toast"
+    ]
   },
   {
     "id": "home-skim_milk-0",
@@ -99638,7 +99765,7 @@
   },
   {
     "id": "world-italian-0",
-    "name": "Italian Classic Bowl",
+    "name": "Bowl",
     "taName": "Italian Classic Bowl",
     "cuisine": "Italian",
     "country": "Italy",
@@ -99720,11 +99847,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Italian Classic Bowl"
+    ]
   },
   {
     "id": "world-italian-1",
-    "name": "Italian Quick Skillet",
+    "name": "Quick Skillet",
     "taName": "Italian Quick Skillet",
     "cuisine": "Italian",
     "country": "Italy",
@@ -99806,11 +99936,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Italian Quick Skillet"
+    ]
   },
   {
     "id": "world-italian-2",
-    "name": "Italian Fresh Salad",
+    "name": "Fresh Salad",
     "taName": "Italian Fresh Salad",
     "cuisine": "Italian",
     "country": "Italy",
@@ -99876,11 +100009,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Italian Fresh Salad"
+    ]
   },
   {
     "id": "world-italian-3",
-    "name": "Italian Morning Plate",
+    "name": "Morning Plate",
     "taName": "Italian Morning Plate",
     "cuisine": "Italian",
     "country": "Italy",
@@ -99962,11 +100098,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Italian Morning Plate"
+    ]
   },
   {
     "id": "world-italian-4",
-    "name": "Italian Slow Simmer Stew",
+    "name": "Slow Simmer Stew",
     "taName": "Italian Slow Simmer Stew",
     "cuisine": "Italian",
     "country": "Italy",
@@ -100048,11 +100187,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Italian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-italian-5",
-    "name": "Italian Shareable Feast",
+    "name": "Shareable Feast",
     "taName": "Italian Shareable Feast",
     "cuisine": "Italian",
     "country": "Italy",
@@ -100134,11 +100276,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Italian Shareable Feast"
+    ]
   },
   {
     "id": "world-french-0",
-    "name": "French Classic Bowl",
+    "name": "French Baguette Bowl",
     "taName": "French Classic Bowl",
     "cuisine": "French",
     "country": "France",
@@ -100220,11 +100365,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "French Classic Bowl"
+    ]
   },
   {
     "id": "world-french-1",
-    "name": "French Quick Skillet",
+    "name": "French Baguette Quick Skillet",
     "taName": "French Quick Skillet",
     "cuisine": "French",
     "country": "France",
@@ -100306,11 +100454,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "French Quick Skillet"
+    ]
   },
   {
     "id": "world-french-2",
-    "name": "French Fresh Salad",
+    "name": "French Baguette Fresh Salad",
     "taName": "French Fresh Salad",
     "cuisine": "French",
     "country": "France",
@@ -100376,11 +100527,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "French Fresh Salad"
+    ]
   },
   {
     "id": "world-french-3",
-    "name": "French Morning Plate",
+    "name": "French Baguette Morning Plate",
     "taName": "French Morning Plate",
     "cuisine": "French",
     "country": "France",
@@ -100462,11 +100616,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "French Morning Plate"
+    ]
   },
   {
     "id": "world-french-4",
-    "name": "French Slow Simmer Stew",
+    "name": "French Baguette Slow Simmer Stew",
     "taName": "French Slow Simmer Stew",
     "cuisine": "French",
     "country": "France",
@@ -100548,11 +100705,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "French Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-french-5",
-    "name": "French Shareable Feast",
+    "name": "French Baguette Shareable Feast",
     "taName": "French Shareable Feast",
     "cuisine": "French",
     "country": "France",
@@ -100634,11 +100794,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "French Shareable Feast"
+    ]
   },
   {
     "id": "world-spanish-0",
-    "name": "Spanish Classic Bowl",
+    "name": "Bomba Paella Rice Bowl",
     "taName": "Spanish Classic Bowl",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -100720,11 +100883,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Spanish Classic Bowl"
+    ]
   },
   {
     "id": "world-spanish-1",
-    "name": "Spanish Quick Skillet",
+    "name": "Bomba Paella Rice Quick Skillet",
     "taName": "Spanish Quick Skillet",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -100806,11 +100972,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Spanish Quick Skillet"
+    ]
   },
   {
     "id": "world-spanish-2",
-    "name": "Spanish Fresh Salad",
+    "name": "Bomba Paella Rice Fresh Salad",
     "taName": "Spanish Fresh Salad",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -100876,11 +101045,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Spanish Fresh Salad"
+    ]
   },
   {
     "id": "world-spanish-3",
-    "name": "Spanish Morning Plate",
+    "name": "Bomba Paella Rice Morning Plate",
     "taName": "Spanish Morning Plate",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -100962,11 +101134,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Spanish Morning Plate"
+    ]
   },
   {
     "id": "world-spanish-4",
-    "name": "Spanish Slow Simmer Stew",
+    "name": "Bomba Paella Rice Slow Simmer Stew",
     "taName": "Spanish Slow Simmer Stew",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -101048,11 +101223,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Spanish Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-spanish-5",
-    "name": "Spanish Shareable Feast",
+    "name": "Bomba Paella Rice Shareable Feast",
     "taName": "Spanish Shareable Feast",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -101134,11 +101312,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Spanish Shareable Feast"
+    ]
   },
   {
     "id": "world-greek-0",
-    "name": "Greek Classic Bowl",
+    "name": "Cucumber Bowl",
     "taName": "Greek Classic Bowl",
     "cuisine": "Greek",
     "country": "Greece",
@@ -101220,11 +101401,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Greek Classic Bowl"
+    ]
   },
   {
     "id": "world-greek-1",
-    "name": "Greek Quick Skillet",
+    "name": "Cucumber Quick Skillet",
     "taName": "Greek Quick Skillet",
     "cuisine": "Greek",
     "country": "Greece",
@@ -101306,11 +101490,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Greek Quick Skillet"
+    ]
   },
   {
     "id": "world-greek-2",
-    "name": "Greek Fresh Salad",
+    "name": "Cucumber Fresh Salad",
     "taName": "Greek Fresh Salad",
     "cuisine": "Greek",
     "country": "Greece",
@@ -101376,11 +101563,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Greek Fresh Salad"
+    ]
   },
   {
     "id": "world-greek-3",
-    "name": "Greek Morning Plate",
+    "name": "Cucumber Morning Plate",
     "taName": "Greek Morning Plate",
     "cuisine": "Greek",
     "country": "Greece",
@@ -101462,11 +101652,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Greek Morning Plate"
+    ]
   },
   {
     "id": "world-greek-4",
-    "name": "Greek Slow Simmer Stew",
+    "name": "Cucumber Slow Simmer Stew",
     "taName": "Greek Slow Simmer Stew",
     "cuisine": "Greek",
     "country": "Greece",
@@ -101548,11 +101741,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Greek Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-greek-5",
-    "name": "Greek Shareable Feast",
+    "name": "Cucumber Shareable Feast",
     "taName": "Greek Shareable Feast",
     "cuisine": "Greek",
     "country": "Greece",
@@ -101634,11 +101830,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Greek Shareable Feast"
+    ]
   },
   {
     "id": "world-turkish-0",
-    "name": "Turkish Classic Bowl",
+    "name": "Bulgur Wheat Bowl",
     "taName": "Turkish Classic Bowl",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -101720,11 +101919,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Turkish Classic Bowl"
+    ]
   },
   {
     "id": "world-turkish-1",
-    "name": "Turkish Quick Skillet",
+    "name": "Bulgur Wheat Quick Skillet",
     "taName": "Turkish Quick Skillet",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -101806,11 +102008,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Turkish Quick Skillet"
+    ]
   },
   {
     "id": "world-turkish-2",
-    "name": "Turkish Fresh Salad",
+    "name": "Bulgur Wheat Fresh Salad",
     "taName": "Turkish Fresh Salad",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -101876,11 +102081,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Turkish Fresh Salad"
+    ]
   },
   {
     "id": "world-turkish-3",
-    "name": "Turkish Morning Plate",
+    "name": "Bulgur Wheat Morning Plate",
     "taName": "Turkish Morning Plate",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -101962,11 +102170,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Turkish Morning Plate"
+    ]
   },
   {
     "id": "world-turkish-4",
-    "name": "Turkish Slow Simmer Stew",
+    "name": "Bulgur Wheat Slow Simmer Stew",
     "taName": "Turkish Slow Simmer Stew",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -102048,11 +102259,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Turkish Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-turkish-5",
-    "name": "Turkish Shareable Feast",
+    "name": "Bulgur Wheat Shareable Feast",
     "taName": "Turkish Shareable Feast",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -102134,11 +102348,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Turkish Shareable Feast"
+    ]
   },
   {
     "id": "world-lebanese-0",
-    "name": "Lebanese Classic Bowl",
+    "name": "Chickpeas (chole) Bowl",
     "taName": "Lebanese Classic Bowl",
     "cuisine": "Lebanese",
     "country": "Lebanon",
@@ -102220,11 +102437,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Lebanese Classic Bowl"
+    ]
   },
   {
     "id": "world-lebanese-1",
-    "name": "Lebanese Quick Skillet",
+    "name": "Chickpeas (chole) Quick Skillet",
     "taName": "Lebanese Quick Skillet",
     "cuisine": "Lebanese",
     "country": "Lebanon",
@@ -102306,11 +102526,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Lebanese Quick Skillet"
+    ]
   },
   {
     "id": "world-lebanese-2",
-    "name": "Lebanese Fresh Salad",
+    "name": "Chickpeas (chole) Fresh Salad",
     "taName": "Lebanese Fresh Salad",
     "cuisine": "Lebanese",
     "country": "Lebanon",
@@ -102376,11 +102599,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Lebanese Fresh Salad"
+    ]
   },
   {
     "id": "world-lebanese-3",
-    "name": "Lebanese Morning Plate",
+    "name": "Chickpeas (chole) Morning Plate",
     "taName": "Lebanese Morning Plate",
     "cuisine": "Lebanese",
     "country": "Lebanon",
@@ -102462,11 +102688,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Lebanese Morning Plate"
+    ]
   },
   {
     "id": "world-lebanese-4",
-    "name": "Lebanese Slow Simmer Stew",
+    "name": "Chickpeas (chole) Slow Simmer Stew",
     "taName": "Lebanese Slow Simmer Stew",
     "cuisine": "Lebanese",
     "country": "Lebanon",
@@ -102548,11 +102777,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Lebanese Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-lebanese-5",
-    "name": "Lebanese Shareable Feast",
+    "name": "Chickpeas (chole) Shareable Feast",
     "taName": "Lebanese Shareable Feast",
     "cuisine": "Lebanese",
     "country": "Lebanon",
@@ -102634,11 +102866,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Lebanese Shareable Feast"
+    ]
   },
   {
     "id": "world-persian-0",
-    "name": "Persian Classic Bowl",
+    "name": "Persian Bowl",
     "taName": "Persian Classic Bowl",
     "cuisine": "Persian",
     "country": "Iran",
@@ -102720,7 +102955,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Persian Classic Bowl"
+    ]
   },
   {
     "id": "world-persian-1",
@@ -103138,7 +103376,7 @@
   },
   {
     "id": "world-moroccan-0",
-    "name": "Moroccan Classic Bowl",
+    "name": "Couscous Bowl",
     "taName": "Moroccan Classic Bowl",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -103220,11 +103458,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Moroccan Classic Bowl"
+    ]
   },
   {
     "id": "world-moroccan-1",
-    "name": "Moroccan Quick Skillet",
+    "name": "Couscous Quick Skillet",
     "taName": "Moroccan Quick Skillet",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -103306,11 +103547,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Moroccan Quick Skillet"
+    ]
   },
   {
     "id": "world-moroccan-2",
-    "name": "Moroccan Fresh Salad",
+    "name": "Couscous Fresh Salad",
     "taName": "Moroccan Fresh Salad",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -103376,11 +103620,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Moroccan Fresh Salad"
+    ]
   },
   {
     "id": "world-moroccan-3",
-    "name": "Moroccan Morning Plate",
+    "name": "Couscous Morning Plate",
     "taName": "Moroccan Morning Plate",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -103462,11 +103709,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Moroccan Morning Plate"
+    ]
   },
   {
     "id": "world-moroccan-4",
-    "name": "Moroccan Slow Simmer Stew",
+    "name": "Couscous Slow Simmer Stew",
     "taName": "Moroccan Slow Simmer Stew",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -103548,11 +103798,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Moroccan Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-moroccan-5",
-    "name": "Moroccan Shareable Feast",
+    "name": "Couscous Shareable Feast",
     "taName": "Moroccan Shareable Feast",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -103634,11 +103887,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Moroccan Shareable Feast"
+    ]
   },
   {
     "id": "world-ethiopian-0",
-    "name": "Ethiopian Classic Bowl",
+    "name": "Red Lentils (masoor Dal) Bowl",
     "taName": "Ethiopian Classic Bowl",
     "cuisine": "Ethiopian",
     "country": "Ethiopia",
@@ -103720,11 +103976,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Ethiopian Classic Bowl"
+    ]
   },
   {
     "id": "world-ethiopian-1",
-    "name": "Ethiopian Quick Skillet",
+    "name": "Red Lentils (masoor Dal) Quick Skillet",
     "taName": "Ethiopian Quick Skillet",
     "cuisine": "Ethiopian",
     "country": "Ethiopia",
@@ -103806,11 +104065,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Ethiopian Quick Skillet"
+    ]
   },
   {
     "id": "world-ethiopian-2",
-    "name": "Ethiopian Fresh Salad",
+    "name": "Red Lentils (masoor Dal) Fresh Salad",
     "taName": "Ethiopian Fresh Salad",
     "cuisine": "Ethiopian",
     "country": "Ethiopia",
@@ -103876,11 +104138,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Ethiopian Fresh Salad"
+    ]
   },
   {
     "id": "world-ethiopian-3",
-    "name": "Ethiopian Morning Plate",
+    "name": "Red Lentils (masoor Dal) Morning Plate",
     "taName": "Ethiopian Morning Plate",
     "cuisine": "Ethiopian",
     "country": "Ethiopia",
@@ -103962,11 +104227,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Ethiopian Morning Plate"
+    ]
   },
   {
     "id": "world-ethiopian-4",
-    "name": "Ethiopian Slow Simmer Stew",
+    "name": "Red Lentils (masoor Dal) Slow Simmer Stew",
     "taName": "Ethiopian Slow Simmer Stew",
     "cuisine": "Ethiopian",
     "country": "Ethiopia",
@@ -104048,11 +104316,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Ethiopian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-ethiopian-5",
-    "name": "Ethiopian Shareable Feast",
+    "name": "Red Lentils (masoor Dal) Shareable Feast",
     "taName": "Ethiopian Shareable Feast",
     "cuisine": "Ethiopian",
     "country": "Ethiopia",
@@ -104134,11 +104405,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Ethiopian Shareable Feast"
+    ]
   },
   {
     "id": "world-nigerian-0",
-    "name": "Nigerian Classic Bowl",
+    "name": "Rice Bowl",
     "taName": "Nigerian Classic Bowl",
     "cuisine": "Nigerian",
     "country": "Nigeria",
@@ -104220,11 +104494,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Nigerian Classic Bowl"
+    ]
   },
   {
     "id": "world-nigerian-1",
-    "name": "Nigerian Quick Skillet",
+    "name": "Rice Quick Skillet",
     "taName": "Nigerian Quick Skillet",
     "cuisine": "Nigerian",
     "country": "Nigeria",
@@ -104306,11 +104583,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Nigerian Quick Skillet"
+    ]
   },
   {
     "id": "world-nigerian-2",
-    "name": "Nigerian Fresh Salad",
+    "name": "Rice Fresh Salad",
     "taName": "Nigerian Fresh Salad",
     "cuisine": "Nigerian",
     "country": "Nigeria",
@@ -104376,11 +104656,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Nigerian Fresh Salad"
+    ]
   },
   {
     "id": "world-nigerian-3",
-    "name": "Nigerian Morning Plate",
+    "name": "Rice Morning Plate",
     "taName": "Nigerian Morning Plate",
     "cuisine": "Nigerian",
     "country": "Nigeria",
@@ -104462,11 +104745,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Nigerian Morning Plate"
+    ]
   },
   {
     "id": "world-nigerian-4",
-    "name": "Nigerian Slow Simmer Stew",
+    "name": "Rice Slow Simmer Stew",
     "taName": "Nigerian Slow Simmer Stew",
     "cuisine": "Nigerian",
     "country": "Nigeria",
@@ -104548,11 +104834,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Nigerian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-nigerian-5",
-    "name": "Nigerian Shareable Feast",
+    "name": "Rice Shareable Feast",
     "taName": "Nigerian Shareable Feast",
     "cuisine": "Nigerian",
     "country": "Nigeria",
@@ -104634,11 +104923,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Nigerian Shareable Feast"
+    ]
   },
   {
     "id": "world-south-african-0",
-    "name": "South African Classic Bowl",
+    "name": "Makki Flour (cornmeal) Bowl",
     "taName": "South African Classic Bowl",
     "cuisine": "South African",
     "country": "South Africa",
@@ -104720,11 +105012,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "South African Classic Bowl"
+    ]
   },
   {
     "id": "world-south-african-1",
-    "name": "South African Quick Skillet",
+    "name": "Makki Flour (cornmeal) Quick Skillet",
     "taName": "South African Quick Skillet",
     "cuisine": "South African",
     "country": "South Africa",
@@ -104806,11 +105101,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "South African Quick Skillet"
+    ]
   },
   {
     "id": "world-south-african-2",
-    "name": "South African Fresh Salad",
+    "name": "Makki Flour (cornmeal) Fresh Salad",
     "taName": "South African Fresh Salad",
     "cuisine": "South African",
     "country": "South Africa",
@@ -104876,11 +105174,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "South African Fresh Salad"
+    ]
   },
   {
     "id": "world-south-african-3",
-    "name": "South African Morning Plate",
+    "name": "Makki Flour (cornmeal) Morning Plate",
     "taName": "South African Morning Plate",
     "cuisine": "South African",
     "country": "South Africa",
@@ -104962,11 +105263,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "South African Morning Plate"
+    ]
   },
   {
     "id": "world-south-african-4",
-    "name": "South African Slow Simmer Stew",
+    "name": "Makki Flour (cornmeal) Slow Simmer Stew",
     "taName": "South African Slow Simmer Stew",
     "cuisine": "South African",
     "country": "South Africa",
@@ -105048,11 +105352,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "South African Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-south-african-5",
-    "name": "South African Shareable Feast",
+    "name": "Makki Flour (cornmeal) Shareable Feast",
     "taName": "South African Shareable Feast",
     "cuisine": "South African",
     "country": "South Africa",
@@ -105134,11 +105441,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "South African Shareable Feast"
+    ]
   },
   {
     "id": "world-mexican-0",
-    "name": "Mexican Classic Bowl",
+    "name": "Corn Tortillas Bowl",
     "taName": "Mexican Classic Bowl",
     "cuisine": "Mexican",
     "country": "Mexico",
@@ -105220,11 +105530,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Mexican Classic Bowl"
+    ]
   },
   {
     "id": "world-mexican-1",
-    "name": "Mexican Quick Skillet",
+    "name": "Corn Tortillas Quick Skillet",
     "taName": "Mexican Quick Skillet",
     "cuisine": "Mexican",
     "country": "Mexico",
@@ -105306,11 +105619,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Mexican Quick Skillet"
+    ]
   },
   {
     "id": "world-mexican-2",
-    "name": "Mexican Fresh Salad",
+    "name": "Corn Tortillas Fresh Salad",
     "taName": "Mexican Fresh Salad",
     "cuisine": "Mexican",
     "country": "Mexico",
@@ -105376,11 +105692,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Mexican Fresh Salad"
+    ]
   },
   {
     "id": "world-mexican-3",
-    "name": "Mexican Morning Plate",
+    "name": "Corn Tortillas Morning Plate",
     "taName": "Mexican Morning Plate",
     "cuisine": "Mexican",
     "country": "Mexico",
@@ -105462,11 +105781,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Mexican Morning Plate"
+    ]
   },
   {
     "id": "world-mexican-4",
-    "name": "Mexican Slow Simmer Stew",
+    "name": "Corn Tortillas Slow Simmer Stew",
     "taName": "Mexican Slow Simmer Stew",
     "cuisine": "Mexican",
     "country": "Mexico",
@@ -105548,11 +105870,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Mexican Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-mexican-5",
-    "name": "Mexican Shareable Feast",
+    "name": "Corn Tortillas Shareable Feast",
     "taName": "Mexican Shareable Feast",
     "cuisine": "Mexican",
     "country": "Mexico",
@@ -105634,11 +105959,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Mexican Shareable Feast"
+    ]
   },
   {
     "id": "world-peruvian-0",
-    "name": "Peruvian Classic Bowl",
+    "name": "Quinoa Bowl",
     "taName": "Peruvian Classic Bowl",
     "cuisine": "Peruvian",
     "country": "Peru",
@@ -105720,11 +106048,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Peruvian Classic Bowl"
+    ]
   },
   {
     "id": "world-peruvian-1",
-    "name": "Peruvian Quick Skillet",
+    "name": "Quinoa Quick Skillet",
     "taName": "Peruvian Quick Skillet",
     "cuisine": "Peruvian",
     "country": "Peru",
@@ -105806,11 +106137,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Peruvian Quick Skillet"
+    ]
   },
   {
     "id": "world-peruvian-2",
-    "name": "Peruvian Fresh Salad",
+    "name": "Quinoa Fresh Salad",
     "taName": "Peruvian Fresh Salad",
     "cuisine": "Peruvian",
     "country": "Peru",
@@ -105876,11 +106210,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Peruvian Fresh Salad"
+    ]
   },
   {
     "id": "world-peruvian-3",
-    "name": "Peruvian Morning Plate",
+    "name": "Quinoa Morning Plate",
     "taName": "Peruvian Morning Plate",
     "cuisine": "Peruvian",
     "country": "Peru",
@@ -105962,11 +106299,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Peruvian Morning Plate"
+    ]
   },
   {
     "id": "world-peruvian-4",
-    "name": "Peruvian Slow Simmer Stew",
+    "name": "Quinoa Slow Simmer Stew",
     "taName": "Peruvian Slow Simmer Stew",
     "cuisine": "Peruvian",
     "country": "Peru",
@@ -106048,11 +106388,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Peruvian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-peruvian-5",
-    "name": "Peruvian Shareable Feast",
+    "name": "Quinoa Shareable Feast",
     "taName": "Peruvian Shareable Feast",
     "cuisine": "Peruvian",
     "country": "Peru",
@@ -106134,11 +106477,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Peruvian Shareable Feast"
+    ]
   },
   {
     "id": "world-brazilian-0",
-    "name": "Brazilian Classic Bowl",
+    "name": "Black Beans Bowl",
     "taName": "Brazilian Classic Bowl",
     "cuisine": "Brazilian",
     "country": "Brazil",
@@ -106220,11 +106566,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Brazilian Classic Bowl"
+    ]
   },
   {
     "id": "world-brazilian-1",
-    "name": "Brazilian Quick Skillet",
+    "name": "Black Beans Quick Skillet",
     "taName": "Brazilian Quick Skillet",
     "cuisine": "Brazilian",
     "country": "Brazil",
@@ -106306,11 +106655,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Brazilian Quick Skillet"
+    ]
   },
   {
     "id": "world-brazilian-2",
-    "name": "Brazilian Fresh Salad",
+    "name": "Black Beans Fresh Salad",
     "taName": "Brazilian Fresh Salad",
     "cuisine": "Brazilian",
     "country": "Brazil",
@@ -106376,11 +106728,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Brazilian Fresh Salad"
+    ]
   },
   {
     "id": "world-brazilian-3",
-    "name": "Brazilian Morning Plate",
+    "name": "Black Beans Morning Plate",
     "taName": "Brazilian Morning Plate",
     "cuisine": "Brazilian",
     "country": "Brazil",
@@ -106462,11 +106817,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Brazilian Morning Plate"
+    ]
   },
   {
     "id": "world-brazilian-4",
-    "name": "Brazilian Slow Simmer Stew",
+    "name": "Black Beans Slow Simmer Stew",
     "taName": "Brazilian Slow Simmer Stew",
     "cuisine": "Brazilian",
     "country": "Brazil",
@@ -106548,11 +106906,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Brazilian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-brazilian-5",
-    "name": "Brazilian Shareable Feast",
+    "name": "Black Beans Shareable Feast",
     "taName": "Brazilian Shareable Feast",
     "cuisine": "Brazilian",
     "country": "Brazil",
@@ -106634,11 +106995,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Brazilian Shareable Feast"
+    ]
   },
   {
     "id": "world-argentinian-0",
-    "name": "Argentinian Classic Bowl",
+    "name": "Beef Sirloin Steak Bowl",
     "taName": "Argentinian Classic Bowl",
     "cuisine": "Argentinian",
     "country": "Argentina",
@@ -106720,11 +107084,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Argentinian Classic Bowl"
+    ]
   },
   {
     "id": "world-argentinian-1",
-    "name": "Argentinian Quick Skillet",
+    "name": "Beef Sirloin Steak Quick Skillet",
     "taName": "Argentinian Quick Skillet",
     "cuisine": "Argentinian",
     "country": "Argentina",
@@ -106806,11 +107173,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Argentinian Quick Skillet"
+    ]
   },
   {
     "id": "world-argentinian-2",
-    "name": "Argentinian Fresh Salad",
+    "name": "Beef Sirloin Steak Fresh Salad",
     "taName": "Argentinian Fresh Salad",
     "cuisine": "Argentinian",
     "country": "Argentina",
@@ -106876,11 +107246,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Argentinian Fresh Salad"
+    ]
   },
   {
     "id": "world-argentinian-3",
-    "name": "Argentinian Morning Plate",
+    "name": "Beef Sirloin Steak Morning Plate",
     "taName": "Argentinian Morning Plate",
     "cuisine": "Argentinian",
     "country": "Argentina",
@@ -106962,11 +107335,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Argentinian Morning Plate"
+    ]
   },
   {
     "id": "world-argentinian-4",
-    "name": "Argentinian Slow Simmer Stew",
+    "name": "Beef Sirloin Steak Slow Simmer Stew",
     "taName": "Argentinian Slow Simmer Stew",
     "cuisine": "Argentinian",
     "country": "Argentina",
@@ -107048,11 +107424,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Argentinian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-argentinian-5",
-    "name": "Argentinian Shareable Feast",
+    "name": "Beef Sirloin Steak Shareable Feast",
     "taName": "Argentinian Shareable Feast",
     "cuisine": "Argentinian",
     "country": "Argentina",
@@ -107134,11 +107513,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Argentinian Shareable Feast"
+    ]
   },
   {
     "id": "world-caribbean-0",
-    "name": "Caribbean Classic Bowl",
+    "name": "Green Plantain Bowl",
     "taName": "Caribbean Classic Bowl",
     "cuisine": "Caribbean",
     "country": "Caribbean",
@@ -107220,11 +107602,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Caribbean Classic Bowl"
+    ]
   },
   {
     "id": "world-caribbean-1",
-    "name": "Caribbean Quick Skillet",
+    "name": "Green Plantain Quick Skillet",
     "taName": "Caribbean Quick Skillet",
     "cuisine": "Caribbean",
     "country": "Caribbean",
@@ -107306,11 +107691,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Caribbean Quick Skillet"
+    ]
   },
   {
     "id": "world-caribbean-2",
-    "name": "Caribbean Fresh Salad",
+    "name": "Green Plantain Fresh Salad",
     "taName": "Caribbean Fresh Salad",
     "cuisine": "Caribbean",
     "country": "Caribbean",
@@ -107376,11 +107764,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Caribbean Fresh Salad"
+    ]
   },
   {
     "id": "world-caribbean-3",
-    "name": "Caribbean Morning Plate",
+    "name": "Green Plantain Morning Plate",
     "taName": "Caribbean Morning Plate",
     "cuisine": "Caribbean",
     "country": "Caribbean",
@@ -107462,11 +107853,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Caribbean Morning Plate"
+    ]
   },
   {
     "id": "world-caribbean-4",
-    "name": "Caribbean Slow Simmer Stew",
+    "name": "Green Plantain Slow Simmer Stew",
     "taName": "Caribbean Slow Simmer Stew",
     "cuisine": "Caribbean",
     "country": "Caribbean",
@@ -107548,11 +107942,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Caribbean Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-caribbean-5",
-    "name": "Caribbean Shareable Feast",
+    "name": "Green Plantain Shareable Feast",
     "taName": "Caribbean Shareable Feast",
     "cuisine": "Caribbean",
     "country": "Caribbean",
@@ -107634,11 +108031,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Caribbean Shareable Feast"
+    ]
   },
   {
     "id": "world-american-0",
-    "name": "American Classic Bowl",
+    "name": "Brioche Bun Bowl",
     "taName": "American Classic Bowl",
     "cuisine": "American",
     "country": "USA",
@@ -107720,11 +108120,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "American Classic Bowl"
+    ]
   },
   {
     "id": "world-american-1",
-    "name": "American Quick Skillet",
+    "name": "Brioche Bun Quick Skillet",
     "taName": "American Quick Skillet",
     "cuisine": "American",
     "country": "USA",
@@ -107806,11 +108209,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "American Quick Skillet"
+    ]
   },
   {
     "id": "world-american-2",
-    "name": "American Fresh Salad",
+    "name": "Brioche Bun Fresh Salad",
     "taName": "American Fresh Salad",
     "cuisine": "American",
     "country": "USA",
@@ -107876,11 +108282,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "American Fresh Salad"
+    ]
   },
   {
     "id": "world-american-3",
-    "name": "American Morning Plate",
+    "name": "Brioche Bun Morning Plate",
     "taName": "American Morning Plate",
     "cuisine": "American",
     "country": "USA",
@@ -107962,11 +108371,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "American Morning Plate"
+    ]
   },
   {
     "id": "world-american-4",
-    "name": "American Slow Simmer Stew",
+    "name": "Brioche Bun Slow Simmer Stew",
     "taName": "American Slow Simmer Stew",
     "cuisine": "American",
     "country": "USA",
@@ -108048,11 +108460,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "American Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-american-5",
-    "name": "American Shareable Feast",
+    "name": "Brioche Bun Shareable Feast",
     "taName": "American Shareable Feast",
     "cuisine": "American",
     "country": "USA",
@@ -108134,11 +108549,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "American Shareable Feast"
+    ]
   },
   {
     "id": "world-canadian-0",
-    "name": "Canadian Classic Bowl",
+    "name": "Potato Bowl",
     "taName": "Canadian Classic Bowl",
     "cuisine": "Canadian",
     "country": "Canada",
@@ -108220,11 +108638,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Canadian Classic Bowl"
+    ]
   },
   {
     "id": "world-canadian-1",
-    "name": "Canadian Quick Skillet",
+    "name": "Potato Quick Skillet",
     "taName": "Canadian Quick Skillet",
     "cuisine": "Canadian",
     "country": "Canada",
@@ -108306,11 +108727,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Canadian Quick Skillet"
+    ]
   },
   {
     "id": "world-canadian-2",
-    "name": "Canadian Fresh Salad",
+    "name": "Potato Fresh Salad",
     "taName": "Canadian Fresh Salad",
     "cuisine": "Canadian",
     "country": "Canada",
@@ -108376,11 +108800,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Canadian Fresh Salad"
+    ]
   },
   {
     "id": "world-canadian-3",
-    "name": "Canadian Morning Plate",
+    "name": "Potato Morning Plate",
     "taName": "Canadian Morning Plate",
     "cuisine": "Canadian",
     "country": "Canada",
@@ -108462,11 +108889,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Canadian Morning Plate"
+    ]
   },
   {
     "id": "world-canadian-4",
-    "name": "Canadian Slow Simmer Stew",
+    "name": "Potato Slow Simmer Stew",
     "taName": "Canadian Slow Simmer Stew",
     "cuisine": "Canadian",
     "country": "Canada",
@@ -108548,11 +108978,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Canadian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-canadian-5",
-    "name": "Canadian Shareable Feast",
+    "name": "Potato Shareable Feast",
     "taName": "Canadian Shareable Feast",
     "cuisine": "Canadian",
     "country": "Canada",
@@ -108634,11 +109067,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Canadian Shareable Feast"
+    ]
   },
   {
     "id": "world-british-0",
-    "name": "British Classic Bowl",
+    "name": "Cod Fillet Bowl",
     "taName": "British Classic Bowl",
     "cuisine": "British",
     "country": "UK",
@@ -108720,11 +109156,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "British Classic Bowl"
+    ]
   },
   {
     "id": "world-british-1",
-    "name": "British Quick Skillet",
+    "name": "Cod Fillet Quick Skillet",
     "taName": "British Quick Skillet",
     "cuisine": "British",
     "country": "UK",
@@ -108806,11 +109245,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "British Quick Skillet"
+    ]
   },
   {
     "id": "world-british-2",
-    "name": "British Fresh Salad",
+    "name": "Cod Fillet Fresh Salad",
     "taName": "British Fresh Salad",
     "cuisine": "British",
     "country": "UK",
@@ -108876,11 +109318,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "British Fresh Salad"
+    ]
   },
   {
     "id": "world-british-3",
-    "name": "British Morning Plate",
+    "name": "Cod Fillet Morning Plate",
     "taName": "British Morning Plate",
     "cuisine": "British",
     "country": "UK",
@@ -108962,11 +109407,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "British Morning Plate"
+    ]
   },
   {
     "id": "world-british-4",
-    "name": "British Slow Simmer Stew",
+    "name": "Cod Fillet Slow Simmer Stew",
     "taName": "British Slow Simmer Stew",
     "cuisine": "British",
     "country": "UK",
@@ -109048,11 +109496,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "British Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-british-5",
-    "name": "British Shareable Feast",
+    "name": "Cod Fillet Shareable Feast",
     "taName": "British Shareable Feast",
     "cuisine": "British",
     "country": "UK",
@@ -109134,11 +109585,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "British Shareable Feast"
+    ]
   },
   {
     "id": "world-german-0",
-    "name": "German Classic Bowl",
+    "name": "Sauerkraut Bowl",
     "taName": "German Classic Bowl",
     "cuisine": "German",
     "country": "Germany",
@@ -109220,11 +109674,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "German Classic Bowl"
+    ]
   },
   {
     "id": "world-german-1",
-    "name": "German Quick Skillet",
+    "name": "Sauerkraut Quick Skillet",
     "taName": "German Quick Skillet",
     "cuisine": "German",
     "country": "Germany",
@@ -109306,11 +109763,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "German Quick Skillet"
+    ]
   },
   {
     "id": "world-german-2",
-    "name": "German Fresh Salad",
+    "name": "Sauerkraut Fresh Salad",
     "taName": "German Fresh Salad",
     "cuisine": "German",
     "country": "Germany",
@@ -109376,11 +109836,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "German Fresh Salad"
+    ]
   },
   {
     "id": "world-german-3",
-    "name": "German Morning Plate",
+    "name": "Sauerkraut Morning Plate",
     "taName": "German Morning Plate",
     "cuisine": "German",
     "country": "Germany",
@@ -109462,11 +109925,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "German Morning Plate"
+    ]
   },
   {
     "id": "world-german-4",
-    "name": "German Slow Simmer Stew",
+    "name": "Sauerkraut Slow Simmer Stew",
     "taName": "German Slow Simmer Stew",
     "cuisine": "German",
     "country": "Germany",
@@ -109548,11 +110014,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "German Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-german-5",
-    "name": "German Shareable Feast",
+    "name": "Sauerkraut Shareable Feast",
     "taName": "German Shareable Feast",
     "cuisine": "German",
     "country": "Germany",
@@ -109634,11 +110103,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "German Shareable Feast"
+    ]
   },
   {
     "id": "world-polish-0",
-    "name": "Polish Classic Bowl",
+    "name": "All-purpose Flour (maida) Bowl",
     "taName": "Polish Classic Bowl",
     "cuisine": "Polish",
     "country": "Poland",
@@ -109720,11 +110192,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Polish Classic Bowl"
+    ]
   },
   {
     "id": "world-polish-1",
-    "name": "Polish Quick Skillet",
+    "name": "All-purpose Flour (maida) Quick Skillet",
     "taName": "Polish Quick Skillet",
     "cuisine": "Polish",
     "country": "Poland",
@@ -109806,11 +110281,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Polish Quick Skillet"
+    ]
   },
   {
     "id": "world-polish-2",
-    "name": "Polish Fresh Salad",
+    "name": "All-purpose Flour (maida) Fresh Salad",
     "taName": "Polish Fresh Salad",
     "cuisine": "Polish",
     "country": "Poland",
@@ -109876,11 +110354,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Polish Fresh Salad"
+    ]
   },
   {
     "id": "world-polish-3",
-    "name": "Polish Morning Plate",
+    "name": "All-purpose Flour (maida) Morning Plate",
     "taName": "Polish Morning Plate",
     "cuisine": "Polish",
     "country": "Poland",
@@ -109962,11 +110443,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Polish Morning Plate"
+    ]
   },
   {
     "id": "world-polish-4",
-    "name": "Polish Slow Simmer Stew",
+    "name": "All-purpose Flour (maida) Slow Simmer Stew",
     "taName": "Polish Slow Simmer Stew",
     "cuisine": "Polish",
     "country": "Poland",
@@ -110048,11 +110532,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Polish Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-polish-5",
-    "name": "Polish Shareable Feast",
+    "name": "All-purpose Flour (maida) Shareable Feast",
     "taName": "Polish Shareable Feast",
     "cuisine": "Polish",
     "country": "Poland",
@@ -110134,11 +110621,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Polish Shareable Feast"
+    ]
   },
   {
     "id": "world-russian-0",
-    "name": "Russian Classic Bowl",
+    "name": "Beetroot Bowl",
     "taName": "Russian Classic Bowl",
     "cuisine": "Russian",
     "country": "Russia",
@@ -110220,11 +110710,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Russian Classic Bowl"
+    ]
   },
   {
     "id": "world-russian-1",
-    "name": "Russian Quick Skillet",
+    "name": "Beetroot Quick Skillet",
     "taName": "Russian Quick Skillet",
     "cuisine": "Russian",
     "country": "Russia",
@@ -110306,11 +110799,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Russian Quick Skillet"
+    ]
   },
   {
     "id": "world-russian-2",
-    "name": "Russian Fresh Salad",
+    "name": "Beetroot Fresh Salad",
     "taName": "Russian Fresh Salad",
     "cuisine": "Russian",
     "country": "Russia",
@@ -110376,11 +110872,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Russian Fresh Salad"
+    ]
   },
   {
     "id": "world-russian-3",
-    "name": "Russian Morning Plate",
+    "name": "Beetroot Morning Plate",
     "taName": "Russian Morning Plate",
     "cuisine": "Russian",
     "country": "Russia",
@@ -110462,11 +110961,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Russian Morning Plate"
+    ]
   },
   {
     "id": "world-russian-4",
-    "name": "Russian Slow Simmer Stew",
+    "name": "Beetroot Slow Simmer Stew",
     "taName": "Russian Slow Simmer Stew",
     "cuisine": "Russian",
     "country": "Russia",
@@ -110548,11 +111050,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Russian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-russian-5",
-    "name": "Russian Shareable Feast",
+    "name": "Beetroot Shareable Feast",
     "taName": "Russian Shareable Feast",
     "cuisine": "Russian",
     "country": "Russia",
@@ -110634,11 +111139,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Russian Shareable Feast"
+    ]
   },
   {
     "id": "world-scandinavian-0",
-    "name": "Scandinavian Classic Bowl",
+    "name": "Salmon Bowl",
     "taName": "Scandinavian Classic Bowl",
     "cuisine": "Scandinavian",
     "country": "Nordic",
@@ -110720,11 +111228,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Scandinavian Classic Bowl"
+    ]
   },
   {
     "id": "world-scandinavian-1",
-    "name": "Scandinavian Quick Skillet",
+    "name": "Salmon Quick Skillet",
     "taName": "Scandinavian Quick Skillet",
     "cuisine": "Scandinavian",
     "country": "Nordic",
@@ -110806,11 +111317,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Scandinavian Quick Skillet"
+    ]
   },
   {
     "id": "world-scandinavian-2",
-    "name": "Scandinavian Fresh Salad",
+    "name": "Salmon Fresh Salad",
     "taName": "Scandinavian Fresh Salad",
     "cuisine": "Scandinavian",
     "country": "Nordic",
@@ -110876,11 +111390,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Scandinavian Fresh Salad"
+    ]
   },
   {
     "id": "world-scandinavian-3",
-    "name": "Scandinavian Morning Plate",
+    "name": "Salmon Morning Plate",
     "taName": "Scandinavian Morning Plate",
     "cuisine": "Scandinavian",
     "country": "Nordic",
@@ -110962,11 +111479,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Scandinavian Morning Plate"
+    ]
   },
   {
     "id": "world-scandinavian-4",
-    "name": "Scandinavian Slow Simmer Stew",
+    "name": "Salmon Slow Simmer Stew",
     "taName": "Scandinavian Slow Simmer Stew",
     "cuisine": "Scandinavian",
     "country": "Nordic",
@@ -111048,11 +111568,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Scandinavian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-scandinavian-5",
-    "name": "Scandinavian Shareable Feast",
+    "name": "Salmon Shareable Feast",
     "taName": "Scandinavian Shareable Feast",
     "cuisine": "Scandinavian",
     "country": "Nordic",
@@ -111134,11 +111657,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Scandinavian Shareable Feast"
+    ]
   },
   {
     "id": "world-chinese-0",
-    "name": "Chinese Classic Bowl",
+    "name": "Bok Choy Bowl",
     "taName": "Chinese Classic Bowl",
     "cuisine": "Chinese",
     "country": "China",
@@ -111220,11 +111746,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Chinese Classic Bowl"
+    ]
   },
   {
     "id": "world-chinese-1",
-    "name": "Chinese Quick Skillet",
+    "name": "Bok Choy Quick Skillet",
     "taName": "Chinese Quick Skillet",
     "cuisine": "Chinese",
     "country": "China",
@@ -111306,11 +111835,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Chinese Quick Skillet"
+    ]
   },
   {
     "id": "world-chinese-2",
-    "name": "Chinese Fresh Salad",
+    "name": "Bok Choy Fresh Salad",
     "taName": "Chinese Fresh Salad",
     "cuisine": "Chinese",
     "country": "China",
@@ -111376,11 +111908,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Chinese Fresh Salad"
+    ]
   },
   {
     "id": "world-chinese-3",
-    "name": "Chinese Morning Plate",
+    "name": "Bok Choy Morning Plate",
     "taName": "Chinese Morning Plate",
     "cuisine": "Chinese",
     "country": "China",
@@ -111462,11 +111997,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Chinese Morning Plate"
+    ]
   },
   {
     "id": "world-chinese-4",
-    "name": "Chinese Slow Simmer Stew",
+    "name": "Bok Choy Slow Simmer Stew",
     "taName": "Chinese Slow Simmer Stew",
     "cuisine": "Chinese",
     "country": "China",
@@ -111548,11 +112086,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Chinese Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-chinese-5",
-    "name": "Chinese Shareable Feast",
+    "name": "Bok Choy Shareable Feast",
     "taName": "Chinese Shareable Feast",
     "cuisine": "Chinese",
     "country": "China",
@@ -111634,11 +112175,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Chinese Shareable Feast"
+    ]
   },
   {
     "id": "world-japanese-0",
-    "name": "Japanese Classic Bowl",
+    "name": "Japanese Short-grain Rice Bowl",
     "taName": "Japanese Classic Bowl",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -111720,11 +112264,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Japanese Classic Bowl"
+    ]
   },
   {
     "id": "world-japanese-1",
-    "name": "Japanese Quick Skillet",
+    "name": "Japanese Short-grain Rice Quick Skillet",
     "taName": "Japanese Quick Skillet",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -111806,11 +112353,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Japanese Quick Skillet"
+    ]
   },
   {
     "id": "world-japanese-2",
-    "name": "Japanese Fresh Salad",
+    "name": "Japanese Short-grain Rice Fresh Salad",
     "taName": "Japanese Fresh Salad",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -111876,11 +112426,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Japanese Fresh Salad"
+    ]
   },
   {
     "id": "world-japanese-3",
-    "name": "Japanese Morning Plate",
+    "name": "Japanese Short-grain Rice Morning Plate",
     "taName": "Japanese Morning Plate",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -111962,11 +112515,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Japanese Morning Plate"
+    ]
   },
   {
     "id": "world-japanese-4",
-    "name": "Japanese Slow Simmer Stew",
+    "name": "Japanese Short-grain Rice Slow Simmer Stew",
     "taName": "Japanese Slow Simmer Stew",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -112048,11 +112604,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Japanese Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-japanese-5",
-    "name": "Japanese Shareable Feast",
+    "name": "Japanese Short-grain Rice Shareable Feast",
     "taName": "Japanese Shareable Feast",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -112134,11 +112693,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Japanese Shareable Feast"
+    ]
   },
   {
     "id": "world-korean-0",
-    "name": "Korean Classic Bowl",
+    "name": "Kimchi Bowl",
     "taName": "Korean Classic Bowl",
     "cuisine": "Korean",
     "country": "Korea",
@@ -112220,11 +112782,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Korean Classic Bowl"
+    ]
   },
   {
     "id": "world-korean-1",
-    "name": "Korean Quick Skillet",
+    "name": "Kimchi Quick Skillet",
     "taName": "Korean Quick Skillet",
     "cuisine": "Korean",
     "country": "Korea",
@@ -112306,11 +112871,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Korean Quick Skillet"
+    ]
   },
   {
     "id": "world-korean-2",
-    "name": "Korean Fresh Salad",
+    "name": "Kimchi Fresh Salad",
     "taName": "Korean Fresh Salad",
     "cuisine": "Korean",
     "country": "Korea",
@@ -112376,11 +112944,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Korean Fresh Salad"
+    ]
   },
   {
     "id": "world-korean-3",
-    "name": "Korean Morning Plate",
+    "name": "Kimchi Morning Plate",
     "taName": "Korean Morning Plate",
     "cuisine": "Korean",
     "country": "Korea",
@@ -112462,11 +113033,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Korean Morning Plate"
+    ]
   },
   {
     "id": "world-korean-4",
-    "name": "Korean Slow Simmer Stew",
+    "name": "Kimchi Slow Simmer Stew",
     "taName": "Korean Slow Simmer Stew",
     "cuisine": "Korean",
     "country": "Korea",
@@ -112548,11 +113122,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Korean Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-korean-5",
-    "name": "Korean Shareable Feast",
+    "name": "Kimchi Shareable Feast",
     "taName": "Korean Shareable Feast",
     "cuisine": "Korean",
     "country": "Korea",
@@ -112634,11 +113211,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Korean Shareable Feast"
+    ]
   },
   {
     "id": "world-thai-0",
-    "name": "Thai Classic Bowl",
+    "name": "Thai Green Curry Paste Bowl",
     "taName": "Thai Classic Bowl",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -112720,11 +113300,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Thai Classic Bowl"
+    ]
   },
   {
     "id": "world-thai-1",
-    "name": "Thai Quick Skillet",
+    "name": "Thai Green Curry Paste Quick Skillet",
     "taName": "Thai Quick Skillet",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -112806,11 +113389,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Thai Quick Skillet"
+    ]
   },
   {
     "id": "world-thai-2",
-    "name": "Thai Fresh Salad",
+    "name": "Thai Green Curry Paste Fresh Salad",
     "taName": "Thai Fresh Salad",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -112876,11 +113462,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Thai Fresh Salad"
+    ]
   },
   {
     "id": "world-thai-3",
-    "name": "Thai Morning Plate",
+    "name": "Thai Green Curry Paste Morning Plate",
     "taName": "Thai Morning Plate",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -112962,11 +113551,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Thai Morning Plate"
+    ]
   },
   {
     "id": "world-thai-4",
-    "name": "Thai Slow Simmer Stew",
+    "name": "Thai Green Curry Paste Slow Simmer Stew",
     "taName": "Thai Slow Simmer Stew",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -113048,11 +113640,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Thai Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-thai-5",
-    "name": "Thai Shareable Feast",
+    "name": "Thai Green Curry Paste Shareable Feast",
     "taName": "Thai Shareable Feast",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -113134,11 +113729,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Thai Shareable Feast"
+    ]
   },
   {
     "id": "world-vietnamese-0",
-    "name": "Vietnamese Classic Bowl",
+    "name": "Rice Noodles Bowl",
     "taName": "Vietnamese Classic Bowl",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -113220,11 +113818,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Vietnamese Classic Bowl"
+    ]
   },
   {
     "id": "world-vietnamese-1",
-    "name": "Vietnamese Quick Skillet",
+    "name": "Rice Noodles Quick Skillet",
     "taName": "Vietnamese Quick Skillet",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -113306,11 +113907,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Vietnamese Quick Skillet"
+    ]
   },
   {
     "id": "world-vietnamese-2",
-    "name": "Vietnamese Fresh Salad",
+    "name": "Rice Noodles Fresh Salad",
     "taName": "Vietnamese Fresh Salad",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -113376,11 +113980,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Vietnamese Fresh Salad"
+    ]
   },
   {
     "id": "world-vietnamese-3",
-    "name": "Vietnamese Morning Plate",
+    "name": "Rice Noodles Morning Plate",
     "taName": "Vietnamese Morning Plate",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -113462,11 +114069,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Vietnamese Morning Plate"
+    ]
   },
   {
     "id": "world-vietnamese-4",
-    "name": "Vietnamese Slow Simmer Stew",
+    "name": "Rice Noodles Slow Simmer Stew",
     "taName": "Vietnamese Slow Simmer Stew",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -113548,11 +114158,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Vietnamese Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-vietnamese-5",
-    "name": "Vietnamese Shareable Feast",
+    "name": "Rice Noodles Shareable Feast",
     "taName": "Vietnamese Shareable Feast",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -113634,11 +114247,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Vietnamese Shareable Feast"
+    ]
   },
   {
     "id": "world-indonesian-0",
-    "name": "Indonesian Classic Bowl",
+    "name": "Tempeh Bowl",
     "taName": "Indonesian Classic Bowl",
     "cuisine": "Indonesian",
     "country": "Indonesia",
@@ -113720,11 +114336,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Indonesian Classic Bowl"
+    ]
   },
   {
     "id": "world-indonesian-1",
-    "name": "Indonesian Quick Skillet",
+    "name": "Tempeh Quick Skillet",
     "taName": "Indonesian Quick Skillet",
     "cuisine": "Indonesian",
     "country": "Indonesia",
@@ -113806,11 +114425,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Indonesian Quick Skillet"
+    ]
   },
   {
     "id": "world-indonesian-2",
-    "name": "Indonesian Fresh Salad",
+    "name": "Tempeh Fresh Salad",
     "taName": "Indonesian Fresh Salad",
     "cuisine": "Indonesian",
     "country": "Indonesia",
@@ -113876,11 +114498,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Indonesian Fresh Salad"
+    ]
   },
   {
     "id": "world-indonesian-3",
-    "name": "Indonesian Morning Plate",
+    "name": "Tempeh Morning Plate",
     "taName": "Indonesian Morning Plate",
     "cuisine": "Indonesian",
     "country": "Indonesia",
@@ -113962,11 +114587,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Indonesian Morning Plate"
+    ]
   },
   {
     "id": "world-indonesian-4",
-    "name": "Indonesian Slow Simmer Stew",
+    "name": "Tempeh Slow Simmer Stew",
     "taName": "Indonesian Slow Simmer Stew",
     "cuisine": "Indonesian",
     "country": "Indonesia",
@@ -114048,11 +114676,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Indonesian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-indonesian-5",
-    "name": "Indonesian Shareable Feast",
+    "name": "Tempeh Shareable Feast",
     "taName": "Indonesian Shareable Feast",
     "cuisine": "Indonesian",
     "country": "Indonesia",
@@ -114134,11 +114765,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Indonesian Shareable Feast"
+    ]
   },
   {
     "id": "world-filipino-0",
-    "name": "Filipino Classic Bowl",
+    "name": "Chicken Curry Cut Bowl",
     "taName": "Filipino Classic Bowl",
     "cuisine": "Filipino",
     "country": "Philippines",
@@ -114220,11 +114854,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Filipino Classic Bowl"
+    ]
   },
   {
     "id": "world-filipino-1",
-    "name": "Filipino Quick Skillet",
+    "name": "Chicken Curry Cut Quick Skillet",
     "taName": "Filipino Quick Skillet",
     "cuisine": "Filipino",
     "country": "Philippines",
@@ -114306,11 +114943,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Filipino Quick Skillet"
+    ]
   },
   {
     "id": "world-filipino-2",
-    "name": "Filipino Fresh Salad",
+    "name": "Chicken Curry Cut Fresh Salad",
     "taName": "Filipino Fresh Salad",
     "cuisine": "Filipino",
     "country": "Philippines",
@@ -114376,11 +115016,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Filipino Fresh Salad"
+    ]
   },
   {
     "id": "world-filipino-3",
-    "name": "Filipino Morning Plate",
+    "name": "Chicken Curry Cut Morning Plate",
     "taName": "Filipino Morning Plate",
     "cuisine": "Filipino",
     "country": "Philippines",
@@ -114462,11 +115105,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Filipino Morning Plate"
+    ]
   },
   {
     "id": "world-filipino-4",
-    "name": "Filipino Slow Simmer Stew",
+    "name": "Chicken Curry Cut Slow Simmer Stew",
     "taName": "Filipino Slow Simmer Stew",
     "cuisine": "Filipino",
     "country": "Philippines",
@@ -114548,11 +115194,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Filipino Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-filipino-5",
-    "name": "Filipino Shareable Feast",
+    "name": "Chicken Curry Cut Shareable Feast",
     "taName": "Filipino Shareable Feast",
     "cuisine": "Filipino",
     "country": "Philippines",
@@ -114634,11 +115283,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Filipino Shareable Feast"
+    ]
   },
   {
     "id": "world-malaysian-0",
-    "name": "Malaysian Classic Bowl",
+    "name": "Laksa Paste Bowl",
     "taName": "Malaysian Classic Bowl",
     "cuisine": "Malaysian",
     "country": "Malaysia",
@@ -114720,11 +115372,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Malaysian Classic Bowl"
+    ]
   },
   {
     "id": "world-malaysian-1",
-    "name": "Malaysian Quick Skillet",
+    "name": "Laksa Paste Quick Skillet",
     "taName": "Malaysian Quick Skillet",
     "cuisine": "Malaysian",
     "country": "Malaysia",
@@ -114806,11 +115461,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Malaysian Quick Skillet"
+    ]
   },
   {
     "id": "world-malaysian-2",
-    "name": "Malaysian Fresh Salad",
+    "name": "Laksa Paste Fresh Salad",
     "taName": "Malaysian Fresh Salad",
     "cuisine": "Malaysian",
     "country": "Malaysia",
@@ -114876,11 +115534,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Malaysian Fresh Salad"
+    ]
   },
   {
     "id": "world-malaysian-3",
-    "name": "Malaysian Morning Plate",
+    "name": "Laksa Paste Morning Plate",
     "taName": "Malaysian Morning Plate",
     "cuisine": "Malaysian",
     "country": "Malaysia",
@@ -114962,11 +115623,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Malaysian Morning Plate"
+    ]
   },
   {
     "id": "world-malaysian-4",
-    "name": "Malaysian Slow Simmer Stew",
+    "name": "Laksa Paste Slow Simmer Stew",
     "taName": "Malaysian Slow Simmer Stew",
     "cuisine": "Malaysian",
     "country": "Malaysia",
@@ -115048,11 +115712,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Malaysian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-malaysian-5",
-    "name": "Malaysian Shareable Feast",
+    "name": "Laksa Paste Shareable Feast",
     "taName": "Malaysian Shareable Feast",
     "cuisine": "Malaysian",
     "country": "Malaysia",
@@ -115134,11 +115801,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Malaysian Shareable Feast"
+    ]
   },
   {
     "id": "world-sri-lankan-0",
-    "name": "Sri Lankan Classic Bowl",
+    "name": "Coconut Milk Bowl",
     "taName": "Sri Lankan Classic Bowl",
     "cuisine": "Sri Lankan",
     "country": "Sri Lanka",
@@ -115220,11 +115890,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Sri Lankan Classic Bowl"
+    ]
   },
   {
     "id": "world-sri-lankan-1",
-    "name": "Sri Lankan Quick Skillet",
+    "name": "Coconut Milk Quick Skillet",
     "taName": "Sri Lankan Quick Skillet",
     "cuisine": "Sri Lankan",
     "country": "Sri Lanka",
@@ -115306,11 +115979,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Sri Lankan Quick Skillet"
+    ]
   },
   {
     "id": "world-sri-lankan-2",
-    "name": "Sri Lankan Fresh Salad",
+    "name": "Coconut Milk Fresh Salad",
     "taName": "Sri Lankan Fresh Salad",
     "cuisine": "Sri Lankan",
     "country": "Sri Lanka",
@@ -115376,11 +116052,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Sri Lankan Fresh Salad"
+    ]
   },
   {
     "id": "world-sri-lankan-3",
-    "name": "Sri Lankan Morning Plate",
+    "name": "Coconut Milk Morning Plate",
     "taName": "Sri Lankan Morning Plate",
     "cuisine": "Sri Lankan",
     "country": "Sri Lanka",
@@ -115462,11 +116141,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Sri Lankan Morning Plate"
+    ]
   },
   {
     "id": "world-sri-lankan-4",
-    "name": "Sri Lankan Slow Simmer Stew",
+    "name": "Coconut Milk Slow Simmer Stew",
     "taName": "Sri Lankan Slow Simmer Stew",
     "cuisine": "Sri Lankan",
     "country": "Sri Lanka",
@@ -115548,11 +116230,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Sri Lankan Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-sri-lankan-5",
-    "name": "Sri Lankan Shareable Feast",
+    "name": "Coconut Milk Shareable Feast",
     "taName": "Sri Lankan Shareable Feast",
     "cuisine": "Sri Lankan",
     "country": "Sri Lanka",
@@ -115634,11 +116319,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Sri Lankan Shareable Feast"
+    ]
   },
   {
     "id": "world-pakistani-0",
-    "name": "Pakistani Classic Bowl",
+    "name": "Mutton Curry Cut Bowl",
     "taName": "Pakistani Classic Bowl",
     "cuisine": "Pakistani",
     "country": "Pakistan",
@@ -115720,11 +116408,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Pakistani Classic Bowl"
+    ]
   },
   {
     "id": "world-pakistani-1",
-    "name": "Pakistani Quick Skillet",
+    "name": "Mutton Curry Cut Quick Skillet",
     "taName": "Pakistani Quick Skillet",
     "cuisine": "Pakistani",
     "country": "Pakistan",
@@ -115806,11 +116497,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Pakistani Quick Skillet"
+    ]
   },
   {
     "id": "world-pakistani-2",
-    "name": "Pakistani Fresh Salad",
+    "name": "Mutton Curry Cut Fresh Salad",
     "taName": "Pakistani Fresh Salad",
     "cuisine": "Pakistani",
     "country": "Pakistan",
@@ -115876,11 +116570,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Pakistani Fresh Salad"
+    ]
   },
   {
     "id": "world-pakistani-3",
-    "name": "Pakistani Morning Plate",
+    "name": "Mutton Curry Cut Morning Plate",
     "taName": "Pakistani Morning Plate",
     "cuisine": "Pakistani",
     "country": "Pakistan",
@@ -115962,11 +116659,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Pakistani Morning Plate"
+    ]
   },
   {
     "id": "world-pakistani-4",
-    "name": "Pakistani Slow Simmer Stew",
+    "name": "Mutton Curry Cut Slow Simmer Stew",
     "taName": "Pakistani Slow Simmer Stew",
     "cuisine": "Pakistani",
     "country": "Pakistan",
@@ -116048,11 +116748,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Pakistani Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-pakistani-5",
-    "name": "Pakistani Shareable Feast",
+    "name": "Mutton Curry Cut Shareable Feast",
     "taName": "Pakistani Shareable Feast",
     "cuisine": "Pakistani",
     "country": "Pakistan",
@@ -116134,11 +116837,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Pakistani Shareable Feast"
+    ]
   },
   {
     "id": "world-bangladeshi-0",
-    "name": "Bangladeshi Classic Bowl",
+    "name": "Rohu Fish Bowl",
     "taName": "Bangladeshi Classic Bowl",
     "cuisine": "Bangladeshi",
     "country": "Bangladesh",
@@ -116220,11 +116926,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Bangladeshi Classic Bowl"
+    ]
   },
   {
     "id": "world-bangladeshi-1",
-    "name": "Bangladeshi Quick Skillet",
+    "name": "Rohu Fish Quick Skillet",
     "taName": "Bangladeshi Quick Skillet",
     "cuisine": "Bangladeshi",
     "country": "Bangladesh",
@@ -116306,11 +117015,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Bangladeshi Quick Skillet"
+    ]
   },
   {
     "id": "world-bangladeshi-2",
-    "name": "Bangladeshi Fresh Salad",
+    "name": "Rohu Fish Fresh Salad",
     "taName": "Bangladeshi Fresh Salad",
     "cuisine": "Bangladeshi",
     "country": "Bangladesh",
@@ -116376,11 +117088,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Bangladeshi Fresh Salad"
+    ]
   },
   {
     "id": "world-bangladeshi-3",
-    "name": "Bangladeshi Morning Plate",
+    "name": "Rohu Fish Morning Plate",
     "taName": "Bangladeshi Morning Plate",
     "cuisine": "Bangladeshi",
     "country": "Bangladesh",
@@ -116462,11 +117177,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Bangladeshi Morning Plate"
+    ]
   },
   {
     "id": "world-bangladeshi-4",
-    "name": "Bangladeshi Slow Simmer Stew",
+    "name": "Rohu Fish Slow Simmer Stew",
     "taName": "Bangladeshi Slow Simmer Stew",
     "cuisine": "Bangladeshi",
     "country": "Bangladesh",
@@ -116548,11 +117266,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Bangladeshi Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-bangladeshi-5",
-    "name": "Bangladeshi Shareable Feast",
+    "name": "Rohu Fish Shareable Feast",
     "taName": "Bangladeshi Shareable Feast",
     "cuisine": "Bangladeshi",
     "country": "Bangladesh",
@@ -116634,11 +117355,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Bangladeshi Shareable Feast"
+    ]
   },
   {
     "id": "world-nepali-0",
-    "name": "Nepali Classic Bowl",
+    "name": "Bowl 3",
     "taName": "Nepali Classic Bowl",
     "cuisine": "Nepali",
     "country": "Nepal",
@@ -116720,11 +117444,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Nepali Classic Bowl"
+    ]
   },
   {
     "id": "world-nepali-1",
-    "name": "Nepali Quick Skillet",
+    "name": "Quick Skillet 3",
     "taName": "Nepali Quick Skillet",
     "cuisine": "Nepali",
     "country": "Nepal",
@@ -116806,11 +117533,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Nepali Quick Skillet"
+    ]
   },
   {
     "id": "world-nepali-2",
-    "name": "Nepali Fresh Salad",
+    "name": "Fresh Salad 3",
     "taName": "Nepali Fresh Salad",
     "cuisine": "Nepali",
     "country": "Nepal",
@@ -116876,11 +117606,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Nepali Fresh Salad"
+    ]
   },
   {
     "id": "world-nepali-3",
-    "name": "Nepali Morning Plate",
+    "name": "Morning Plate 3",
     "taName": "Nepali Morning Plate",
     "cuisine": "Nepali",
     "country": "Nepal",
@@ -116962,11 +117695,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Nepali Morning Plate"
+    ]
   },
   {
     "id": "world-nepali-4",
-    "name": "Nepali Slow Simmer Stew",
+    "name": "Slow Simmer Stew 3",
     "taName": "Nepali Slow Simmer Stew",
     "cuisine": "Nepali",
     "country": "Nepal",
@@ -117048,11 +117784,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Nepali Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-nepali-5",
-    "name": "Nepali Shareable Feast",
+    "name": "Shareable Feast 3",
     "taName": "Nepali Shareable Feast",
     "cuisine": "Nepali",
     "country": "Nepal",
@@ -117134,11 +117873,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Nepali Shareable Feast"
+    ]
   },
   {
     "id": "world-australian-0",
-    "name": "Australian Classic Bowl",
+    "name": "Sourdough Bread Bowl",
     "taName": "Australian Classic Bowl",
     "cuisine": "Australian",
     "country": "Australia",
@@ -117220,11 +117962,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "aliases": [
+      "Australian Classic Bowl"
+    ]
   },
   {
     "id": "world-australian-1",
-    "name": "Australian Quick Skillet",
+    "name": "Sourdough Bread Quick Skillet",
     "taName": "Australian Quick Skillet",
     "cuisine": "Australian",
     "country": "Australia",
@@ -117306,11 +118051,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Australian Quick Skillet"
+    ]
   },
   {
     "id": "world-australian-2",
-    "name": "Australian Fresh Salad",
+    "name": "Sourdough Bread Fresh Salad",
     "taName": "Australian Fresh Salad",
     "cuisine": "Australian",
     "country": "Australia",
@@ -117376,11 +118124,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Australian Fresh Salad"
+    ]
   },
   {
     "id": "world-australian-3",
-    "name": "Australian Morning Plate",
+    "name": "Sourdough Bread Morning Plate",
     "taName": "Australian Morning Plate",
     "cuisine": "Australian",
     "country": "Australia",
@@ -117462,11 +118213,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "aliases": [
+      "Australian Morning Plate"
+    ]
   },
   {
     "id": "world-australian-4",
-    "name": "Australian Slow Simmer Stew",
+    "name": "Sourdough Bread Slow Simmer Stew",
     "taName": "Australian Slow Simmer Stew",
     "cuisine": "Australian",
     "country": "Australia",
@@ -117548,11 +118302,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Soups & Stews"
+    "dishType": "Soups & Stews",
+    "aliases": [
+      "Australian Slow Simmer Stew"
+    ]
   },
   {
     "id": "world-australian-5",
-    "name": "Australian Shareable Feast",
+    "name": "Sourdough Bread Shareable Feast",
     "taName": "Australian Shareable Feast",
     "cuisine": "Australian",
     "country": "Australia",
@@ -117634,7 +118391,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Australian Shareable Feast"
+    ]
   },
   {
     "id": "world-use-gochugaru-0",
@@ -119582,7 +120342,7 @@
   },
   {
     "id": "world-use-sesame_paste-0",
-    "name": "Chinese Sesame Paste Skillet Bowl",
+    "name": "Sesame Paste Skillet Bowl",
     "taName": "Chinese Sesame Paste Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -119659,11 +120419,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Chinese Sesame Paste Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-sesame_paste-1",
-    "name": "Chinese Sesame Paste Herb Salad",
+    "name": "Sesame Paste Herb Salad",
     "taName": "Chinese Sesame Paste Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -119740,7 +120503,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Chinese Sesame Paste Herb Salad"
+    ]
   },
   {
     "id": "world-use-hoisin_sauce-0",
@@ -120554,7 +121320,7 @@
   },
   {
     "id": "world-use-palm_sugar-0",
-    "name": "Thai Palm Sugar Skillet Bowl",
+    "name": "Palm Sugar Skillet Bowl",
     "taName": "Thai Palm Sugar Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -120631,11 +121397,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Thai Palm Sugar Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-palm_sugar-1",
-    "name": "Thai Palm Sugar Herb Salad",
+    "name": "Palm Sugar Herb Salad",
     "taName": "Thai Palm Sugar Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -120712,7 +121481,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Thai Palm Sugar Herb Salad"
+    ]
   },
   {
     "id": "world-use-udon_noodles-0",
@@ -129800,7 +130572,7 @@
   },
   {
     "id": "world-use-shallot_french-0",
-    "name": "French Banana Shallot Skillet Bowl",
+    "name": "Banana Shallot Skillet Bowl",
     "taName": "French Banana Shallot Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -129877,11 +130649,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "French Banana Shallot Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-shallot_french-1",
-    "name": "French Banana Shallot Herb Salad",
+    "name": "Banana Shallot Herb Salad",
     "taName": "French Banana Shallot Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -129958,7 +130733,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "French Banana Shallot Herb Salad"
+    ]
   },
   {
     "id": "world-use-chives-0",
@@ -152372,7 +153150,7 @@
   },
   {
     "id": "world-use-italian_seasoning-0",
-    "name": "Italian Herb Blend Skillet Bowl",
+    "name": "Herb Blend Skillet Bowl",
     "taName": "Italian Herb Blend Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -152449,11 +153227,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "aliases": [
+      "Italian Herb Blend Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-italian_seasoning-1",
-    "name": "Italian Herb Blend Herb Salad",
+    "name": "Herb Blend Herb Salad",
     "taName": "Italian Herb Blend Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -152530,7 +153311,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Italian Herb Blend Herb Salad"
+    ]
   },
   {
     "id": "world-use-herbes_de_provence-0",
@@ -155624,7 +156408,7 @@
   },
   {
     "id": "world-use-sweet_chilli_sauce-0",
-    "name": "Thai Sweet Chilli Sauce Skillet Bowl",
+    "name": "Sweet Chilli Sauce Skillet Bowl",
     "taName": "Thai Sweet Chilli Sauce Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -155701,11 +156485,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "aliases": [
+      "Thai Sweet Chilli Sauce Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-sweet_chilli_sauce-1",
-    "name": "Thai Sweet Chilli Sauce Herb Salad",
+    "name": "Sweet Chilli Sauce Herb Salad",
     "taName": "Thai Sweet Chilli Sauce Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -155782,7 +156569,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "aliases": [
+      "Thai Sweet Chilli Sauce Herb Salad"
+    ]
   },
   {
     "id": "world-use-sriracha-0",
@@ -161798,7 +162588,7 @@
   },
   {
     "id": "world-use-curry_paste_red-0",
-    "name": "Thai Red Curry Paste Skillet Bowl",
+    "name": "Red Curry Paste Skillet Bowl",
     "taName": "Thai Red Curry Paste Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -161875,11 +162665,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Thai Red Curry Paste Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-curry_paste_red-1",
-    "name": "Thai Red Curry Paste Herb Salad",
+    "name": "Red Curry Paste Herb Salad",
     "taName": "Thai Red Curry Paste Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -161956,11 +162749,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Thai Red Curry Paste Herb Salad"
+    ]
   },
   {
     "id": "world-use-curry_paste_yellow-0",
-    "name": "Thai Yellow Curry Paste Skillet Bowl",
+    "name": "Yellow Curry Paste Skillet Bowl",
     "taName": "Thai Yellow Curry Paste Skillet Bowl",
     "cuisine": "International",
     "country": "Global",
@@ -162037,11 +162833,14 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "aliases": [
+      "Thai Yellow Curry Paste Skillet Bowl"
+    ]
   },
   {
     "id": "world-use-curry_paste_yellow-1",
-    "name": "Thai Yellow Curry Paste Herb Salad",
+    "name": "Yellow Curry Paste Herb Salad",
     "taName": "Thai Yellow Curry Paste Herb Salad",
     "cuisine": "International",
     "country": "Global",
@@ -162118,7 +162917,10 @@
     ],
     "allergens": [],
     "substitutions": [],
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "aliases": [
+      "Thai Yellow Curry Paste Herb Salad"
+    ]
   },
   {
     "id": "world-use-rendang_paste-0",
@@ -169122,7 +169924,7 @@
   },
   {
     "id": "japanese-japanese-potato-salad",
-    "name": "Japanese Potato Salad",
+    "name": "Potato Salad",
     "taName": "Japanese Potato Salad",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -169194,7 +169996,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Japanese Potato Salad"
+    ]
   },
   {
     "id": "japanese-sweet-mochi-bites",
@@ -170612,7 +171417,7 @@
   },
   {
     "id": "japanese-japanese-potato-salad-deluxe",
-    "name": "Japanese Potato Salad Deluxe",
+    "name": "Potato Salad Deluxe",
     "taName": "Japanese Potato Salad Deluxe",
     "cuisine": "Japanese",
     "country": "Japan",
@@ -170684,7 +171489,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Japanese Potato Salad Deluxe"
+    ]
   },
   {
     "id": "japanese-sweet-mochi-bites-deluxe",
@@ -172097,7 +172905,7 @@
   },
   {
     "id": "korean-korean-scallion-pancake",
-    "name": "Korean Scallion Pancake",
+    "name": "Scallion Pancake",
     "taName": "Korean Scallion Pancake",
     "cuisine": "Korean",
     "country": "South Korea",
@@ -172164,7 +172972,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Korean Scallion Pancake"
+    ]
   },
   {
     "id": "korean-spicy-tofu-stew",
@@ -172462,7 +173273,7 @@
   },
   {
     "id": "korean-korean-scallion-pancake-deluxe",
-    "name": "Korean Scallion Pancake Deluxe",
+    "name": "Scallion Pancake Deluxe",
     "taName": "Korean Scallion Pancake Deluxe",
     "cuisine": "Korean",
     "country": "South Korea",
@@ -172529,7 +173340,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Korean Scallion Pancake Deluxe"
+    ]
   },
   {
     "id": "korean-spicy-tofu-stew-deluxe",
@@ -172827,7 +173641,7 @@
   },
   {
     "id": "korean-korean-scallion-pancake-pepper",
-    "name": "Korean Scallion Pancake Pepper",
+    "name": "Scallion Pancake Pepper",
     "taName": "Korean Scallion Pancake Pepper",
     "cuisine": "Korean",
     "country": "South Korea",
@@ -172894,7 +173708,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Korean Scallion Pancake Pepper"
+    ]
   },
   {
     "id": "korean-spicy-tofu-stew-pepper",
@@ -173192,7 +174009,7 @@
   },
   {
     "id": "korean-korean-scallion-pancake-garlic",
-    "name": "Korean Scallion Pancake Garlic",
+    "name": "Scallion Pancake Garlic",
     "taName": "Korean Scallion Pancake Garlic",
     "cuisine": "Korean",
     "country": "South Korea",
@@ -173259,11 +174076,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Korean Scallion Pancake Garlic"
+    ]
   },
   {
     "id": "thai-pad-thai-noodles",
-    "name": "Pad Thai Noodles",
+    "name": "Pad Noodles",
     "taName": "Pad Thai Noodles",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173330,11 +174150,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Pad Thai Noodles"
+    ]
   },
   {
     "id": "thai-thai-green-curry",
-    "name": "Thai Green Curry",
+    "name": "Green Curry",
     "taName": "Thai Green Curry",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173411,11 +174234,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Green Curry"
+    ]
   },
   {
     "id": "thai-thai-red-curry",
-    "name": "Thai Red Curry",
+    "name": "Red Curry",
     "taName": "Thai Red Curry",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173492,7 +174318,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Red Curry"
+    ]
   },
   {
     "id": "thai-tom-yum-vegetable-soup",
@@ -173577,7 +174406,7 @@
   },
   {
     "id": "thai-thai-basil-fried-rice",
-    "name": "Thai Basil Fried Rice",
+    "name": "Basil Fried Rice",
     "taName": "Thai Basil Fried Rice",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173644,11 +174473,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Basil Fried Rice"
+    ]
   },
   {
     "id": "thai-pad-thai-noodles-deluxe",
-    "name": "Pad Thai Noodles Deluxe",
+    "name": "Pad Noodles Deluxe",
     "taName": "Pad Thai Noodles Deluxe",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173715,11 +174547,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Pad Thai Noodles Deluxe"
+    ]
   },
   {
     "id": "thai-thai-green-curry-deluxe",
-    "name": "Thai Green Curry Deluxe",
+    "name": "Green Curry Deluxe",
     "taName": "Thai Green Curry Deluxe",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173796,11 +174631,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Green Curry Deluxe"
+    ]
   },
   {
     "id": "thai-thai-red-curry-deluxe",
-    "name": "Thai Red Curry Deluxe",
+    "name": "Red Curry Deluxe",
     "taName": "Thai Red Curry Deluxe",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -173877,7 +174715,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Red Curry Deluxe"
+    ]
   },
   {
     "id": "thai-tom-yum-vegetable-soup-deluxe",
@@ -173962,7 +174803,7 @@
   },
   {
     "id": "thai-thai-basil-fried-rice-deluxe",
-    "name": "Thai Basil Fried Rice Deluxe",
+    "name": "Basil Fried Rice Deluxe",
     "taName": "Thai Basil Fried Rice Deluxe",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174029,11 +174870,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Basil Fried Rice Deluxe"
+    ]
   },
   {
     "id": "thai-pad-thai-noodles-pepper",
-    "name": "Pad Thai Noodles Pepper",
+    "name": "Pad Noodles Pepper",
     "taName": "Pad Thai Noodles Pepper",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174100,11 +174944,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Pad Thai Noodles Pepper"
+    ]
   },
   {
     "id": "thai-thai-green-curry-pepper",
-    "name": "Thai Green Curry Pepper",
+    "name": "Green Curry Pepper",
     "taName": "Thai Green Curry Pepper",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174181,11 +175028,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Green Curry Pepper"
+    ]
   },
   {
     "id": "thai-thai-red-curry-pepper",
-    "name": "Thai Red Curry Pepper",
+    "name": "Red Curry Pepper",
     "taName": "Thai Red Curry Pepper",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174262,7 +175112,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Red Curry Pepper"
+    ]
   },
   {
     "id": "thai-tom-yum-vegetable-soup-pepper",
@@ -174347,7 +175200,7 @@
   },
   {
     "id": "thai-thai-basil-fried-rice-pepper",
-    "name": "Thai Basil Fried Rice Pepper",
+    "name": "Basil Fried Rice Pepper",
     "taName": "Thai Basil Fried Rice Pepper",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174414,11 +175267,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Basil Fried Rice Pepper"
+    ]
   },
   {
     "id": "thai-pad-thai-noodles-garlic",
-    "name": "Pad Thai Noodles Garlic",
+    "name": "Pad Noodles Garlic",
     "taName": "Pad Thai Noodles Garlic",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174485,11 +175341,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Pad Thai Noodles Garlic"
+    ]
   },
   {
     "id": "thai-thai-green-curry-garlic",
-    "name": "Thai Green Curry Garlic",
+    "name": "Green Curry Garlic",
     "taName": "Thai Green Curry Garlic",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174566,11 +175425,14 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Green Curry Garlic"
+    ]
   },
   {
     "id": "thai-thai-red-curry-garlic",
-    "name": "Thai Red Curry Garlic",
+    "name": "Red Curry Garlic",
     "taName": "Thai Red Curry Garlic",
     "cuisine": "Thai",
     "country": "Thailand",
@@ -174647,7 +175509,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Thai Red Curry Garlic"
+    ]
   },
   {
     "id": "thai-tom-yum-vegetable-soup-garlic",
@@ -174955,7 +175820,7 @@
   },
   {
     "id": "vietnamese-vietnamese-egg-coffee",
-    "name": "Vietnamese Egg Coffee",
+    "name": "Egg Coffee",
     "taName": "Vietnamese Egg Coffee",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -175027,7 +175892,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Vietnamese Egg Coffee"
+    ]
   },
   {
     "id": "vietnamese-stir-fried-morning-glory",
@@ -175330,7 +176198,7 @@
   },
   {
     "id": "vietnamese-vietnamese-egg-coffee-deluxe",
-    "name": "Vietnamese Egg Coffee Deluxe",
+    "name": "Egg Coffee Deluxe",
     "taName": "Vietnamese Egg Coffee Deluxe",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -175402,7 +176270,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Vietnamese Egg Coffee Deluxe"
+    ]
   },
   {
     "id": "vietnamese-stir-fried-morning-glory-deluxe",
@@ -175705,7 +176576,7 @@
   },
   {
     "id": "vietnamese-vietnamese-egg-coffee-pepper",
-    "name": "Vietnamese Egg Coffee Pepper",
+    "name": "Egg Coffee Pepper",
     "taName": "Vietnamese Egg Coffee Pepper",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -175777,7 +176648,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Vietnamese Egg Coffee Pepper"
+    ]
   },
   {
     "id": "vietnamese-stir-fried-morning-glory-pepper",
@@ -176080,7 +176954,7 @@
   },
   {
     "id": "vietnamese-vietnamese-egg-coffee-garlic",
-    "name": "Vietnamese Egg Coffee Garlic",
+    "name": "Egg Coffee Garlic",
     "taName": "Vietnamese Egg Coffee Garlic",
     "cuisine": "Vietnamese",
     "country": "Vietnam",
@@ -176152,7 +177026,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Vietnamese Egg Coffee Garlic"
+    ]
   },
   {
     "id": "mexican-vegetable-quesadilla",
@@ -178055,7 +178932,7 @@
   },
   {
     "id": "french-french-onion-soup-deluxe",
-    "name": "French Onion Soup Deluxe",
+    "name": "Onion Soup Deluxe",
     "taName": "French Onion Soup Deluxe",
     "cuisine": "French",
     "country": "France",
@@ -178127,7 +179004,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "French Onion Soup Deluxe"
+    ]
   },
   {
     "id": "french-ratatouille-vegetable-stew-deluxe",
@@ -178288,7 +179168,7 @@
   },
   {
     "id": "french-french-toast-deluxe",
-    "name": "French Toast Deluxe",
+    "name": "Toast Deluxe",
     "taName": "French Toast Deluxe",
     "cuisine": "French",
     "country": "France",
@@ -178365,7 +179245,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "French Toast Deluxe"
+    ]
   },
   {
     "id": "french-potato-gratin-bake-deluxe",
@@ -178450,7 +179333,7 @@
   },
   {
     "id": "french-french-onion-soup-pepper",
-    "name": "French Onion Soup Pepper",
+    "name": "Onion Soup Pepper",
     "taName": "French Onion Soup Pepper",
     "cuisine": "French",
     "country": "France",
@@ -178522,7 +179405,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "French Onion Soup Pepper"
+    ]
   },
   {
     "id": "french-ratatouille-vegetable-stew-pepper",
@@ -178683,7 +179569,7 @@
   },
   {
     "id": "french-french-toast-pepper",
-    "name": "French Toast Pepper",
+    "name": "Toast Pepper",
     "taName": "French Toast Pepper",
     "cuisine": "French",
     "country": "France",
@@ -178760,7 +179646,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "French Toast Pepper"
+    ]
   },
   {
     "id": "french-potato-gratin-bake-pepper",
@@ -178845,7 +179734,7 @@
   },
   {
     "id": "french-french-onion-soup-garlic",
-    "name": "French Onion Soup Garlic",
+    "name": "Onion Soup Garlic",
     "taName": "French Onion Soup Garlic",
     "cuisine": "French",
     "country": "France",
@@ -178917,7 +179806,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "French Onion Soup Garlic"
+    ]
   },
   {
     "id": "french-ratatouille-vegetable-stew-garlic",
@@ -179078,7 +179970,7 @@
   },
   {
     "id": "french-french-toast-garlic",
-    "name": "French Toast Garlic",
+    "name": "Toast Garlic",
     "taName": "French Toast Garlic",
     "cuisine": "French",
     "country": "France",
@@ -179155,7 +180047,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "French Toast Garlic"
+    ]
   },
   {
     "id": "spanish-vegetable-paella",
@@ -179240,7 +180135,7 @@
   },
   {
     "id": "spanish-spanish-potato-omelette",
-    "name": "Spanish Potato Omelette",
+    "name": "Potato Omelette",
     "taName": "Spanish Potato Omelette",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -179317,7 +180212,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Spanish Potato Omelette"
+    ]
   },
   {
     "id": "spanish-gazpacho-tomato-soup",
@@ -179640,7 +180538,7 @@
   },
   {
     "id": "spanish-spanish-potato-omelette-deluxe",
-    "name": "Spanish Potato Omelette Deluxe",
+    "name": "Potato Omelette Deluxe",
     "taName": "Spanish Potato Omelette Deluxe",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -179717,7 +180615,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Spanish Potato Omelette Deluxe"
+    ]
   },
   {
     "id": "spanish-gazpacho-tomato-soup-deluxe",
@@ -180040,7 +180941,7 @@
   },
   {
     "id": "spanish-spanish-potato-omelette-pepper",
-    "name": "Spanish Potato Omelette Pepper",
+    "name": "Potato Omelette Pepper",
     "taName": "Spanish Potato Omelette Pepper",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -180117,7 +181018,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Spanish Potato Omelette Pepper"
+    ]
   },
   {
     "id": "spanish-gazpacho-tomato-soup-pepper",
@@ -180440,7 +181344,7 @@
   },
   {
     "id": "spanish-spanish-potato-omelette-garlic",
-    "name": "Spanish Potato Omelette Garlic",
+    "name": "Potato Omelette Garlic",
     "taName": "Spanish Potato Omelette Garlic",
     "cuisine": "Spanish",
     "country": "Spain",
@@ -180517,7 +181421,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Spanish Potato Omelette Garlic"
+    ]
   },
   {
     "id": "spanish-gazpacho-tomato-soup-garlic",
@@ -180678,7 +181585,7 @@
   },
   {
     "id": "greek-greek-salad",
-    "name": "Greek Salad",
+    "name": "Salad",
     "taName": "Greek Salad",
     "cuisine": "Greek",
     "country": "Greece",
@@ -180755,7 +181662,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Greek Salad"
+    ]
   },
   {
     "id": "greek-lemon-herb-potatoes",
@@ -181083,7 +181993,7 @@
   },
   {
     "id": "greek-greek-salad-deluxe",
-    "name": "Greek Salad Deluxe",
+    "name": "Salad Deluxe",
     "taName": "Greek Salad Deluxe",
     "cuisine": "Greek",
     "country": "Greece",
@@ -181160,7 +182070,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Greek Salad Deluxe"
+    ]
   },
   {
     "id": "greek-lemon-herb-potatoes-deluxe",
@@ -181488,7 +182401,7 @@
   },
   {
     "id": "greek-greek-salad-pepper",
-    "name": "Greek Salad Pepper",
+    "name": "Salad Pepper",
     "taName": "Greek Salad Pepper",
     "cuisine": "Greek",
     "country": "Greece",
@@ -181565,7 +182478,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Greek Salad Pepper"
+    ]
   },
   {
     "id": "greek-lemon-herb-potatoes-pepper",
@@ -181893,7 +182809,7 @@
   },
   {
     "id": "greek-greek-salad-garlic",
-    "name": "Greek Salad Garlic",
+    "name": "Salad Garlic",
     "taName": "Greek Salad Garlic",
     "cuisine": "Greek",
     "country": "Greece",
@@ -181970,7 +182886,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Greek Salad Garlic"
+    ]
   },
   {
     "id": "greek-lemon-herb-potatoes-garlic",
@@ -182293,7 +183212,7 @@
   },
   {
     "id": "turkish-turkish-stuffed-eggplant",
-    "name": "Turkish Stuffed Eggplant",
+    "name": "Stuffed Eggplant",
     "taName": "Turkish Stuffed Eggplant",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -182370,7 +183289,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Turkish Stuffed Eggplant"
+    ]
   },
   {
     "id": "turkish-menemen-egg-scramble",
@@ -182688,7 +183610,7 @@
   },
   {
     "id": "turkish-turkish-stuffed-eggplant-deluxe",
-    "name": "Turkish Stuffed Eggplant Deluxe",
+    "name": "Stuffed Eggplant Deluxe",
     "taName": "Turkish Stuffed Eggplant Deluxe",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -182765,7 +183687,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Turkish Stuffed Eggplant Deluxe"
+    ]
   },
   {
     "id": "turkish-menemen-egg-scramble-deluxe",
@@ -183083,7 +184008,7 @@
   },
   {
     "id": "turkish-turkish-stuffed-eggplant-pepper",
-    "name": "Turkish Stuffed Eggplant Pepper",
+    "name": "Stuffed Eggplant Pepper",
     "taName": "Turkish Stuffed Eggplant Pepper",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -183160,7 +184085,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Turkish Stuffed Eggplant Pepper"
+    ]
   },
   {
     "id": "turkish-menemen-egg-scramble-pepper",
@@ -183478,7 +184406,7 @@
   },
   {
     "id": "turkish-turkish-stuffed-eggplant-garlic",
-    "name": "Turkish Stuffed Eggplant Garlic",
+    "name": "Stuffed Eggplant Garlic",
     "taName": "Turkish Stuffed Eggplant Garlic",
     "cuisine": "Turkish",
     "country": "Turkey",
@@ -183555,7 +184483,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Turkish Stuffed Eggplant Garlic"
+    ]
   },
   {
     "id": "turkish-menemen-egg-scramble-garlic",
@@ -185301,7 +186232,7 @@
   },
   {
     "id": "moroccan-moroccan-carrot-salad",
-    "name": "Moroccan Carrot Salad",
+    "name": "Carrot Salad",
     "taName": "Moroccan Carrot Salad",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -185378,7 +186309,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Moroccan Carrot Salad"
+    ]
   },
   {
     "id": "moroccan-vegetable-couscous-bowl",
@@ -185706,7 +186640,7 @@
   },
   {
     "id": "moroccan-moroccan-carrot-salad-deluxe",
-    "name": "Moroccan Carrot Salad Deluxe",
+    "name": "Carrot Salad Deluxe",
     "taName": "Moroccan Carrot Salad Deluxe",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -185783,7 +186717,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Moroccan Carrot Salad Deluxe"
+    ]
   },
   {
     "id": "moroccan-vegetable-couscous-bowl-deluxe",
@@ -186111,7 +187048,7 @@
   },
   {
     "id": "moroccan-moroccan-carrot-salad-pepper",
-    "name": "Moroccan Carrot Salad Pepper",
+    "name": "Carrot Salad Pepper",
     "taName": "Moroccan Carrot Salad Pepper",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -186188,7 +187125,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Moroccan Carrot Salad Pepper"
+    ]
   },
   {
     "id": "moroccan-vegetable-couscous-bowl-pepper",
@@ -186516,7 +187456,7 @@
   },
   {
     "id": "moroccan-moroccan-carrot-salad-garlic",
-    "name": "Moroccan Carrot Salad Garlic",
+    "name": "Carrot Salad Garlic",
     "taName": "Moroccan Carrot Salad Garlic",
     "cuisine": "Moroccan",
     "country": "Morocco",
@@ -186593,7 +187533,10 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "aliases": [
+      "Moroccan Carrot Salad Garlic"
+    ]
   },
   {
     "id": "moroccan-vegetable-couscous-bowl-garlic",

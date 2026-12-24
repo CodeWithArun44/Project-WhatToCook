@@ -42,3 +42,10 @@
   - **Root cause**: `Chinese` only had 20 recipes and `Japanese` (along with Korean, Thai, Vietnamese, Mexican, French, Spanish, Greek, Turkish, Lebanese, Moroccan, Ethiopian) only had 6 each.
   - Added **303** new world recipes (total **2,234**), bringing **Chinese** to **60**, **Japanese** to **60**, and all 11 other key cuisines to **25+** each.
 - **Part 5 — Small Bugs**: Added `src/lib/format.ts` for proper singular/plural formatting and updated `IngredientImage.tsx` to display each ingredient's own distinct emoji instead of the shared generic category leaf SVG.
+
+## Update 8 — Checkpoint 1
+- **Part 3A (Tamil Interface in Cook Mode)**:
+  - **Root cause**: `RecipeStep` had no `textTa` field and `CookModePage.tsx` hard-coded several English labels (`Recipe not found`, heat/drawer labels).
+  - Added `textTa?: string` to `RecipeStep` (`src/types.ts`) and full Tamil/English keys to `src/lib/i18n.ts` (`recipeNotFound`, `stepConnector`, `allSteps`, `quickIngredients`, `heatLabel`, `heatLow`, `heatMedium`, `heatHigh`, `heatNone`, `tamilComingSoon`).
+- **Part 2 (Simple Dish Names)**:
+  - Stripped nationality/region/style words from **329** additional recipe names (total 2,234 recipes), kept origins in `cuisine`, kept old names in `aliases`, kept IDs stable, and preserved only the short exception list.
