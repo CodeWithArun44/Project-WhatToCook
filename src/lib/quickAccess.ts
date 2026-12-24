@@ -13,7 +13,8 @@ export type QuickAccessId =
   | 'party'
   | 'no-fire'
   | 'kids-lunchbox'
-  | 'veg-vegan';
+  | 'veg-vegan'
+  | 'fresh-juice';
 
 export interface QuickAccessRule {
   id: QuickAccessId;
@@ -189,5 +190,7 @@ export function matchesQuickAccess(
       );
     case 'veg-vegan':
       return dietary.vegetarian;
+    case 'fresh-juice':
+      return recipe.dishType === 'Drinks & Smoothies';
   }
 }

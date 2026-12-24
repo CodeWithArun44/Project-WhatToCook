@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "world-use-gochugaru-0",
+    "name": "Gochugaru Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-gochugaru-1",
+    "name": "Gochugaru Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-coconut_aminos-0",
+    "name": "Coconut Aminos Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-coconut_aminos-1",
+    "name": "Coconut Aminos Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-napa_cabbage-0",
+    "name": "Napa Cabbage Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-napa_cabbage-1",
+    "name": "Napa Cabbage Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-daikon-0",
+    "name": "Daikon Radish Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-daikon-1",
+    "name": "Daikon Radish Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shiitake-0",
+    "name": "Shiitake Mushroom Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shiitake-1",
+    "name": "Shiitake Mushroom Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-enoki-0",
+    "name": "Enoki Mushroom Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-enoki-1",
+    "name": "Enoki Mushroom Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bamboo_shoots_canned-0",
+    "name": "Sliced Bamboo Shoots Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bamboo_shoots_canned-1",
+    "name": "Sliced Bamboo Shoots Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-water_chestnut-0",
+    "name": "Water Chestnut Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-water_chestnut-1",
+    "name": "Water Chestnut Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-edamame-0",
+    "name": "Edamame Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-edamame-1",
+    "name": "Edamame Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-seitan-0",
+    "name": "Seitan Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-seitan-1",
+    "name": "Seitan Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kombu-0",
+    "name": "Kombu Kelp Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kombu-1",
+    "name": "Kombu Kelp Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rice_vinegar-0",
+    "name": "Rice Vinegar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rice_vinegar-1",
+    "name": "Rice Vinegar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sesame_paste-0",
+    "name": "Sesame Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sesame_paste-1",
+    "name": "Sesame Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hoisin_sauce-0",
+    "name": "Hoisin Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hoisin_sauce-1",
+    "name": "Hoisin Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-oyster_sauce-0",
+    "name": "Oyster Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-oyster_sauce-1",
+    "name": "Oyster Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-galangal_slice-0",
+    "name": "Fresh Galangal Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-galangal_slice-1",
+    "name": "Fresh Galangal Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kaffir_lime_zest-0",
+    "name": "Makrut Lime Peel Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kaffir_lime_zest-1",
+    "name": "Makrut Lime Peel Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shrimp_paste-0",
+    "name": "Shrimp Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shrimp_paste-1",
+    "name": "Shrimp Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-palm_sugar-0",
+    "name": "Palm Sugar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-palm_sugar-1",
+    "name": "Palm Sugar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-udon_noodles-0",
+    "name": "Udon Noodles Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-udon_noodles-1",
+    "name": "Udon Noodles Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-soba_noodles-0",
+    "name": "Soba Noodles Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-soba_noodles-1",
+    "name": "Soba Noodles Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-glass_noodles-0",
+    "name": "Glass Noodles Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-glass_noodles-1",
+    "name": "Glass Noodles Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rice_paper-0",
+    "name": "Rice Paper Wrappers Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rice_paper-1",
+    "name": "Rice Paper Wrappers Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-wonton_wrappers-0",
+    "name": "Wonton Wrappers Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-wonton_wrappers-1",
+    "name": "Wonton Wrappers Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-zaatar-0",
+    "name": "Zaatar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-zaatar-1",
+    "name": "Zaatar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dukkah-0",
+    "name": "Dukkah Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dukkah-1",
+    "name": "Dukkah Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-preserved_lemon-0",
+    "name": "Preserved Lemon Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-preserved_lemon-1",
+    "name": "Preserved Lemon Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pomegranate_molasses-0",
+    "name": "Pomegranate Molasses Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pomegranate_molasses-1",
+    "name": "Pomegranate Molasses Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-green_olives-0",
+    "name": "Green Olives Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-green_olives-1",
+    "name": "Green Olives Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-capers-0",
+    "name": "Capers Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-capers-1",
+    "name": "Capers Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-artichoke-0",
+    "name": "Artichoke Hearts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-artichoke-1",
+    "name": "Artichoke Hearts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-eggplant_globe-0",
+    "name": "Globe Eggplant Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-eggplant_globe-1",
+    "name": "Globe Eggplant Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-freekeh-0",
+    "name": "Freekeh Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-freekeh-1",
+    "name": "Freekeh Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-farro-0",
+    "name": "Farro Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-farro-1",
+    "name": "Farro Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-polenta-0",
+    "name": "Polenta (cornmeal) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-polenta-1",
+    "name": "Polenta (cornmeal) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-orzo-0",
+    "name": "Orzo Pasta Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-orzo-1",
+    "name": "Orzo Pasta Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-halloumi-0",
+    "name": "Halloumi Cheese Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-halloumi-1",
+    "name": "Halloumi Cheese Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-labneh-0",
+    "name": "Labneh Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-labneh-1",
+    "name": "Labneh Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pecorino-0",
+    "name": "Pecorino Romano Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pecorino-1",
+    "name": "Pecorino Romano Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mascarpone-0",
+    "name": "Mascarpone Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mascarpone-1",
+    "name": "Mascarpone Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-prosciutto-0",
+    "name": "Prosciutto Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-prosciutto-1",
+    "name": "Prosciutto Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chorizo-0",
+    "name": "Chorizo Sausage Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chorizo-1",
+    "name": "Chorizo Sausage Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pancetta-0",
+    "name": "Pancetta Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pancetta-1",
+    "name": "Pancetta Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lamb_shoulder-0",
+    "name": "Lamb Shoulder Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lamb_shoulder-1",
+    "name": "Lamb Shoulder Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-anchovy_fillet-0",
+    "name": "Cured Anchovy Fillets Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-anchovy_fillet-1",
+    "name": "Cured Anchovy Fillets Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pine_nuts-0",
+    "name": "Pine Nuts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pine_nuts-1",
+    "name": "Pine Nuts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hazelnut-0",
+    "name": "Hazelnuts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hazelnut-1",
+    "name": "Hazelnuts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-phyllo_dough-0",
+    "name": "Phyllo Pastry Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-phyllo_dough-1",
+    "name": "Phyllo Pastry Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cassava_yuca-0",
+    "name": "Yuca Root Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cassava_yuca-1",
+    "name": "Yuca Root Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-flour_tortilla-0",
+    "name": "Flour Tortillas Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-flour_tortilla-1",
+    "name": "Flour Tortillas Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-masa_harina-0",
+    "name": "Masa Harina Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-masa_harina-1",
+    "name": "Masa Harina Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pinto_beans-0",
+    "name": "Pinto Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pinto_beans-1",
+    "name": "Pinto Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cannellini_beans-0",
+    "name": "Cannellini Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cannellini_beans-1",
+    "name": "Cannellini Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-poblano-0",
+    "name": "Poblano Pepper Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-poblano-1",
+    "name": "Poblano Pepper Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chipotle-0",
+    "name": "Chipotle in Adobo Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chipotle-1",
+    "name": "Chipotle in Adobo Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tomatillo-0",
+    "name": "Tomatillo Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tomatillo-1",
+    "name": "Tomatillo Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cotija-0",
+    "name": "Cotija Cheese Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cotija-1",
+    "name": "Cotija Cheese Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-molasses-0",
+    "name": "Blackstrap Molasses Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-molasses-1",
+    "name": "Blackstrap Molasses Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-allspice-0",
+    "name": "Allspice (pimento) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-allspice-1",
+    "name": "Allspice (pimento) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cajun_spice-0",
+    "name": "Cajun Seasoning Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cajun_spice-1",
+    "name": "Cajun Seasoning Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-old_bay-0",
+    "name": "Seafood Seasoning Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-old_bay-1",
+    "name": "Seafood Seasoning Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-worcestershire-0",
+    "name": "Worcestershire Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-worcestershire-1",
+    "name": "Worcestershire Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bbq_sauce-0",
+    "name": "Barbecue Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bbq_sauce-1",
+    "name": "Barbecue Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dijon_mustard-0",
+    "name": "Dijon Mustard Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dijon_mustard-1",
+    "name": "Dijon Mustard Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-apple_cider-0",
+    "name": "Apple Cider Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-apple_cider-1",
+    "name": "Apple Cider Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cranberries-0",
+    "name": "Dried Cranberries Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cranberries-1",
+    "name": "Dried Cranberries Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pecans-0",
+    "name": "Pecans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pecans-1",
+    "name": "Pecans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sweet_pickle_relish-0",
+    "name": "Dill Pickles Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sweet_pickle_relish-1",
+    "name": "Dill Pickles Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ground_turkey-0",
+    "name": "Ground Turkey Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ground_turkey-1",
+    "name": "Ground Turkey Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shrimp_large-0",
+    "name": "Jumbo Shrimp Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shrimp_large-1",
+    "name": "Jumbo Shrimp Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-scallops-0",
+    "name": "Sea Scallops Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-scallops-1",
+    "name": "Sea Scallops Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kale-0",
+    "name": "Kale Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kale-1",
+    "name": "Kale Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-brussels_sprouts-0",
+    "name": "Brussels Sprouts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-brussels_sprouts-1",
+    "name": "Brussels Sprouts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-asparagus-0",
+    "name": "Asparagus Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-asparagus-1",
+    "name": "Asparagus Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fennel_bulb-0",
+    "name": "Fennel Bulb Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fennel_bulb-1",
+    "name": "Fennel Bulb Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shallot_french-0",
+    "name": "Banana Shallot Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shallot_french-1",
+    "name": "Banana Shallot Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chives-0",
+    "name": "Fresh Chives Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chives-1",
+    "name": "Fresh Chives Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tarragon-0",
+    "name": "Tarragon Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tarragon-1",
+    "name": "Tarragon Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sage-0",
+    "name": "Fresh Sage Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sage-1",
+    "name": "Fresh Sage Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-marjoram-0",
+    "name": "Marjoram Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-marjoram-1",
+    "name": "Marjoram Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-juniper_berries-0",
+    "name": "Juniper Berries Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-juniper_berries-1",
+    "name": "Juniper Berries Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beet_pickled-0",
+    "name": "Golden Beetroot Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beet_pickled-1",
+    "name": "Golden Beetroot Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-celeriac-0",
+    "name": "Celeriac Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-celeriac-1",
+    "name": "Celeriac Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swede-0",
+    "name": "Rutabaga (swede) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swede-1",
+    "name": "Rutabaga (swede) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-spelt_flour-0",
+    "name": "Spelt Flour Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-spelt_flour-1",
+    "name": "Spelt Flour Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-buckwheat-0",
+    "name": "Buckwheat Groats Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-buckwheat-1",
+    "name": "Buckwheat Groats Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pearl_barley-0",
+    "name": "Pearl Barley Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pearl_barley-1",
+    "name": "Pearl Barley Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-puff_pastry-0",
+    "name": "Puff Pastry Sheet Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-puff_pastry-1",
+    "name": "Puff Pastry Sheet Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-egg_noodles_wide-0",
+    "name": "Wide Egg Noodles Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-egg_noodles_wide-1",
+    "name": "Wide Egg Noodles Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-brie-0",
+    "name": "Brie Cheese Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-brie-1",
+    "name": "Brie Cheese Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blue_cheese-0",
+    "name": "Blue Cheese Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blue_cheese-1",
+    "name": "Blue Cheese Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-crème_fraiche-0",
+    "name": "Creme Fraiche Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-crème_fraiche-1",
+    "name": "Creme Fraiche Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-buttermilk_cultured-0",
+    "name": "Kefir / Cultured Milk Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-buttermilk_cultured-1",
+    "name": "Kefir / Cultured Milk Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-smoked_salmon-0",
+    "name": "Smoked Salmon Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-smoked_salmon-1",
+    "name": "Smoked Salmon Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-herring-0",
+    "name": "Pickled Herring Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-herring-1",
+    "name": "Pickled Herring Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-trout-0",
+    "name": "Rainbow Trout Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-trout-1",
+    "name": "Rainbow Trout Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-macadamia-0",
+    "name": "Macadamia Nuts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-macadamia-1",
+    "name": "Macadamia Nuts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-watercress-0",
+    "name": "Watercress Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-watercress-1",
+    "name": "Watercress Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-arugula-0",
+    "name": "Arugula (rocket) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-arugula-1",
+    "name": "Arugula (rocket) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-radicchio-0",
+    "name": "Radicchio Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-radicchio-1",
+    "name": "Radicchio Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-endive-0",
+    "name": "Belgian Endive Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-endive-1",
+    "name": "Belgian Endive Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swiss_chard-0",
+    "name": "Swiss Chard Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swiss_chard-1",
+    "name": "Swiss Chard Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-collard_greens-0",
+    "name": "Collard Greens Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-collard_greens-1",
+    "name": "Collard Greens Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mustard_greens-0",
+    "name": "Mustard Greens (sarson) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mustard_greens-1",
+    "name": "Mustard Greens (sarson) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-turnip_greens-0",
+    "name": "Turnip Greens Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-turnip_greens-1",
+    "name": "Turnip Greens Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-okra_baby-0",
+    "name": "Baby Okra Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-okra_baby-1",
+    "name": "Baby Okra Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pattypan_squash-0",
+    "name": "Pattypan Squash Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pattypan_squash-1",
+    "name": "Pattypan Squash Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-butternut_squash-0",
+    "name": "Butternut Squash Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-butternut_squash-1",
+    "name": "Butternut Squash Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-acorn_squash-0",
+    "name": "Acorn Squash Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-acorn_squash-1",
+    "name": "Acorn Squash Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-spaghetti_squash-0",
+    "name": "Spaghetti Squash Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-spaghetti_squash-1",
+    "name": "Spaghetti Squash Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-delicata_squash-0",
+    "name": "Delicata Squash Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-delicata_squash-1",
+    "name": "Delicata Squash Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sun_dried_tomato-0",
+    "name": "Sun-dried Tomatoes Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sun_dried_tomato-1",
+    "name": "Sun-dried Tomatoes Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-roasted_red_pepper-0",
+    "name": "Roasted Red Pepper Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-roasted_red_pepper-1",
+    "name": "Roasted Red Pepper Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-banana_pepper-0",
+    "name": "Banana Pepper Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-banana_pepper-1",
+    "name": "Banana Pepper Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-serrano_chilli-0",
+    "name": "Serrano Chilli Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-serrano_chilli-1",
+    "name": "Serrano Chilli Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-habanero-0",
+    "name": "Habanero Pepper Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-habanero-1",
+    "name": "Habanero Pepper Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-thai_bird_chilli-0",
+    "name": "Bird Eye Chilli Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-thai_bird_chilli-1",
+    "name": "Bird Eye Chilli Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pearl_onion-0",
+    "name": "Pearl Onions Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pearl_onion-1",
+    "name": "Pearl Onions Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sweet_onion-0",
+    "name": "Vidalia Sweet Onion Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sweet_onion-1",
+    "name": "Vidalia Sweet Onion Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-red_radish_french-0",
+    "name": "Breakfast Radish Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-red_radish_french-1",
+    "name": "Breakfast Radish Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-horseradish-0",
+    "name": "Fresh Horseradish Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-horseradish-1",
+    "name": "Fresh Horseradish Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ginger_young-0",
+    "name": "Young Pickled Ginger Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ginger_young-1",
+    "name": "Young Pickled Ginger Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-taro_leaves-0",
+    "name": "Taro Leaves (patra) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-taro_leaves-1",
+    "name": "Taro Leaves (patra) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-winged_bean-0",
+    "name": "Winged Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-winged_bean-1",
+    "name": "Winged Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-yardlong_bean-0",
+    "name": "Long Beans (lobia) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-yardlong_bean-1",
+    "name": "Long Beans (lobia) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fava_beans-0",
+    "name": "Fava Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fava_beans-1",
+    "name": "Fava Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lima_beans-0",
+    "name": "Lima Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lima_beans-1",
+    "name": "Lima Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-navy_beans-0",
+    "name": "Navy Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-navy_beans-1",
+    "name": "Navy Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-adzuki_beans-0",
+    "name": "Adzuki Red Beans Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-adzuki_beans-1",
+    "name": "Adzuki Red Beans Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-alfalfa_sprouts-0",
+    "name": "Alfalfa Sprouts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-alfalfa_sprouts-1",
+    "name": "Alfalfa Sprouts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lotus_root_fresh-0",
+    "name": "Fresh Lotus Root Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lotus_root_fresh-1",
+    "name": "Fresh Lotus Root Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-jicama-0",
+    "name": "Jicama Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-jicama-1",
+    "name": "Jicama Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-plantain_sweet-0",
+    "name": "Sweet Yellow Plantain Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-plantain_sweet-1",
+    "name": "Sweet Yellow Plantain Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-passion_fruit-0",
+    "name": "Passion Fruit Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-passion_fruit-1",
+    "name": "Passion Fruit Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-star_fruit-0",
+    "name": "Star Fruit (carambola) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-star_fruit-1",
+    "name": "Star Fruit (carambola) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lychee-0",
+    "name": "Lychee Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lychee-1",
+    "name": "Lychee Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dragon_fruit-0",
+    "name": "Dragon Fruit Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dragon_fruit-1",
+    "name": "Dragon Fruit Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-persimmon-0",
+    "name": "Persimmon Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-persimmon-1",
+    "name": "Persimmon Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fig_fresh-0",
+    "name": "Fresh Figs Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fig_fresh-1",
+    "name": "Fresh Figs Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pear-0",
+    "name": "Pear Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pear-1",
+    "name": "Pear Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-peach-0",
+    "name": "Peach Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-peach-1",
+    "name": "Peach Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-plum-0",
+    "name": "Plum Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-plum-1",
+    "name": "Plum Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-apricot_dried-0",
+    "name": "Dried Apricots Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-apricot_dried-1",
+    "name": "Dried Apricots Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-prune-0",
+    "name": "Prunes Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-prune-1",
+    "name": "Prunes Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blueberry-0",
+    "name": "Blueberries Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blueberry-1",
+    "name": "Blueberries Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-strawberry-0",
+    "name": "Strawberries Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-strawberry-1",
+    "name": "Strawberries Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-raspberry-0",
+    "name": "Raspberries Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-raspberry-1",
+    "name": "Raspberries Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blackberry-0",
+    "name": "Blackberries Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blackberry-1",
+    "name": "Blackberries Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kiwi-0",
+    "name": "Kiwi Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kiwi-1",
+    "name": "Kiwi Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-grapefruit-0",
+    "name": "Grapefruit Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-grapefruit-1",
+    "name": "Grapefruit Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blood_orange-0",
+    "name": "Blood Orange Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-blood_orange-1",
+    "name": "Blood Orange Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kumquat-0",
+    "name": "Kumquat Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-kumquat-1",
+    "name": "Kumquat Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pomelo-0",
+    "name": "Pomelo Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pomelo-1",
+    "name": "Pomelo Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tamarillo-0",
+    "name": "Tamarillo Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tamarillo-1",
+    "name": "Tamarillo Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chayote_leaf-0",
+    "name": "Chayote Shoots Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chayote_leaf-1",
+    "name": "Chayote Shoots Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-amaranth_grain-0",
+    "name": "Amaranth Grain (rajgira) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-amaranth_grain-1",
+    "name": "Amaranth Grain (rajgira) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-teff_grain-0",
+    "name": "Whole Teff Grain Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-teff_grain-1",
+    "name": "Whole Teff Grain Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-millet_proso-0",
+    "name": "Proso Millet Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-millet_proso-1",
+    "name": "Proso Millet Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-wild_rice-0",
+    "name": "Wild Rice Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-wild_rice-1",
+    "name": "Wild Rice Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-arborio_rice-0",
+    "name": "Arborio Risotto Rice Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-arborio_rice-1",
+    "name": "Arborio Risotto Rice Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-black_rice-0",
+    "name": "Forbidden Black Rice Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-black_rice-1",
+    "name": "Forbidden Black Rice Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-glutinous_flour-0",
+    "name": "Glutinous Rice Flour Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-glutinous_flour-1",
+    "name": "Glutinous Rice Flour Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tapioca_starch-0",
+    "name": "Tapioca Starch Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tapioca_starch-1",
+    "name": "Tapioca Starch Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-potato_starch-0",
+    "name": "Potato Starch Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-potato_starch-1",
+    "name": "Potato Starch Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-almond_flour-0",
+    "name": "Almond Flour Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-almond_flour-1",
+    "name": "Almond Flour Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-coconut_flour-0",
+    "name": "Coconut Flour Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-coconut_flour-1",
+    "name": "Coconut Flour Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-semolina_coarse-0",
+    "name": "Coarse Semolina Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-semolina_coarse-1",
+    "name": "Coarse Semolina Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lavash-0",
+    "name": "Lavash Flatbread Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lavash-1",
+    "name": "Lavash Flatbread Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bagel-0",
+    "name": "Plain Bagel Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bagel-1",
+    "name": "Plain Bagel Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-english_muffin-0",
+    "name": "English Muffin Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-english_muffin-1",
+    "name": "English Muffin Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-croissant-0",
+    "name": "Butter Croissant Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-croissant-1",
+    "name": "Butter Croissant Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ciabatta-0",
+    "name": "Ciabatta Roll Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ciabatta-1",
+    "name": "Ciabatta Roll Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-focaccia-0",
+    "name": "Focaccia Bread Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-focaccia-1",
+    "name": "Focaccia Bread Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lasagna_sheets-0",
+    "name": "Lasagna Sheets Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lasagna_sheets-1",
+    "name": "Lasagna Sheets Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fettuccine-0",
+    "name": "Fettuccine Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fettuccine-1",
+    "name": "Fettuccine Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fusilli-0",
+    "name": "Fusilli Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-fusilli-1",
+    "name": "Fusilli Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rigatoni-0",
+    "name": "Rigatoni Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rigatoni-1",
+    "name": "Rigatoni Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ramen_noodles-0",
+    "name": "Ramen Noodles Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ramen_noodles-1",
+    "name": "Ramen Noodles Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-vermicelli_wheat-0",
+    "name": "Roasted Wheat Vermicelli Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-vermicelli_wheat-1",
+    "name": "Roasted Wheat Vermicelli Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-oat_milk-0",
+    "name": "Oat Milk Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-oat_milk-1",
+    "name": "Oat Milk Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-almond_milk-0",
+    "name": "Almond Milk Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-almond_milk-1",
+    "name": "Almond Milk Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-soy_milk-0",
+    "name": "Soy Milk Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-soy_milk-1",
+    "name": "Soy Milk Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-goat_cheese-0",
+    "name": "Goat Cheese (chevre) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-goat_cheese-1",
+    "name": "Goat Cheese (chevre) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swiss_cheese-0",
+    "name": "Swiss Cheese Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swiss_cheese-1",
+    "name": "Swiss Cheese Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-provolone-0",
+    "name": "Provolone Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-provolone-1",
+    "name": "Provolone Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-gouda-0",
+    "name": "Gouda Cheese Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-gouda-1",
+    "name": "Gouda Cheese Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-camembert-0",
+    "name": "Camembert Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-camembert-1",
+    "name": "Camembert Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-whipped_cream-0",
+    "name": "Whipping Cream Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-whipped_cream-1",
+    "name": "Whipping Cream Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-clotted_cream-0",
+    "name": "Clotted Cream Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-clotted_cream-1",
+    "name": "Clotted Cream Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-duck_breast-0",
+    "name": "Duck Breast Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-duck_breast-1",
+    "name": "Duck Breast Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-goose_meat-0",
+    "name": "Roast Goose Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-goose_meat-1",
+    "name": "Roast Goose Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-venison-0",
+    "name": "Venison Steak Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-venison-1",
+    "name": "Venison Steak Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rabbit_meat-0",
+    "name": "Rabbit Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rabbit_meat-1",
+    "name": "Rabbit Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beef_brisket-0",
+    "name": "Beef Brisket Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beef_brisket-1",
+    "name": "Beef Brisket Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beef_chuck-0",
+    "name": "Beef Chuck Roast Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beef_chuck-1",
+    "name": "Beef Chuck Roast Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pork_chop-0",
+    "name": "Pork Chops Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pork_chop-1",
+    "name": "Pork Chops Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pork_tenderloin-0",
+    "name": "Pork Tenderloin Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pork_tenderloin-1",
+    "name": "Pork Tenderloin Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ham_sliced-0",
+    "name": "Sliced Ham Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-ham_sliced-1",
+    "name": "Sliced Ham Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-salami-0",
+    "name": "Salami Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-salami-1",
+    "name": "Salami Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pepperoni-0",
+    "name": "Pepperoni Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pepperoni-1",
+    "name": "Pepperoni Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-halibut-0",
+    "name": "Halibut Fillet Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-halibut-1",
+    "name": "Halibut Fillet Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-haddock-0",
+    "name": "Haddock Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-haddock-1",
+    "name": "Haddock Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-snapper-0",
+    "name": "Red Snapper Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-snapper-1",
+    "name": "Red Snapper Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sea_bass-0",
+    "name": "Sea Bass Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sea_bass-1",
+    "name": "Sea Bass Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mahi_mahi-0",
+    "name": "Mahi Mahi Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mahi_mahi-1",
+    "name": "Mahi Mahi Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swordfish-0",
+    "name": "Swordfish Steak Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-swordfish-1",
+    "name": "Swordfish Steak Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lobster-0",
+    "name": "Lobster Tail Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lobster-1",
+    "name": "Lobster Tail Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-crayfish-0",
+    "name": "Crawfish Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-crayfish-1",
+    "name": "Crawfish Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-oysters-0",
+    "name": "Fresh Oysters Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-oysters-1",
+    "name": "Fresh Oysters Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-smoked_paprika_hot-0",
+    "name": "Hot Smoked Paprika Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-smoked_paprika_hot-1",
+    "name": "Hot Smoked Paprika Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cayenne_pepper-0",
+    "name": "Cayenne Pepper Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cayenne_pepper-1",
+    "name": "Cayenne Pepper Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-white_mustard-0",
+    "name": "Yellow Mustard Seeds Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-white_mustard-1",
+    "name": "Yellow Mustard Seeds Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-celery_salt-0",
+    "name": "Celery Salt Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-celery_salt-1",
+    "name": "Celery Salt Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-garlic_salt-0",
+    "name": "Garlic Salt Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-garlic_salt-1",
+    "name": "Garlic Salt Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-italian_seasoning-0",
+    "name": "Herb Blend Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-italian_seasoning-1",
+    "name": "Herb Blend Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-herbes_de_provence-0",
+    "name": "Herbes De Provence Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-herbes_de_provence-1",
+    "name": "Herbes De Provence Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chinese_five_spice_blend-0",
+    "name": "Five Spice Blend Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chinese_five_spice_blend-1",
+    "name": "Five Spice Blend Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-togarashi-0",
+    "name": "Shichimi Togarashi Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-togarashi-1",
+    "name": "Shichimi Togarashi Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-furikake-0",
+    "name": "Furikake Rice Seasoning Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-furikake-1",
+    "name": "Furikake Rice Seasoning Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sumac_ground-0",
+    "name": "Ground Sumac Berry Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sumac_ground-1",
+    "name": "Ground Sumac Berry Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-annatto-0",
+    "name": "Annatto (achiote) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-annatto-1",
+    "name": "Annatto (achiote) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-epazote-0",
+    "name": "Epazote Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-epazote-1",
+    "name": "Epazote Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cilantro_root-0",
+    "name": "Coriander Root Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cilantro_root-1",
+    "name": "Coriander Root Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lemongrass_powder-0",
+    "name": "Lemongrass Powder Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lemongrass_powder-1",
+    "name": "Lemongrass Powder Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-wasabi-0",
+    "name": "Wasabi Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-wasabi-1",
+    "name": "Wasabi Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-horseradish_cream-0",
+    "name": "Horseradish Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-horseradish_cream-1",
+    "name": "Horseradish Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tahini_dark-0",
+    "name": "Roasted Sesame Tahini Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tahini_dark-1",
+    "name": "Roasted Sesame Tahini Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-almond_butter-0",
+    "name": "Almond Butter Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-almond_butter-1",
+    "name": "Almond Butter Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cashew_butter-0",
+    "name": "Cashew Butter Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-cashew_butter-1",
+    "name": "Cashew Butter Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sunflower_butter-0",
+    "name": "Sunflower Seed Butter Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sunflower_butter-1",
+    "name": "Sunflower Seed Butter Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hazelnut_spread-0",
+    "name": "Chocolate Hazelnut Spread Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hazelnut_spread-1",
+    "name": "Chocolate Hazelnut Spread Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-balsamic_vinegar-0",
+    "name": "Balsamic Vinegar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-balsamic_vinegar-1",
+    "name": "Balsamic Vinegar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sherry_vinegar-0",
+    "name": "Sherry Vinegar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sherry_vinegar-1",
+    "name": "Sherry Vinegar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-teriyaki_sauce-0",
+    "name": "Teriyaki Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-teriyaki_sauce-1",
+    "name": "Teriyaki Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sweet_chilli_sauce-0",
+    "name": "Sweet Chilli Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sweet_chilli_sauce-1",
+    "name": "Sweet Chilli Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sriracha-0",
+    "name": "Sriracha Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sriracha-1",
+    "name": "Sriracha Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pesto_basil-0",
+    "name": "Basil Pesto Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pesto_basil-1",
+    "name": "Basil Pesto Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-marinara_sauce-0",
+    "name": "Marinara Tomato Sauce Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-marinara_sauce-1",
+    "name": "Marinara Tomato Sauce Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-olive_tapenade-0",
+    "name": "Olive Tapenade Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-olive_tapenade-1",
+    "name": "Olive Tapenade Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hummus-0",
+    "name": "Hummus Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hummus-1",
+    "name": "Hummus Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-guacamole-0",
+    "name": "Fresh Guacamole Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-guacamole-1",
+    "name": "Fresh Guacamole Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-salsa_roja-0",
+    "name": "Salsa Roja Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-salsa_roja-1",
+    "name": "Salsa Roja Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-coconut_cream-0",
+    "name": "Thick Coconut Cream Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-coconut_cream-1",
+    "name": "Thick Coconut Cream Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-agave_nectar-0",
+    "name": "Agave Syrup Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-agave_nectar-1",
+    "name": "Agave Syrup Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-golden_syrup-0",
+    "name": "Golden Syrup Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-golden_syrup-1",
+    "name": "Golden Syrup Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-corn_syrup-0",
+    "name": "Light Corn Syrup Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-corn_syrup-1",
+    "name": "Light Corn Syrup Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-matcha-0",
+    "name": "Matcha Green Tea Powder Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-matcha-1",
+    "name": "Matcha Green Tea Powder Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chai_spice-0",
+    "name": "Masala Chai Blend Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chai_spice-1",
+    "name": "Masala Chai Blend Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-nutritional_yeast-0",
+    "name": "Nutritional Yeast Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-nutritional_yeast-1",
+    "name": "Nutritional Yeast Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-agar_agar-0",
+    "name": "Agar Agar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-agar_agar-1",
+    "name": "Agar Agar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-gelatin-0",
+    "name": "Unflavored Gelatin Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-gelatin-1",
+    "name": "Unflavored Gelatin Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pectin-0",
+    "name": "Fruit Pectin Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pectin-1",
+    "name": "Fruit Pectin Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-capelin_roe-0",
+    "name": "Tobiko / Fish Roe Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-capelin_roe-1",
+    "name": "Tobiko / Fish Roe Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-surimi-0",
+    "name": "Crab Stick (surimi) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-surimi-1",
+    "name": "Crab Stick (surimi) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-duck_fat-0",
+    "name": "Rendered Duck Fat Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-duck_fat-1",
+    "name": "Rendered Duck Fat Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-avocado_oil-0",
+    "name": "Avocado Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-avocado_oil-1",
+    "name": "Avocado Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-canola_oil-0",
+    "name": "Canola Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-canola_oil-1",
+    "name": "Canola Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-peanut_oil-0",
+    "name": "Roasted Peanut Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-peanut_oil-1",
+    "name": "Roasted Peanut Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-walnut_oil-0",
+    "name": "Walnut Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-walnut_oil-1",
+    "name": "Walnut Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-truffle_oil-0",
+    "name": "Truffle Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-truffle_oil-1",
+    "name": "Truffle Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pine_vinegar-0",
+    "name": "Malt Vinegar Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pine_vinegar-1",
+    "name": "Malt Vinegar Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mirin_sweet-0",
+    "name": "Aji-mirin Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mirin_sweet-1",
+    "name": "Aji-mirin Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sake_cooking-0",
+    "name": "Cooking Sake Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sake_cooking-1",
+    "name": "Cooking Sake Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shaoxing_wine-0",
+    "name": "Shaoxing Cooking Wine Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-shaoxing_wine-1",
+    "name": "Shaoxing Cooking Wine Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-white_wine_cooking-0",
+    "name": "Dry White Wine Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-white_wine_cooking-1",
+    "name": "Dry White Wine Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-red_wine_cooking-0",
+    "name": "Dry Red Wine Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-red_wine_cooking-1",
+    "name": "Dry Red Wine Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chicken_broth-0",
+    "name": "Chicken Stock Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chicken_broth-1",
+    "name": "Chicken Stock Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beef_broth-0",
+    "name": "Beef Stock Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-beef_broth-1",
+    "name": "Beef Stock Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dashi_stock-0",
+    "name": "Dashi Broth Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-dashi_stock-1",
+    "name": "Dashi Broth Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-miso_red-0",
+    "name": "Red Akadashi Miso Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-miso_red-1",
+    "name": "Red Akadashi Miso Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-black_bean_paste-0",
+    "name": "Fermented Black Bean Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-black_bean_paste-1",
+    "name": "Fermented Black Bean Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chili_oil-0",
+    "name": "Crispy Chili Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chili_oil-1",
+    "name": "Crispy Chili Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-curry_paste_red-0",
+    "name": "Red Curry Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-curry_paste_red-1",
+    "name": "Red Curry Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-curry_paste_yellow-0",
+    "name": "Yellow Curry Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-curry_paste_yellow-1",
+    "name": "Yellow Curry Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rendang_paste-0",
+    "name": "Rendang Spice Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-rendang_paste-1",
+    "name": "Rendang Spice Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tandoori_paste-0",
+    "name": "Tandoori Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tandoori_paste-1",
+    "name": "Tandoori Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tikka_paste-0",
+    "name": "Tikka Masala Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-tikka_paste-1",
+    "name": "Tikka Masala Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mole_paste-0",
+    "name": "Oaxacan Mole Paste Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-mole_paste-1",
+    "name": "Oaxacan Mole Paste Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-zaatar_oil-0",
+    "name": "Herb Olive Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-zaatar_oil-1",
+    "name": "Herb Olive Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pickled_jalapenos-0",
+    "name": "Pickled Jalapenos Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pickled_jalapenos-1",
+    "name": "Pickled Jalapenos Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-capers_salted-0",
+    "name": "Salted Capers Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-capers_salted-1",
+    "name": "Salted Capers Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bamboo_dried-0",
+    "name": "Dried Bamboo Tips Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-bamboo_dried-1",
+    "name": "Dried Bamboo Tips Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sea_lettuce-0",
+    "name": "Wakame Seaweed Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-sea_lettuce-1",
+    "name": "Wakame Seaweed Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lotus_seeds-0",
+    "name": "Makhana (fox Nuts) Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-lotus_seeds-1",
+    "name": "Makhana (fox Nuts) Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-water_lily_seeds-0",
+    "name": "Popped Lotus Seeds Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-water_lily_seeds-1",
+    "name": "Popped Lotus Seeds Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pumpkin_puree-0",
+    "name": "Pumpkin Puree Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pumpkin_puree-1",
+    "name": "Pumpkin Puree Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chestnuts-0",
+    "name": "Roasted Chestnuts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-chestnuts-1",
+    "name": "Roasted Chestnuts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hazelnut_oil-0",
+    "name": "Hazelnut Oil Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-hazelnut_oil-1",
+    "name": "Hazelnut Oil Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pecan_oil-0",
+    "name": "Toasted Pecan Meal Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pecan_oil-1",
+    "name": "Toasted Pecan Meal Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-brazil_nuts-0",
+    "name": "Brazil Nuts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-brazil_nuts-1",
+    "name": "Brazil Nuts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pine_kernels-0",
+    "name": "Cedar Nuts Skillet Bowl",
+    "cuisine": "International",
+    "reason": "template-generated"
+  },
+  {
+    "id": "world-use-pine_kernels-1",
+    "name": "Cedar Nuts Herb Salad",
+    "cuisine": "International",
+    "reason": "template-generated"
+  }
+]

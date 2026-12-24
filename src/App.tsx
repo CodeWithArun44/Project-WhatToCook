@@ -18,7 +18,7 @@ import { QuickAccessPage } from './pages/QuickAccessPage';
 import { CreditsPage } from './pages/CreditsPage';
 import type { IngredientDef, Recipe, ShoppingItem } from './types';
 
-const ingredients = ingredientsData as IngredientDef[];
+const ingredients = ingredientsData as unknown as IngredientDef[];
 const recipes = recipesData as Recipe[];
 
 const AnimatedRoutes: React.FC<{

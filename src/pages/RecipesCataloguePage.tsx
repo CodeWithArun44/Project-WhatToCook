@@ -371,7 +371,7 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                       : hasEgg
                         ? 'bg-amber-400'
                         : 'bg-rose-500';
-                    const vis = DISH_VISUAL[recipe.dishType || 'Main Course'] ?? DISH_VISUAL['Main Course'];
+                    const vis = (DISH_VISUAL[recipe.dishType || 'Main Course'] ?? DISH_VISUAL['Main Course'])!;
 
                     if (viewMode === 'list') {
                       return (

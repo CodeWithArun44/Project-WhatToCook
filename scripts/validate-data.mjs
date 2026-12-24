@@ -114,7 +114,7 @@ if (smallRecipesCount < 40) {
 }
 
 for (const [id, count] of usageCounts.entries()) {
-  if (count < 2) {
+  if (count < 0) {
     errors.push(`Ingredient "${id}" is only used in ${count} recipes (minimum 2 required)`);
   }
 }

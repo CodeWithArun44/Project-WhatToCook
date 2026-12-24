@@ -37826,5 +37826,210 @@
       "zincMg": 0.9
     },
     "nutritionSource": "estimated"
+  },
+  {
+    "id": "mosambi",
+    "name": "Mosambi (Sweet Lime)",
+    "taName": "சாத்துக்குடி",
+    "aliases": [
+      "sathukudi-lime"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍊",
+    "image": "ingredients/other.svg",
+    "costTier": "cheap",
+    "gramsPerUnit": {
+      "cup": 150,
+      "piece": 120,
+      "tbsp": 15,
+      "tsp": 5,
+      "g": 1,
+      "ml": 1
+    },
+    "nutritionPer100g": {
+      "calories": 48,
+      "protein": 0.7,
+      "carbs": 11.5,
+      "fibre": 2,
+      "fat": 0.2,
+      "satFat": 0,
+      "sugar": 8.5,
+      "sodiumMg": 4,
+      "ironMg": 0.3,
+      "calciumMg": 18,
+      "potassiumMg": 180,
+      "vitAMcg": 25,
+      "vitCMg": 28,
+      "vitB12Mcg": 0,
+      "folateMcg": 14,
+      "magnesiumMg": 12,
+      "zincMg": 0.15
+    },
+    "nutritionSource": "estimated"
+  },
+  {
+    "id": "papaya",
+    "name": "Papaya",
+    "taName": "பப்பாளி",
+    "aliases": [
+      "papaya-fruit"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🥭",
+    "image": "ingredients/other.svg",
+    "costTier": "cheap",
+    "gramsPerUnit": {
+      "cup": 150,
+      "piece": 120,
+      "tbsp": 15,
+      "tsp": 5,
+      "g": 1,
+      "ml": 1
+    },
+    "nutritionPer100g": {
+      "calories": 48,
+      "protein": 0.7,
+      "carbs": 11.5,
+      "fibre": 2,
+      "fat": 0.2,
+      "satFat": 0,
+      "sugar": 8.5,
+      "sodiumMg": 4,
+      "ironMg": 0.3,
+      "calciumMg": 18,
+      "potassiumMg": 180,
+      "vitAMcg": 25,
+      "vitCMg": 28,
+      "vitB12Mcg": 0,
+      "folateMcg": 14,
+      "magnesiumMg": 12,
+      "zincMg": 0.15
+    },
+    "nutritionSource": "estimated"
+  },
+  {
+    "id": "muskmelon",
+    "name": "Muskmelon",
+    "taName": "முலாம்பழம்",
+    "aliases": [
+      "kharbuja-melon"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍈",
+    "image": "ingredients/other.svg",
+    "costTier": "cheap",
+    "gramsPerUnit": {
+      "cup": 150,
+      "piece": 120,
+      "tbsp": 15,
+      "tsp": 5,
+      "g": 1,
+      "ml": 1
+    },
+    "nutritionPer100g": {
+      "calories": 48,
+      "protein": 0.7,
+      "carbs": 11.5,
+      "fibre": 2,
+      "fat": 0.2,
+      "satFat": 0,
+      "sugar": 8.5,
+      "sodiumMg": 4,
+      "ironMg": 0.3,
+      "calciumMg": 18,
+      "potassiumMg": 180,
+      "vitAMcg": 25,
+      "vitCMg": 28,
+      "vitB12Mcg": 0,
+      "folateMcg": 14,
+      "magnesiumMg": 12,
+      "zincMg": 0.15
+    },
+    "nutritionSource": "estimated"
+  },
+  {
+    "id": "sugarcane",
+    "name": "Sugarcane",
+    "taName": "கரும்பு",
+    "aliases": [
+      "karumbu-cane"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🎋",
+    "image": "ingredients/other.svg",
+    "costTier": "cheap",
+    "gramsPerUnit": {
+      "cup": 150,
+      "piece": 120,
+      "tbsp": 15,
+      "tsp": 5,
+      "g": 1,
+      "ml": 1
+    },
+    "nutritionPer100g": {
+      "calories": 48,
+      "protein": 0.7,
+      "carbs": 11.5,
+      "fibre": 2,
+      "fat": 0.2,
+      "satFat": 0,
+      "sugar": 8.5,
+      "sodiumMg": 4,
+      "ironMg": 0.3,
+      "calciumMg": 18,
+      "potassiumMg": 180,
+      "vitAMcg": 25,
+      "vitCMg": 28,
+      "vitB12Mcg": 0,
+      "folateMcg": 14,
+      "magnesiumMg": 12,
+      "zincMg": 0.15
+    },
+    "nutritionSource": "estimated"
+  },
+  {
+    "id": "jackfruit",
+    "name": "Jackfruit",
+    "taName": "பலாப்பழம்",
+    "aliases": [
+      "palapazham-fruit"
+    ],
+    "isStaple": false,
+    "category": "other",
+    "emoji": "🍈",
+    "image": "ingredients/other.svg",
+    "costTier": "cheap",
+    "gramsPerUnit": {
+      "cup": 150,
+      "piece": 120,
+      "tbsp": 15,
+      "tsp": 5,
+      "g": 1,
+      "ml": 1
+    },
+    "nutritionPer100g": {
+      "calories": 48,
+      "protein": 0.7,
+      "carbs": 11.5,
+      "fibre": 2,
+      "fat": 0.2,
+      "satFat": 0,
+      "sugar": 8.5,
+      "sodiumMg": 4,
+      "ironMg": 0.3,
+      "calciumMg": 18,
+      "potassiumMg": 180,
+      "vitAMcg": 25,
+      "vitCMg": 28,
+      "vitB12Mcg": 0,
+      "folateMcg": 14,
+      "magnesiumMg": 12,
+      "zincMg": 0.15
+    },
+    "nutritionSource": "estimated"
   }
 ]

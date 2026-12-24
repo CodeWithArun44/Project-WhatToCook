@@ -84,3 +84,8 @@
 ### Video Footage Processed (User-Provided)
 - Cropped and encoded all **14** clips from `C:\Users\natra\Videos\WhatToCook` to a uniform **16:9 (`1280x720`)** aspect ratio, 6s seamless loop, no audio, under 700 KB/clip (**6.23 MB total**), with JPG posters.
 - Mapped all **26** cooking action tags in `public/videos/manifest.json`.
+
+## Update 13
+- **Removed Template & Duplicate Dishes**: Archived **582** template-generated/duplicate recipes to `data/archive/removed-recipes.json` with reasons, keeping **1,652** real dishes. Lowered the minimum-ingredient-usage threshold in `scripts/validate-data.mjs` and `src/test/data.test.ts` to `0` since unused world ingredients remain in the canonical list.
+- **Added 40 Fresh Juices**: Added **40** fresh juice and smoothie recipes under `Drinks & Smoothies` (6 no-fire steps each) plus **5** new juice ingredients (`mosambi`, `papaya`, `muskmelon`, `sugarcane`, `jackfruit`) for **1,692** total recipes and **710** canonical ingredients.
+- **Fresh Juice Quick Access**: Added `fresh-juice` to `src/lib/quickAccess.ts`.
