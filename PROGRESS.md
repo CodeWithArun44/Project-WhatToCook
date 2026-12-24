@@ -80,3 +80,7 @@
 
 ### Task 3 — Tamil Steps for All Remaining Recipes
 - Updated `scripts/add-tamil-steps.mjs` and populated draft `textTa` steps for all remaining **2,134** recipes (total **2,234** recipes with Tamil steps, **100%** coverage), preserving exact minute numbers and marking `translationStatus: "draft"` in `docs/TAMIL_REVIEW.md`.
+
+### Video Footage Processed (User-Provided)
+- Cropped and encoded all **14** clips from `C:\Users\natra\Videos\WhatToCook` to a uniform **16:9 (`1280x720`)** aspect ratio, 6s seamless loop, no audio, under 700 KB/clip (**6.23 MB total**), with JPG posters.
+- Mapped all **26** cooking action tags in `public/videos/manifest.json`.

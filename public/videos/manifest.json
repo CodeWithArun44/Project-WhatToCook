@@ -1,6 +1,266 @@
 {
-  "clips": [],
+  "clips": [
+    {
+      "action": "bake",
+      "mp4": "videos/baking.mp4",
+      "poster": "videos/baking.jpg",
+      "sizeBytes": 343918,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "boil",
+      "mp4": "videos/boiling.mp4",
+      "poster": "videos/boiling.jpg",
+      "sizeBytes": 664568,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "simmer",
+      "mp4": "videos/boiling.mp4",
+      "poster": "videos/boiling.jpg",
+      "sizeBytes": 664568,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "chop",
+      "mp4": "videos/chopping.mp4",
+      "poster": "videos/chopping.jpg",
+      "sizeBytes": 420102,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "prep",
+      "mp4": "videos/chopping.mp4",
+      "poster": "videos/chopping.jpg",
+      "sizeBytes": 420102,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "deep-fry",
+      "mp4": "videos/deepfry.mp4",
+      "poster": "videos/deepfry.jpg",
+      "sizeBytes": 599819,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "heat",
+      "mp4": "videos/flame.mp4",
+      "poster": "videos/flame.jpg",
+      "sizeBytes": 208174,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "temper",
+      "mp4": "videos/flame.mp4",
+      "poster": "videos/flame.jpg",
+      "sizeBytes": 208174,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "roast",
+      "mp4": "videos/flame.mp4",
+      "poster": "videos/flame.jpg",
+      "sizeBytes": 208174,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "fry",
+      "mp4": "videos/fry.mp4",
+      "poster": "videos/fry.jpg",
+      "sizeBytes": 650246,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "saute",
+      "mp4": "videos/fry.mp4",
+      "poster": "videos/fry.jpg",
+      "sizeBytes": 650246,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "garnish",
+      "mp4": "videos/garnish.mp4",
+      "poster": "videos/garnish.jpg",
+      "sizeBytes": 312948,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "serve",
+      "mp4": "videos/garnish.mp4",
+      "poster": "videos/garnish.jpg",
+      "sizeBytes": 312948,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "grill",
+      "mp4": "videos/grill.mp4",
+      "poster": "videos/grill.jpg",
+      "sizeBytes": 627314,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "grind",
+      "mp4": "videos/grind.mp4",
+      "poster": "videos/grind.jpg",
+      "sizeBytes": 660674,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "blend",
+      "mp4": "videos/grind.mp4",
+      "poster": "videos/grind.jpg",
+      "sizeBytes": 660674,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "mash",
+      "mp4": "videos/grind.mp4",
+      "poster": "videos/grind.jpg",
+      "sizeBytes": 660674,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "knead",
+      "mp4": "videos/knead.mp4",
+      "poster": "videos/knead.jpg",
+      "sizeBytes": 533405,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "marinate",
+      "mp4": "videos/marinatingspicies.mp4",
+      "poster": "videos/marinatingspicies.jpg",
+      "sizeBytes": 96714,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "rest",
+      "mp4": "videos/marinatingspicies.mp4",
+      "poster": "videos/marinatingspicies.jpg",
+      "sizeBytes": 96714,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "soak",
+      "mp4": "videos/marinatingspicies.mp4",
+      "poster": "videos/marinatingspicies.jpg",
+      "sizeBytes": 96714,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "wash",
+      "mp4": "videos/rinsing.mp4",
+      "poster": "videos/rinsing.jpg",
+      "sizeBytes": 549242,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "steam",
+      "mp4": "videos/steam.mp4",
+      "poster": "videos/steam.jpg",
+      "sizeBytes": 255746,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "pressure-cook",
+      "mp4": "videos/steam.mp4",
+      "poster": "videos/steam.jpg",
+      "sizeBytes": 255746,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "stir",
+      "mp4": "videos/stir.mp4",
+      "poster": "videos/stir.jpg",
+      "sizeBytes": 610972,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    },
+    {
+      "action": "mix",
+      "mp4": "videos/stir.mp4",
+      "poster": "videos/stir.jpg",
+      "sizeBytes": 610972,
+      "aspectRatio": "16:9",
+      "resolution": "1280x720",
+      "source": "User-provided local footage",
+      "durationSec": 6
+    }
+  ],
   "budgetPerClipBytes": 716800,
-  "budgetTotalBytes": 20971520,
-  "note": "Place raw free-licence clips in public/videos/raw/ (see docs/VIDEO_TODO.md) and run node scripts/process-videos.mjs."
+  "budgetTotalBytes": 20971520
 }
