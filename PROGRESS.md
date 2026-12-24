@@ -108,3 +108,8 @@
 
 ## Update 16
 - **Tasks 1–4 (Verified)**: Audit (`validate:data`, `typecheck`, `vitest` 17/17, `playwright` 3/3, `vite build`), Clean Catalogue (582 archived, 40 fresh juices, 1,692 total), `<DishArt />` 4:3 cards, and 14 uniform 16:9 video clips (`6.23 MB`) are all in place and passing.
+
+## Update 17
+- **Dual-Host Base Path**: Updated `vite.config.ts` to read `VITE_BASE || VITE_BASE_PATH || '/'` (default `/` for Vercel & local; GitHub Pages sets `VITE_BASE="/whattocook/"`).
+- **Vercel Config**: Added `vercel.json` (build/output/install/framework, immutable cache for `/assets/`, `/photos/`, `/videos/`, `no-cache` for `index.html`, `sw.js`, `manifest.webmanifest`, and security headers), `.nvmrc` (`22`), and `engines` in `package.json`.
+- **Private Files & Docs**: Added `.env.local` and `public/videos/raw/` to `.gitignore`, wrote `DEPLOY_VERCEL.md`, and added Live Demo placeholder to `README.md`.

@@ -83,3 +83,6 @@ Once deployed from your repository, the live URL will be:
 - **705 Canonical Ingredients**: Includes world ingredients, cost tiers, per-100g nutrition data, and local category SVG illustrations (`public/ingredients/`).
 - **12 Quick Access Categories**: Auto-derived collections (Bachelor's Cook, Full-Fledged Cook, Rush Cook, Low Ingredient Cook, Gym Cook, Light & Healthy, Budget Cook, Comfort Cook, Party Cook, No-Fire Cook, Kids' Lunchbox, Veg & Vegan).
 - **Nutrition Facts**: Per-serving and per-100g calories, macros, micronutrients, and Good/Excellent source chips computed from ingredient data, with a "How we calculate this" panel and disclaimer.
+
+## Live Demo
+- **Vercel**: `https://<your-project>.vercel.app` (see [DEPLOY_VERCEL.md](./DEPLOY_VERCEL.md))

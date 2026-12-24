@@ -3,10 +3,8 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-export default defineConfig(({ command }) => {
-  const base =
-    process.env.VITE_BASE_PATH ||
-    (command === 'build' ? '/what-to-cook/' : '/');
+export default defineConfig(() => {
+  const base = process.env.VITE_BASE || process.env.VITE_BASE_PATH || '/';
 
   return {
     base,

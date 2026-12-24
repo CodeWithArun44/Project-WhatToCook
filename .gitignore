@@ -11,3 +11,6 @@ test-results/
 # Local-only dish photos (never committed or deployed)
 public/local-photos/
 data/local-photos-sources.json
+
+.env.local
+public/videos/raw/
