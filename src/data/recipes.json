@@ -352,7 +352,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breakfast",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Onion_Uttapam.jpg/500px-Onion_Uttapam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAuthor": "Thamizhpparithi Maari",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Uttapam.jpg",
+    "imageLicence": "CC BY-SA 4.0"
   },
   {
     "id": "ven-pongal",
@@ -589,7 +593,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breakfast",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/faac33ed-ccca-47e8-bba1-d66a2b069a45/thumb/",
+    "imageAuthor": "Nokib Sarkar",
+    "imageSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=131294053",
+    "imageLicence": "BY-SA"
   },
   {
     "id": "semiya-upma",
@@ -821,7 +829,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breakfast",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/8daf383e-3c37-4a6e-ba8f-f66f12fa7e0e/thumb/",
+    "imageAuthor": "Suresh Shinde",
+    "imageSourceUrl": "https://wordpress.org/photos/photo/336624c4a1/",
+    "imageLicence": "CC0"
   },
   {
     "id": "kuzhi-paniyaram",
@@ -1233,7 +1245,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breads & Flatbreads",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rava_Dosa_1.jpg/500px-Rava_Dosa_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAuthor": "Maharana7573",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rava_Dosa_1.jpg",
+    "imageLicence": "CC BY-SA 4.0"
   },
   {
     "id": "coconut-chutney",
@@ -1340,7 +1356,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Sauces, Dips & Chutneys",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/9d55f15b-ead2-444b-a7ed-8961700d7e66/thumb/",
+    "imageAuthor": "Charles Haynes",
+    "imageSourceUrl": "https://www.flickr.com/photos/87232391@N00/410872758",
+    "imageLicence": "BY-SA"
   },
   {
     "id": "tomato-chutney",
@@ -1653,7 +1673,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Sauces, Dips & Chutneys",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/207af2f1-7fb9-4eff-b97a-cfac490f8681/thumb/",
+    "imageAuthor": "Haydn Blackey",
+    "imageSourceUrl": "https://www.flickr.com/photos/54549113@N00/37569585792",
+    "imageLicence": "BY-SA"
   },
   {
     "id": "adai-dosa",
@@ -1767,7 +1791,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breads & Flatbreads",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/6c82ce00-67df-46aa-816e-e96f10033c9b/thumb/",
+    "imageAuthor": "KSweth",
+    "imageSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=103634591",
+    "imageLicence": "BY-SA"
   },
   {
     "id": "oats-upma",
@@ -2016,7 +2044,11 @@
     "cuisine": "North Indian",
     "country": "India",
     "dishType": "Breads & Flatbreads",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/f6dd698c-6659-46f9-9c07-f19ae3fc6072/thumb/",
+    "imageAuthor": "sfllaw",
+    "imageSourceUrl": "https://www.flickr.com/photos/50642338@N00/245247260",
+    "imageLicence": "BY-SA"
   },
   {
     "id": "besan-chilla",
@@ -2132,7 +2164,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Breakfast",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://api.openverse.org/v1/images/f37f4f85-25ad-4b66-87fd-4261f44b3a7b/thumb/",
+    "imageAuthor": "Patelaahil",
+    "imageSourceUrl": "https://commons.wikimedia.org/w/index.php?curid=101676573",
+    "imageLicence": "BY-SA"
   },
   {
     "id": "tiffin-sambar",
@@ -3573,7 +3609,11 @@
       "South Indian Potato Fry"
     ],
     "dishType": "Sides",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sweet_Potato_Fries_2.jpg/500px-Sweet_Potato_Fries_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAuthor": "Kurtkaiser",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Fries_2.jpg",
+    "imageLicence": "CC0"
   },
   {
     "id": "brinjal-varuval",
@@ -3683,7 +3723,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Curries & Gravies",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Brinjal_rajma_masala.JPG/500px-Brinjal_rajma_masala.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAuthor": "Nithyasrm",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Brinjal_rajma_masala.JPG",
+    "imageLicence": "CC BY-SA 4.0"
   },
   {
     "id": "beetroot-poriyal",
@@ -4270,7 +4314,11 @@
       "South Indian Lemon Rice"
     ],
     "dishType": "Rice & Biryani",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Lemon_rice_and_bhajiya.JPG/500px-Lemon_rice_and_bhajiya.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAuthor": "Akankshyap18",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_rice_and_bhajiya.JPG",
+    "imageLicence": "CC BY-SA 4.0"
   },
   {
     "id": "tamarind-rice",
@@ -4518,7 +4566,11 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Rice & Biryani",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Pomegranate_curd_rice.jpg/500px-Pomegranate_curd_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageAuthor": "Vidya pmysore",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pomegranate_curd_rice.jpg",
+    "imageLicence": "CC BY-SA 4.0"
   },
   {
     "id": "coconut-rice",

@@ -4,61 +4,111 @@ import path from 'node:path';
 const recipesPath = path.resolve('src/data/recipes.json');
 const recipes = JSON.parse(fs.readFileSync(recipesPath, 'utf8'));
 
-const cache = new Map();
+const UA = 'WhatToCookApp/1.0 (https://github.com/CodeWithArun44/what-to-cook; educational portfolio)';
+const ALLOWED_LICENCES = new Set(['pd', 'cc0', 'by', 'by-sa', 'public domain', 'cc-by', 'cc-by-sa']);
+const usedUrls = new Set(recipes.map((r) => r.image).filter(Boolean));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function searchWikiPhoto(query) {
-  const key = query.toLowerCase();
-  if (cache.has(key)) return cache.get(key);
+function titleMatches(title, dishName) {
+  const t = (title || '').toLowerCase();
+  const words = dishName
+    .toLowerCase()
+    .replace(/[^a-z\s]/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length >= 4);
+  if (words.length === 0) return false;
+  const hits = words.filter((w) => t.includes(w));
+  return hits.length >= Math.min(2, words.length);
+}
 
-  const url = `https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(
-    query,
-  )}&gsrlimit=1&prop=pageimages&pithumbsize=500&format=json`;
+async function queryOpenverse(dishName) {
+  const url = `https://api.openverse.org/v1/images/?q=${encodeURIComponent(
+    dishName,
+  )}&license=pdm,cc0,by,by-sa&page_size=5`;
   try {
     const res = await fetch(url, {
-      headers: { 'User-Agent': 'WhatToCookApp/1.0 (educational portfolio project)' },
-      signal: AbortSignal.timeout(5000),
+      headers: { 'User-Agent': UA },
+      signal: AbortSignal.timeout(6000),
     });
-    if (!res.ok) {
-      cache.set(key, null);
-      return null;
+    if (!res.ok) return null;
+    const data = await res.json();
+    for (const item of data?.results || []) {
+      const lic = (item.license || '').toLowerCase();
+      if (!ALLOWED_LICENCES.has(lic)) continue;
+      if (!item.url || usedUrls.has(item.url)) continue;
+      if (!titleMatches(item.title, dishName)) continue;
+      return {
+        image: item.thumbnail || item.url,
+        imageAuthor: item.creator || 'Unknown',
+        imageSourceUrl: item.foreign_landing_url || item.url,
+        imageLicence: (item.license || '').toUpperCase(),
+      };
     }
+  } catch {
+    // ignore network errors
+  }
+  return null;
+}
+
+async function queryCommons(dishName) {
+  const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(
+    dishName,
+  )}&gsrlimit=5&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=500&format=json`;
+  try {
+    const res = await fetch(url, {
+      headers: { 'User-Agent': UA },
+      signal: AbortSignal.timeout(6000),
+    });
+    if (!res.ok) return null;
     const data = await res.json();
     const pages = data?.query?.pages ? Object.values(data.query.pages) : [];
-    const img = pages[0]?.thumbnail?.source || null;
-    cache.set(key, img);
-    return img;
+    for (const p of pages) {
+      const info = p?.imageinfo?.[0];
+      const imgUrl = info?.thumburl || info?.url;
+      if (!imgUrl || usedUrls.has(imgUrl)) continue;
+      if (!titleMatches(p.title, dishName)) continue;
+      const meta = info?.extmetadata || {};
+      const lic = (meta.LicenseShortName?.value || '').toLowerCase();
+      if (!/(cc0|public domain|cc by|cc-by)/i.test(lic)) continue;
+      return {
+        image: imgUrl,
+        imageAuthor: (meta.Artist?.value || 'Wikimedia Commons contributor').replace(/<[^>]+>/g, '').trim(),
+        imageSourceUrl: info.descriptionurl || imgUrl,
+        imageLicence: meta.LicenseShortName?.value || 'CC',
+      };
+    }
   } catch {
-    cache.set(key, null);
-    return null;
+    // ignore network errors
   }
-}
-
-function getSearchTerm(r) {
-  const words = r.name
-    .replace(/\([^)]*\)/g, '')
-    .trim()
-    .split(/\s+/);
-  // Last 2 words usually capture the core dish (e.g. "Chicken Biryani", "Coconut Poriyal", "Orange Juice")
-  return words.slice(-2).join(' ') || r.dishType || 'food';
-}
-
-const uniqueTerms = Array.from(new Set(recipes.map(getSearchTerm)));
-console.log(`Fetching Wikipedia photos for ${uniqueTerms.length} unique dish terms...`);
-
-const CONCURRENCY = 15;
-for (let i = 0; i < uniqueTerms.length; i += CONCURRENCY) {
-  await Promise.all(uniqueTerms.slice(i, i + CONCURRENCY).map(searchWikiPhoto));
+  return null;
 }
 
 let matched = 0;
+const maxPerRun = Number(process.env.MAX_DISHES || 40);
+let tried = 0;
+
 for (const r of recipes) {
-  const term = getSearchTerm(r);
-  const img = cache.get(term.toLowerCase());
-  if (img) {
-    r.image = img;
+  if (r.image) continue;
+  if (tried >= maxPerRun) break;
+  tried++;
+
+  let hit = await queryCommons(r.name);
+  await sleep(350);
+  if (!hit) {
+    hit = await queryOpenverse(r.name);
+    await sleep(350);
+  }
+  if (hit && !usedUrls.has(hit.image)) {
+    usedUrls.add(hit.image);
+    r.image = hit.image;
+    r.imageAuthor = hit.imageAuthor;
+    r.imageSourceUrl = hit.imageSourceUrl;
+    r.imageLicence = hit.imageLicence;
     matched++;
+    // Save progress after each matched dish so script can resume
+    fs.writeFileSync(recipesPath, JSON.stringify(recipes, null, 2));
+    console.log(`[${tried}/${maxPerRun}] + ${r.name} -> ${hit.imageLicence}`);
   }
 }
 
-fs.writeFileSync(recipesPath, JSON.stringify(recipes, null, 2));
-console.log(`Matched ${matched}/${recipes.length} recipes with Wikipedia dish photos!`);
+console.log(`Run complete: tried ${tried}, matched ${matched} unique dish photos.`);
