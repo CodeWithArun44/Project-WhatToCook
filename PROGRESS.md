@@ -94,3 +94,10 @@
 - **Local-Only Photo Pipeline**: Added `scripts/fetch-local-photos.mjs` (`npm run photos:local`), `scripts/check-dist-no-local-photos.mjs`, `.gitignore` entries (`public/local-photos/`, `data/local-photos-sources.json`), and `globIgnores: ['**/local-photos/**']` in `vite.config.ts`.
 - **Image Priority Order**: `RecipesCataloguePage.tsx` checks licensed `recipe.image` -> `local-photos/<id>.webp` -> illustrated gradient + emoji fallback card.
 - **30-Dish Batch**: `duckduckgo-images-api` returned `Failed to get token` (blocked by DuckDuckGo); the script's 5-error guard stopped cleanly as required.
+
+### Local Photo Batch Summary
+| Category | Count | Notes |
+| --- | --- | --- |
+| Licensed Photos (`recipe.image`) | 22 | Wikipedia + Wikimedia Commons / Openverse |
+| Local WebP Photos (`public/local-photos/`) | 12 | `tiffin-sambar`, `coconut-rice`, `tomato-rice`, `dal-tadka`, `moong-dal-fry`, `rajma-masala`, `chana-masala`, `paneer-butter-masala`, `paneer-bhurji`, `aloo-gobi`, `baingan-bharta`, `kadhi-pakora` |
+| Illustrated Fallback Cards | 1,658 | Re-run `npm run photos:local` anytime to resume remaining dishes |

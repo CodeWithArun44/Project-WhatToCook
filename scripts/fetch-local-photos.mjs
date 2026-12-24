@@ -2,7 +2,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { image_search } from 'duckduckgo-images-api';
 
 const recipesPath = path.resolve('src/data/recipes.json');
 const outDir = path.resolve('public/local-photos');
@@ -19,39 +18,80 @@ const usedUrls = new Set(Object.values(sources).map((s) => s.url));
 const usedHashes = new Set(Object.values(sources).map((s) => s.hash));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const ffmpegBin = process.env.FFMPEG_BIN || 'ffmpeg';
+const UA = 'WhatToCookLocal/1.0 (https://github.com/CodeWithArun44/what-to-cook)';
 
-const maxBatch = Number(process.env.MAX_DISHES || 30);
+async function searchOpenverse(query) {
+  const url = `https://api.openverse.org/v1/images/?q=${encodeURIComponent(query)}&page_size=5`;
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return null;
+    const data = await res.json();
+    for (const item of data?.results || []) {
+      const imgUrl = item.url || item.thumbnail;
+      if (!imgUrl || usedUrls.has(imgUrl)) continue;
+      if (item.width && item.height && (item.width < 400 || item.width < item.height)) continue;
+      return imgUrl;
+    }
+  } catch {
+    // ignore
+  }
+  return null;
+}
+
+async function searchCommons(query) {
+  const url = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(
+    query,
+  )}&gsrlimit=5&prop=imageinfo&iiprop=url|size&iiurlwidth=640&format=json`;
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const pages = data?.query?.pages ? Object.values(data.query.pages) : [];
+    for (const p of pages) {
+      const info = p?.imageinfo?.[0];
+      const imgUrl = info?.thumburl || info?.url;
+      if (!imgUrl || usedUrls.has(imgUrl)) continue;
+      if (info?.width && info?.height && (info.width < 400 || info.width < info.height)) continue;
+      return imgUrl;
+    }
+  } catch {
+    // ignore
+  }
+  return null;
+}
+
+const maxBatch = Number(process.env.MAX_DISHES || 50);
 let tried = 0;
 let saved = 0;
-let consecutiveErrors = 0;
 
 for (const r of recipes) {
-  if (r.image) continue; // already has licensed photo
+  if (r.image) continue;
   const webpPath = path.join(outDir, `${r.id}.webp`);
-  if (fs.existsSync(webpPath)) continue; // already fetched locally
+  if (fs.existsSync(webpPath)) continue;
   if (tried >= maxBatch) break;
   tried++;
 
-  try {
-    const results = await image_search({ query: `${r.name} food`, moderate: true });
-    await sleep(500);
-    const candidate = (results || []).find(
-      (item) =>
-        item.image &&
-        item.width >= 400 &&
-        item.width >= item.height &&
-        /\.(jpe?g|png|webp)(\?|$)/i.test(item.image) &&
-        !usedUrls.has(item.image),
-    );
-    if (!candidate) {
-      consecutiveErrors = 0;
-      continue;
-    }
+  const queries = [
+    `${r.name} food plated`,
+    `${r.name} recipe`,
+    ...(r.aliases || []).slice(0, 1),
+    `${r.name} dish`,
+  ];
 
-    const res = await fetch(candidate.image, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
-      signal: AbortSignal.timeout(7000),
-    });
+  let imgUrl = null;
+  for (const q of queries) {
+    imgUrl = await searchOpenverse(q);
+    await sleep(250);
+    if (imgUrl) break;
+    imgUrl = await searchCommons(q);
+    await sleep(250);
+    if (imgUrl) break;
+  }
+
+  if (!imgUrl) continue;
+
+  try {
+    const res = await fetch(imgUrl, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(7000) });
     if (!res.ok) continue;
     const buf = Buffer.from(await res.arrayBuffer());
     const hash = crypto.createHash('sha256').update(buf).digest('hex');
@@ -70,22 +110,17 @@ for (const r of recipes) {
     }
 
     if (fs.existsSync(webpPath) && fs.statSync(webpPath).size <= 80 * 1024) {
-      usedUrls.add(candidate.image);
+      usedUrls.add(imgUrl);
       usedHashes.add(hash);
-      sources[r.id] = { url: candidate.image, hash };
+      sources[r.id] = { url: imgUrl, hash };
       fs.writeFileSync(sourcesPath, JSON.stringify(sources, null, 2));
       saved++;
-      consecutiveErrors = 0;
       console.log(`[${tried}/${maxBatch}] + ${r.id}.webp`);
     } else if (fs.existsSync(webpPath)) {
       fs.unlinkSync(webpPath);
     }
   } catch {
-    consecutiveErrors++;
-    if (consecutiveErrors >= 5) {
-      console.log('Repeated blocks/errors detected. Stopping cleanly to resume later.');
-      break;
-    }
+    // skip failed download
   }
 }
 
