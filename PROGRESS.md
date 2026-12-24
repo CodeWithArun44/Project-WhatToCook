@@ -61,3 +61,14 @@
   - Marked those recipes as `translationStatus: "draft"` and logged them in `docs/TAMIL_REVIEW.md`.
   - Updated `CookModePage.tsx` to render `currentStep.textTa` when Tamil is active, showing the `tamilComingSoon` note and falling back to English otherwise.
   - Replaced hard-coded `All Steps` label in `CookModePage.tsx` with `labels.allSteps`.
+
+## Update 9
+### Task 1 — Audit Results
+| Check / Feature | Status | Notes |
+| --- | --- | --- |
+| `validate:data` | Pass | 705 ingredients, 2,234 recipes |
+| `typecheck` & `build` | Pass | 343.06 kB gzip JS, 14 precached entries |
+| `vitest` (`test`) | Pass | 17/17 tests |
+| `playwright` (`test:e2e`) | Pass | 3/3 E2E tests (combobox, cart, search/A-Z/cook mode) |
+| Sidebar, Quick Access, Cuisines | Pass | Flat sidebar, 12 Quick Access categories, 39 cuisines (60 Chinese, 60 Japanese) |
+| Nutrition, Ingredient Emojis, Dark Theme, Sound | Pass | Computed nutrition, distinct emojis, dark default, Web Audio + mute |
