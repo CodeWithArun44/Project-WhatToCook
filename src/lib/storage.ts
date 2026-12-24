@@ -15,6 +15,7 @@ export interface PersistedState {
   soundVolume: number;
   ambientCookSound: boolean;
   reduceAnimations: boolean;
+  backgroundVideos: boolean;
 }
 
 export const DEFAULT_PERSISTED_STATE: PersistedState = {
@@ -30,6 +31,7 @@ export const DEFAULT_PERSISTED_STATE: PersistedState = {
   soundVolume: 0.25,
   ambientCookSound: false,
   reduceAnimations: false,
+  backgroundVideos: true,
 };
 
 export function loadPersistedState(): PersistedState {

@@ -17,6 +17,7 @@ import {
 import { getIngredientName, getRecipeName, t } from '../lib/i18n';
 import { formatTimerSeconds } from '../lib/scale';
 import { soundEngine } from '../lib/sound';
+import { CookVideoBackground } from '../components/CookVideoBackground';
 import type { IngredientDef, Language, Recipe } from '../types';
 
 const CookScene = lazy(() =>
@@ -262,13 +263,20 @@ export const CookModePage: React.FC<CookModePageProps> = ({
         transition={{ duration: 0.2 }}
         className="relative glass-panel rounded-2xl p-6 sm:p-10 min-h-[280px] flex flex-col justify-between gap-6 overflow-hidden"
       >
-        <Suspense fallback={null}>
-          <CookScene
-            action={currentStep.action}
-            text={currentStep.text}
-            reducedMotion={reduceAnimations}
-          />
-        </Suspense>
+        <CookVideoBackground
+          action={currentStep.action}
+          enabled={true}
+          reduceMotion={reduceAnimations}
+          fallback={
+            <Suspense fallback={null}>
+              <CookScene
+                action={currentStep.action}
+                text={currentStep.text}
+                reducedMotion={reduceAnimations}
+              />
+            </Suspense>
+          }
+        />
 
         <div className="relative z-10 space-y-2">
           {currentStep.action && (

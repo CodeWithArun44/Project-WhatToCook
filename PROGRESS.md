@@ -72,3 +72,8 @@
 | `playwright` (`test:e2e`) | Pass | 3/3 E2E tests (combobox, cart, search/A-Z/cook mode) |
 | Sidebar, Quick Access, Cuisines | Pass | Flat sidebar, 12 Quick Access categories, 39 cuisines (60 Chinese, 60 Japanese) |
 | Nutrition, Ingredient Emojis, Dark Theme, Sound | Pass | Computed nutrition, distinct emojis, dark default, Web Audio + mute |
+
+### Task 2 — Real Video Backgrounds
+- Added `CookVideoBackground` (`src/components/CookVideoBackground.tsx`) with `manifest.json` loading, dark gradient overlay, `visibilitychange` pause/resume, `prefers-reduced-motion` / `Save-Data` / `reduceAnimations` checks, and automatic fallback to `CookScene` SVG.
+- Added `backgroundVideos` to `PersistedState` (`src/lib/storage.ts`).
+- `public/videos/raw/` has 0 clips (and `ffmpeg` is not installed); all 26 action tags remain listed in `docs/VIDEO_TODO.md` with SVG fallback active.
