@@ -422,23 +422,26 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                         className="group glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-amber-500/60 hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-500/10 transition-all duration-300"
                       >
                         <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[16/10] w-full overflow-hidden bg-slate-900">
-                          {recipe.image ? (
-                            <img
-                              src={recipe.image}
-                              alt={getRecipeName(recipe, language)}
-                              loading="lazy"
-                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                            />
-                          ) : (
-                            <div
-                              className={`w-full h-full bg-gradient-to-br ${vis.gradient} flex items-center justify-center group-hover:scale-105 transition-transform duration-300`}
-                            >
-                              <span className="text-5xl drop-shadow-sm" aria-hidden="true">
-                                {vis.emoji}
-                              </span>
-                            </div>
-                          )}
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+                          <img
+                            src={recipe.image || `${import.meta.env.BASE_URL || '/'}local-photos/${recipe.id}.webp`}
+                            alt={getRecipeName(recipe, language)}
+                            loading="lazy"
+                            onError={(e) => {
+                              e.currentTarget.style.display = 'none';
+                              const next = e.currentTarget.nextElementSibling as HTMLElement | null;
+                              if (next) next.style.display = 'flex';
+                            }}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                          <div
+                            style={{ display: 'none' }}
+                            className={`w-full h-full bg-gradient-to-br ${vis.gradient} items-center justify-center group-hover:scale-105 transition-transform duration-300`}
+                          >
+                            <span className="text-5xl drop-shadow-sm" aria-hidden="true">
+                              {vis.emoji}
+                            </span>
+                          </div>
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent pointer-events-none" />
                           {recipe.cuisine && (
                             <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/65 backdrop-blur-sm text-[10px] font-bold text-slate-100">
                               {recipe.cuisine}

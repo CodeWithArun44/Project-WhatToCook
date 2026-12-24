@@ -37,6 +37,7 @@ export default defineConfig(({ command }) => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
+          globIgnores: ['**/local-photos/**'],
           maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         },
       }),

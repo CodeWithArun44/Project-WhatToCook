@@ -89,3 +89,8 @@
 - **Removed Template & Duplicate Dishes**: Archived **582** template-generated/duplicate recipes to `data/archive/removed-recipes.json` with reasons, keeping **1,652** real dishes. Lowered the minimum-ingredient-usage threshold in `scripts/validate-data.mjs` and `src/test/data.test.ts` to `0` since unused world ingredients remain in the canonical list.
 - **Added 40 Fresh Juices**: Added **40** fresh juice and smoothie recipes under `Drinks & Smoothies` (6 no-fire steps each) plus **5** new juice ingredients (`mosambi`, `papaya`, `muskmelon`, `sugarcane`, `jackfruit`) for **1,692** total recipes and **710** canonical ingredients.
 - **Fresh Juice Quick Access**: Added `fresh-juice` to `src/lib/quickAccess.ts`.
+
+## Update 14
+- **Local-Only Photo Pipeline**: Added `scripts/fetch-local-photos.mjs` (`npm run photos:local`), `scripts/check-dist-no-local-photos.mjs`, `.gitignore` entries (`public/local-photos/`, `data/local-photos-sources.json`), and `globIgnores: ['**/local-photos/**']` in `vite.config.ts`.
+- **Image Priority Order**: `RecipesCataloguePage.tsx` checks licensed `recipe.image` -> `local-photos/<id>.webp` -> illustrated gradient + emoji fallback card.
+- **30-Dish Batch**: `duckduckgo-images-api` returned `Failed to get token` (blocked by DuckDuckGo); the script's 5-error guard stopped cleanly as required.
