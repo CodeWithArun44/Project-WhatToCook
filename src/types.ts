@@ -130,6 +130,7 @@ export interface Recipe {
   id: string;
   name: string;
   taName: string;
+  image?: string;
   aliases?: string[];
   dishType?: DishType;
   cuisine?: string;

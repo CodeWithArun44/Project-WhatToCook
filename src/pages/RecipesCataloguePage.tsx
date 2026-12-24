@@ -423,9 +423,15 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                       >
                         <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[16/10] w-full overflow-hidden bg-slate-900">
                           <img
-                            src={`${import.meta.env.BASE_URL || '/'}${vis.photo}`}
+                            src={recipe.image || `${import.meta.env.BASE_URL || '/'}${vis.photo}`}
                             alt={getRecipeName(recipe, language)}
                             loading="lazy"
+                            onError={(e) => {
+                              const fallback = `${import.meta.env.BASE_URL || '/'}${vis.photo}`;
+                              if (e.currentTarget.src !== fallback) {
+                                e.currentTarget.src = fallback;
+                              }
+                            }}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />

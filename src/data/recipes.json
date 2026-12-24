@@ -474,7 +474,8 @@
     "cuisine": "South Indian",
     "country": "India",
     "dishType": "Rice & Biryani",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ven_pongal_with_sambar_and_chutney.jpg/330px-Ven_pongal_with_sambar_and_chutney.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "rava-upma",
@@ -4391,7 +4392,8 @@
       "Puliyodarai (Tamarind Rice)"
     ],
     "dishType": "Rice & Biryani",
-    "translationStatus": "draft"
+    "translationStatus": "draft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Pulihara.JPG/330px-Pulihara.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "id": "curd-rice",
