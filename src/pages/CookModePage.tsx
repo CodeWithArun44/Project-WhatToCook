@@ -141,7 +141,7 @@ export const CookModePage: React.FC<CookModePageProps> = ({
 
   return (
     <div
-      className="max-w-2xl mx-auto space-y-5 py-3"
+      className="max-w-4xl mx-auto space-y-5 py-3"
       onTouchStart={(e) => {
         touchStartXRef.current = e.touches[0]?.clientX ?? null;
       }}
@@ -261,7 +261,7 @@ export const CookModePage: React.FC<CookModePageProps> = ({
         initial={{ opacity: 0, x: 10 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.2 }}
-        className="relative glass-panel rounded-2xl p-6 sm:p-10 min-h-[280px] flex flex-col justify-between gap-6 overflow-hidden"
+        className="relative glass-panel rounded-2xl p-6 sm:p-10 aspect-video w-full flex flex-col justify-between gap-6 overflow-hidden"
       >
         <CookVideoBackground
           action={currentStep.action}
@@ -285,7 +285,7 @@ export const CookModePage: React.FC<CookModePageProps> = ({
               {currentStep.heat && currentStep.heat !== 'none' ? ` · ${currentStep.heat} heat` : ''}
             </span>
           )}
-          <p className="text-xl sm:text-2xl font-semibold leading-relaxed" data-testid="cook-step-text">
+          <p className="text-xl sm:text-3xl font-semibold leading-relaxed drop-shadow-[0_2px_6px_rgba(0,0,0,0.9)]" data-testid="cook-step-text">
             {showTamilFallback && (
             <p className="text-xs font-semibold text-amber-400">{labels.tamilComingSoon}</p>
           )}

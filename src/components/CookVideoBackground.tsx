@@ -77,12 +77,12 @@ export const CookVideoBackground: React.FC<CookVideoBackgroundProps> = ({
         preload="metadata"
         poster={clip.poster ? `${base}${clip.poster}` : undefined}
         onError={() => setVideoFailed(true)}
-        className="w-full h-full object-cover opacity-35 blur-[1px]"
+        className="w-full h-full object-cover opacity-85"
       >
         {clip.webm && <source src={`${base}${clip.webm}`} type="video/webm" />}
         <source src={`${base}${clip.mp4}`} type="video/mp4" />
       </video>
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/60 to-slate-950/85" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/25 to-black/55" />
     </div>
   );
 };
