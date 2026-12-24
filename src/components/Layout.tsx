@@ -6,6 +6,7 @@ import {
   Heart,
   Languages,
   Moon,
+  Search,
   Sun,
   Volume2,
   VolumeX,
@@ -56,7 +57,7 @@ export const Layout: React.FC<LayoutProps> = ({
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 pb-20 sm:pb-0">
         <header className="sticky top-0 z-30 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur">
           <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-2">
             <div className="flex items-center gap-4">
@@ -121,7 +122,7 @@ export const Layout: React.FC<LayoutProps> = ({
                   onClick={onToggleMute}
                   aria-label={soundMuted ? 'Unmute sound effects' : 'Mute sound effects'}
                   aria-pressed={soundMuted}
-                  className="p-1 rounded hover:bg-slate-200 dark:hover:bg-slate-700 pressable"
+                  className="p-1.5 rounded hover:bg-slate-200 dark:hover:bg-slate-700 pressable"
                   data-testid="sound-mute-btn"
                 >
                   {soundMuted ? (
@@ -138,7 +139,7 @@ export const Layout: React.FC<LayoutProps> = ({
                   value={soundMuted ? 0 : soundVolume}
                   onChange={(e) => onChangeVolume(Number(e.target.value))}
                   aria-label="Sound volume"
-                  className="w-14 sm:w-20 accent-emerald-500 cursor-pointer"
+                  className="w-12 sm:w-20 accent-emerald-500 cursor-pointer"
                   data-testid="sound-volume-slider"
                 />
               </div>
@@ -149,7 +150,7 @@ export const Layout: React.FC<LayoutProps> = ({
                   soundEngine.play('tick');
                   onToggleLanguage();
                 }}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+                className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
                 aria-label="Toggle language"
                 data-testid="lang-toggle"
               >
@@ -163,7 +164,7 @@ export const Layout: React.FC<LayoutProps> = ({
                   soundEngine.play('tick');
                   onToggleDarkMode();
                 }}
-                className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
+                className="p-2.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
                 aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
                 data-testid="dark-mode-toggle"
               >
@@ -171,36 +172,45 @@ export const Layout: React.FC<LayoutProps> = ({
               </button>
             </div>
           </div>
-
-          <nav
-            aria-label="Mobile navigation"
-            className="sm:hidden border-t border-slate-200 dark:border-slate-800 px-3 py-1.5 flex gap-2"
-          >
-            <NavLink
-              to="/"
-              end
-              className={({ isActive }) =>
-                `flex-1 text-center py-1.5 rounded-lg text-xs font-semibold ${
-                  isActive ? 'bg-emerald-600 text-white' : 'text-slate-600 dark:text-slate-300'
-                }`
-              }
-            >
-              {labels.navHome}
-            </NavLink>
-            <NavLink
-              to="/pantry"
-              className={({ isActive }) =>
-                `flex-1 text-center py-1.5 rounded-lg text-xs font-semibold ${
-                  isActive ? 'bg-emerald-600 text-white' : 'text-slate-600 dark:text-slate-300'
-                }`
-              }
-            >
-              {labels.navPantry}
-            </NavLink>
-          </nav>
         </header>
 
         <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-5">{children}</main>
+
+        {/* Thumb-friendly bottom navigation for small phones */}
+        <nav
+          aria-label="Mobile bottom navigation"
+          className="sm:hidden fixed bottom-0 inset-x-0 z-30 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur px-4 py-2 flex gap-3"
+        >
+          <NavLink
+            to="/"
+            end
+            onClick={() => soundEngine.play('tick')}
+            className={({ isActive }) =>
+              `flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold pressable ${
+                isActive
+                  ? 'bg-emerald-600 text-white'
+                  : 'text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800'
+              }`
+            }
+          >
+            <Search className="w-4 h-4" />
+            <span>{labels.navHome}</span>
+          </NavLink>
+          <NavLink
+            to="/pantry"
+            onClick={() => soundEngine.play('tick')}
+            className={({ isActive }) =>
+              `flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold pressable ${
+                isActive
+                  ? 'bg-emerald-600 text-white'
+                  : 'text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800'
+              }`
+            }
+          >
+            <Heart className="w-4 h-4" />
+            <span>{labels.navPantry}</span>
+          </NavLink>
+        </nav>
       </div>
     </MotionConfig>
   );

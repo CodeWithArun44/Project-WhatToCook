@@ -1,10 +1,18 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Clock, Search, X } from 'lucide-react';
+import { ChefHat, Clock, Search, X } from 'lucide-react';
 import { getIngredientName, t } from '../lib/i18n';
 import { parseIngredientInput } from '../lib/ingredientInput';
 import { soundEngine } from '../lib/sound';
-import type { IngredientDef, Language } from '../types';
+import type { IngredientCategory, IngredientDef, Language } from '../types';
+
+const POPULAR_BY_CATEGORY: { category: IngredientCategory; ids: string[] }[] = [
+  { category: 'vegetables', ids: ['onion', 'tomato', 'potato', 'garlic', 'spinach'] },
+  { category: 'grains', ids: ['rice', 'idli_batter', 'wheat_flour', 'bread', 'millet'] },
+  { category: 'dairy', ids: ['curd', 'paneer', 'milk', 'butter', 'cheese'] },
+  { category: 'protein', ids: ['egg', 'toor_dal', 'moong_dal', 'chicken', 'chickpeas'] },
+  { category: 'spices', ids: ['turmeric', 'cumin_seeds', 'mustard_seeds', 'chilli_powder', 'black_pepper'] },
+];
 
 interface IngredientPickerProps {
   ingredients: IngredientDef[];
@@ -48,6 +56,14 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
     () => new Map(ingredients.map((i) => [i.id, i])),
     [ingredients],
   );
+
+  const categoryLabels: Record<IngredientCategory, string> = {
+    vegetables: labels.catVegetables,
+    grains: labels.catGrains,
+    dairy: labels.catDairy,
+    protein: labels.catProtein,
+    spices: labels.catSpices,
+  };
 
   const suggestions = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -96,7 +112,6 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
       return;
     }
 
-    // If user typed a partial prefix (single token, no comma) and autocomplete has a top match
     if (
       parsed.addedIds.length === 0 &&
       parsed.duplicateIds.length === 0 &&
@@ -148,11 +163,25 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
 
   return (
     <section
-      aria-label="Ingredient picker"
-      className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-3"
+      aria-label="Ingredient picker hero"
+      className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-gradient-to-br from-white to-slate-50 dark:from-slate-900 dark:to-slate-900/80 p-5 sm:p-6 space-y-4 shadow-sm"
     >
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <h1 className="text-lg font-bold">{labels.pickTitle}</h1>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
+          <motion.div
+            animate={{ y: [0, -4, 0] }}
+            transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
+            className="h-10 w-10 rounded-xl bg-emerald-600/15 text-emerald-500 flex items-center justify-center shrink-0"
+          >
+            <ChefHat className="w-5 h-5" />
+          </motion.div>
+          <div>
+            <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight">
+              {labels.pickTitle}
+            </h1>
+          </div>
+        </div>
+
         <label className="inline-flex items-center gap-2 text-xs sm:text-sm cursor-pointer">
           <input
             type="checkbox"
@@ -168,7 +197,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
       </div>
 
       <div className={`relative ${shaking ? 'animate-shake' : ''}`}>
-        <Search className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+        <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
         <input
           ref={inputRef}
           type="text"
@@ -195,7 +224,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
           }}
           placeholder={labels.searchPlaceholder}
           aria-label={labels.searchPlaceholder}
-          className="w-full pl-9 pr-3 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm"
+          className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm sm:text-base"
           data-testid="ingredient-search-input"
         />
 
@@ -210,7 +239,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
                   type="button"
                   role="option"
                   onClick={() => handleSelectSuggestion(ing.id)}
-                  className="w-full text-left px-3.5 py-2 text-sm hover:bg-emerald-50 dark:hover:bg-emerald-950/50 flex items-center justify-between pressable"
+                  className="w-full text-left px-3.5 py-2.5 text-sm hover:bg-emerald-50 dark:hover:bg-emerald-950/50 flex items-center justify-between pressable"
                   data-testid={`suggestion-${ing.id}`}
                 >
                   <span className="font-medium">
@@ -245,7 +274,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
                   key={s.id}
                   type="button"
                   onClick={() => handleSelectSuggestion(s.id)}
-                  className="px-2 py-0.5 rounded-full bg-white dark:bg-slate-900 border border-rose-300 dark:border-rose-700 font-semibold hover:bg-rose-100 dark:hover:bg-rose-900 pressable"
+                  className="px-2.5 py-1 rounded-full bg-white dark:bg-slate-900 border border-rose-300 dark:border-rose-700 font-semibold hover:bg-rose-100 dark:hover:bg-rose-900 pressable"
                 >
                   + {getIngredientName(s, language)}
                 </button>
@@ -274,7 +303,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.72 }}
                     transition={{ duration: 0.16 }}
-                    className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border pressable ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border pressable ${
                       isSoon
                         ? 'bg-amber-100 text-amber-900 border-amber-300 dark:bg-amber-950 dark:text-amber-200 dark:border-amber-800'
                         : 'bg-emerald-50 text-emerald-900 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-200 dark:border-emerald-800'
@@ -289,7 +318,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
                       title={labels.useItSoonActive}
                       aria-pressed={isSoon}
                       aria-label={`Mark ${ing.name} as use it soon`}
-                      className="hover:opacity-75"
+                      className="hover:opacity-75 p-0.5"
                       data-testid={`soon-toggle-${id}`}
                     >
                       <Clock className="w-3.5 h-3.5" />
@@ -302,7 +331,7 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
                         onRemoveIngredient(id);
                       }}
                       aria-label={`Remove ${ing.name}`}
-                      className="hover:opacity-75"
+                      className="hover:opacity-75 p-0.5"
                     >
                       <X className="w-3.5 h-3.5" />
                     </button>
@@ -313,6 +342,39 @@ export const IngredientPicker: React.FC<IngredientPickerProps> = ({
           </div>
         </div>
       )}
+
+      {/* Popular tap-to-add chips grouped by type */}
+      <div className="pt-2 border-t border-slate-200/70 dark:border-slate-800 space-y-2">
+        <p className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          {labels.popularIngredients}
+        </p>
+        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+          {POPULAR_BY_CATEGORY.map(({ category, ids }) => (
+            <div key={category} className="space-y-1">
+              <p className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                {categoryLabels[category]}
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {ids.map((id) => {
+                  const ing = ingMap.get(id);
+                  if (!ing || pantrySet.has(id)) return null;
+                  return (
+                    <button
+                      key={id}
+                      type="button"
+                      onClick={() => handleSelectSuggestion(id)}
+                      className="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-950 hover:border-emerald-500 text-xs font-medium pressable"
+                      data-testid={`quick-add-${id}`}
+                    >
+                      + {getIngredientName(ing, language)}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   );
 };

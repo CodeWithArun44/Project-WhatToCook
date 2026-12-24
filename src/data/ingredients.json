@@ -1,93 +1,919 @@
 [
-  { "id": "salt", "name": "Salt", "taName": "உப்பு", "aliases": ["uppu", "sea salt", "table salt"], "isStaple": true },
-  { "id": "water", "name": "Water", "taName": "தண்ணீர்", "aliases": ["thanneer", "tanni"], "isStaple": true },
-  { "id": "oil", "name": "Cooking Oil", "taName": "சமையல் எண்ணெய்", "aliases": ["ennai", "vegetable oil", "sunflower oil", "gingelly oil"], "isStaple": true },
-
-  { "id": "onion", "name": "Onion", "taName": "வெங்காயம்", "aliases": ["vengayam", "pyaz", "red onion"], "isStaple": false },
-  { "id": "shallots", "name": "Shallots", "taName": "சின்ன வெங்காயம்", "aliases": ["chinna vengayam", "sambar onion"], "isStaple": false },
-  { "id": "tomato", "name": "Tomato", "taName": "தக்காளி", "aliases": ["thakkali", "tamatar"], "isStaple": false },
-  { "id": "garlic", "name": "Garlic", "taName": "பூண்டு", "aliases": ["poondu", "lahsun"], "isStaple": false },
-  { "id": "ginger", "name": "Ginger", "taName": "இஞ்சி", "aliases": ["inji", "adrak"], "isStaple": false },
-  { "id": "green_chilli", "name": "Green Chilli", "taName": "பச்சை மிளகாய்", "aliases": ["pachai milagai", "hari mirch"], "isStaple": false },
-  { "id": "dry_red_chilli", "name": "Dry Red Chilli", "taName": "காய்ந்த மிளகாய்", "aliases": ["kaindha milagai", "varamilagai"], "isStaple": false },
-  { "id": "curry_leaves", "name": "Curry Leaves", "taName": "கறிவேப்பிலை", "aliases": ["karuveppilai", "kadi patta"], "isStaple": false },
-  { "id": "coriander_leaves", "name": "Coriander Leaves", "taName": "கொத்தமல்லி", "aliases": ["kothamalli", "cilantro", "dhaniya patta"], "isStaple": false },
-  { "id": "mint_leaves", "name": "Mint Leaves", "taName": "புதினா", "aliases": ["pudina"], "isStaple": false },
-
-  { "id": "mustard_seeds", "name": "Mustard Seeds", "taName": "கடுகு", "aliases": ["kadugu", "rai"], "isStaple": false },
-  { "id": "cumin_seeds", "name": "Cumin Seeds", "taName": "சீரகம்", "aliases": ["jeeragam", "jeera"], "isStaple": false },
-  { "id": "fennel_seeds", "name": "Fennel Seeds", "taName": "சோம்பு", "aliases": ["sombu", "saunf"], "isStaple": false },
-  { "id": "fenugreek_seeds", "name": "Fenugreek Seeds", "taName": "வெந்தயம்", "aliases": ["vendhayam", "methi"], "isStaple": false },
-  { "id": "black_pepper", "name": "Black Pepper", "taName": "மிளகு", "aliases": ["milagu", "kali mirch"], "isStaple": false },
-  { "id": "turmeric", "name": "Turmeric Powder", "taName": "மஞ்சள் தூள்", "aliases": ["manjal thool", "haldi"], "isStaple": false },
-  { "id": "chilli_powder", "name": "Red Chilli Powder", "taName": "மிளகாய் தூள்", "aliases": ["milagai thool", "lal mirch"], "isStaple": false },
-  { "id": "coriander_powder", "name": "Coriander Powder", "taName": "மல்லி தூள்", "aliases": ["malli thool", "dhaniya powder"], "isStaple": false },
-  { "id": "garam_masala", "name": "Garam Masala", "taName": "கரம் மசாலா", "aliases": ["spice blend"], "isStaple": false },
-  { "id": "sambar_powder", "name": "Sambar Powder", "taName": "சாம்பார் பொடி", "aliases": ["sambar podi"], "isStaple": false },
-  { "id": "rasam_powder", "name": "Rasam Powder", "taName": "ரசம் பொடி", "aliases": ["rasam podi"], "isStaple": false },
-  { "id": "asafoetida", "name": "Asafoetida", "taName": "பெருங்காயம்", "aliases": ["perungayam", "hing"], "isStaple": false },
-  { "id": "cinnamon", "name": "Cinnamon", "taName": "பட்டை", "aliases": ["pattai", "dalchini"], "isStaple": false },
-  { "id": "cardamom", "name": "Cardamom", "taName": "ஏலக்காய்", "aliases": ["elakkai", "elaichi"], "isStaple": false },
-  { "id": "cloves", "name": "Cloves", "taName": "கிராம்பு", "aliases": ["krambu", "laung"], "isStaple": false },
-
-  { "id": "rice", "name": "Rice", "taName": "அரிசி", "aliases": ["arisi", "raw rice", "sona masoori", "chawal"], "isStaple": false },
-  { "id": "basmati_rice", "name": "Basmati Rice", "taName": "பாஸ்மதி அரிசி", "aliases": ["basmati"], "isStaple": false },
-  { "id": "idli_batter", "name": "Idli / Dosa Batter", "taName": "இட்லி தோசை மாவு", "aliases": ["idli maavu", "dosa batter", "maavu"], "isStaple": false },
-  { "id": "wheat_flour", "name": "Whole Wheat Flour", "taName": "கோதுமை மாவு", "aliases": ["godhumai maavu", "atta"], "isStaple": false },
-  { "id": "besan", "name": "Gram Flour", "taName": "கடலை மாவு", "aliases": ["kadalai maavu", "chickpea flour"], "isStaple": false },
-  { "id": "rava", "name": "Semolina (Rava)", "taName": "ரவை", "aliases": ["ravai", "sooji"], "isStaple": false },
-  { "id": "poha", "name": "Flattened Rice (Poha)", "taName": "அவல்", "aliases": ["aval"], "isStaple": false },
-  { "id": "vermicelli", "name": "Vermicelli", "taName": "சேமியா", "aliases": ["semiya"], "isStaple": false },
-  { "id": "oats", "name": "Rolled Oats", "taName": "ஓட்ஸ்", "aliases": ["oats"], "isStaple": false },
-  { "id": "bread", "name": "Bread", "taName": "பிரெட்", "aliases": ["sandwich bread"], "isStaple": false },
-  { "id": "noodles", "name": "Noodles", "taName": "நூடுல்ஸ்", "aliases": ["hakka noodles", "instant noodles"], "isStaple": false },
-  { "id": "pasta", "name": "Pasta", "taName": "பாஸ்தா", "aliases": ["penne", "macaroni"], "isStaple": false },
-
-  { "id": "toor_dal", "name": "Toor Dal", "taName": "துவரம் பருப்பு", "aliases": ["thuvaram paruppu", "arhar dal"], "isStaple": false },
-  { "id": "moong_dal", "name": "Moong Dal", "taName": "பாசிப்பருப்பு", "aliases": ["paasi paruppu", "yellow moong"], "isStaple": false },
-  { "id": "urad_dal", "name": "Urad Dal", "taName": "உளுத்தம் பருப்பு", "aliases": ["ulutham paruppu"], "isStaple": false },
-  { "id": "chana_dal", "name": "Chana Dal", "taName": "கடலை பருப்பு", "aliases": ["kadalai paruppu", "bengal gram"], "isStaple": false },
-  { "id": "chickpeas", "name": "Chickpeas (Chole)", "taName": "கொண்டைக்கடலை", "aliases": ["kondaikadalai", "kabuli chana"], "isStaple": false },
-  { "id": "rajma", "name": "Kidney Beans (Rajma)", "taName": "ராஜ்மா", "aliases": ["kidney beans"], "isStaple": false },
-  { "id": "black_chana", "name": "Black Chickpeas", "taName": "கருப்பு கொண்டைக்கடலை", "aliases": ["kala chana"], "isStaple": false },
-
-  { "id": "potato", "name": "Potato", "taName": "உருளைக்கிழங்கு", "aliases": ["urulai", "urulaikizhangu", "aloo"], "isStaple": false },
-  { "id": "carrot", "name": "Carrot", "taName": "கேரட்", "aliases": ["gajar"], "isStaple": false },
-  { "id": "beans", "name": "Green Beans", "taName": "பீன்ஸ்", "aliases": ["french beans"], "isStaple": false },
-  { "id": "peas", "name": "Green Peas", "taName": "பட்டாணி", "aliases": ["pattani", "matar"], "isStaple": false },
-  { "id": "cabbage", "name": "Cabbage", "taName": "முட்டைக்கோஸ்", "aliases": ["muttaikose", "patta gobhi"], "isStaple": false },
-  { "id": "cauliflower", "name": "Cauliflower", "taName": "காலிஃப்ளவர்", "aliases": ["gobi"], "isStaple": false },
-  { "id": "okra", "name": "Okra (Bhindi)", "taName": "வெண்டைக்காய்", "aliases": ["vendakkai", "bhindi", "ladies finger"], "isStaple": false },
-  { "id": "brinjal", "name": "Brinjal (Eggplant)", "taName": "கத்திரிக்காய்", "aliases": ["kathirikai", "baingan"], "isStaple": false },
-  { "id": "drumstick", "name": "Drumstick", "taName": "முருங்கைக்காய்", "aliases": ["murungakkai"], "isStaple": false },
-  { "id": "pumpkin", "name": "Pumpkin", "taName": "பூசணிக்காய்", "aliases": ["poosanikai", "kaddu"], "isStaple": false },
-  { "id": "bottle_gourd", "name": "Bottle Gourd", "taName": "சுரைக்காய்", "aliases": ["suraikkai", "lauki"], "isStaple": false },
-  { "id": "spinach", "name": "Spinach (Palak)", "taName": "பசலைக்கீரை", "aliases": ["palak", "keerai"], "isStaple": false },
-  { "id": "capsicum", "name": "Capsicum", "taName": "குடைமிளகாய்", "aliases": ["kudaimilagai", "bell pepper", "shimla mirch"], "isStaple": false },
-  { "id": "beetroot", "name": "Beetroot", "taName": "பீட்ரூட்", "aliases": ["beet"], "isStaple": false },
-  { "id": "mushroom", "name": "Mushroom", "taName": "காளான்", "aliases": ["kaalan"], "isStaple": false },
-  { "id": "sweet_corn", "name": "Sweet Corn", "taName": "சோளம்", "aliases": ["corn"], "isStaple": false },
-
-  { "id": "coconut", "name": "Grated Coconut", "taName": "தேங்காய்", "aliases": ["thengai", "nariyal"], "isStaple": false },
-  { "id": "coconut_milk", "name": "Coconut Milk", "taName": "தேங்காய் பால்", "aliases": ["thengai paal"], "isStaple": false },
-  { "id": "tamarind", "name": "Tamarind", "taName": "புளி", "aliases": ["puli", "imli"], "isStaple": false },
-  { "id": "lemon", "name": "Lemon", "taName": "எலுமிச்சை", "aliases": ["elumichai", "nimbu", "lime"], "isStaple": false },
-  { "id": "peanut", "name": "Peanuts", "taName": "வேர்க்கடலை", "aliases": ["verkadalai", "moongphali", "groundnut"], "isStaple": false },
-  { "id": "cashew", "name": "Cashews", "taName": "முந்திரி", "aliases": ["mundhiri", "kaju"], "isStaple": false },
-  { "id": "jaggery", "name": "Jaggery", "taName": "வெல்லம்", "aliases": ["vellam", "gud"], "isStaple": false },
-  { "id": "sugar", "name": "Sugar", "taName": "சர்க்கரை", "aliases": ["sarkarai", "cheeni"], "isStaple": false },
-
-  { "id": "curd", "name": "Curd (Yogurt)", "taName": "தயிர்", "aliases": ["yogurt", "thayir", "dahi"], "isStaple": false },
-  { "id": "buttermilk", "name": "Buttermilk", "taName": "மோர்", "aliases": ["mor", "chaas"], "isStaple": false },
-  { "id": "milk", "name": "Milk", "taName": "பால்", "aliases": ["paal", "doodh"], "isStaple": false },
-  { "id": "paneer", "name": "Paneer", "taName": "பன்னீர்", "aliases": ["cottage cheese"], "isStaple": false },
-  { "id": "butter", "name": "Butter", "taName": "வெண்ணெய்", "aliases": ["vennai", "makhan"], "isStaple": false },
-  { "id": "ghee", "name": "Ghee", "taName": "நெய்", "aliases": ["nei"], "isStaple": false },
-  { "id": "cheese", "name": "Cheese", "taName": "சீஸ்", "aliases": ["cheddar", "mozzarella"], "isStaple": false },
-
-  { "id": "egg", "name": "Egg", "taName": "முட்டை", "aliases": ["muttai", "anda"], "isStaple": false },
-  { "id": "chicken", "name": "Chicken", "taName": "கோழி இறைச்சி", "aliases": ["kozhi", "murgh"], "isStaple": false },
-  { "id": "fish", "name": "Fish", "taName": "மீன்", "aliases": ["meen", "machli"], "isStaple": false },
-  { "id": "prawns", "name": "Prawns", "taName": "இறால்", "aliases": ["eral", "shrimp"], "isStaple": false },
-  { "id": "soy_sauce", "name": "Soy Sauce", "taName": "சோயா சாஸ்", "aliases": ["soya sauce"], "isStaple": false }
+  {
+    "id": "salt",
+    "name": "Salt",
+    "taName": "உப்பு",
+    "aliases": [
+      "uppu",
+      "sea salt",
+      "table salt"
+    ],
+    "isStaple": true,
+    "category": "spices"
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "taName": "தண்ணீர்",
+    "aliases": [
+      "thanneer",
+      "tanni"
+    ],
+    "isStaple": true,
+    "category": "spices"
+  },
+  {
+    "id": "oil",
+    "name": "Cooking Oil",
+    "taName": "சமையல் எண்ணெய்",
+    "aliases": [
+      "ennai",
+      "vegetable oil",
+      "sunflower oil",
+      "gingelly oil"
+    ],
+    "isStaple": true,
+    "category": "spices"
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "taName": "வெங்காயம்",
+    "aliases": [
+      "vengayam",
+      "pyaz",
+      "red onion"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "shallots",
+    "name": "Shallots",
+    "taName": "சின்ன வெங்காயம்",
+    "aliases": [
+      "chinna vengayam",
+      "sambar onion"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "taName": "தக்காளி",
+    "aliases": [
+      "thakkali",
+      "tamatar"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "taName": "பூண்டு",
+    "aliases": [
+      "poondu",
+      "lahsun"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "taName": "இஞ்சி",
+    "aliases": [
+      "inji",
+      "adrak"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "green_chilli",
+    "name": "Green Chilli",
+    "taName": "பச்சை மிளகாய்",
+    "aliases": [
+      "pachai milagai",
+      "hari mirch"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "dry_red_chilli",
+    "name": "Dry Red Chilli",
+    "taName": "காய்ந்த மிளகாய்",
+    "aliases": [
+      "kaindha milagai",
+      "varamilagai"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "curry_leaves",
+    "name": "Curry Leaves",
+    "taName": "கறிவேப்பிலை",
+    "aliases": [
+      "karuveppilai",
+      "kadi patta"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "coriander_leaves",
+    "name": "Coriander Leaves",
+    "taName": "கொத்தமல்லி",
+    "aliases": [
+      "kothamalli",
+      "cilantro",
+      "dhaniya patta"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "mint_leaves",
+    "name": "Mint Leaves",
+    "taName": "புதினா",
+    "aliases": [
+      "pudina"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "mustard_seeds",
+    "name": "Mustard Seeds",
+    "taName": "கடுகு",
+    "aliases": [
+      "kadugu",
+      "rai"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "cumin_seeds",
+    "name": "Cumin Seeds",
+    "taName": "சீரகம்",
+    "aliases": [
+      "jeeragam",
+      "jeera"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "fennel_seeds",
+    "name": "Fennel Seeds",
+    "taName": "சோம்பு",
+    "aliases": [
+      "sombu",
+      "saunf"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "fenugreek_seeds",
+    "name": "Fenugreek Seeds",
+    "taName": "வெந்தயம்",
+    "aliases": [
+      "vendhayam",
+      "methi"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "black_pepper",
+    "name": "Black Pepper",
+    "taName": "மிளகு",
+    "aliases": [
+      "milagu",
+      "kali mirch"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric Powder",
+    "taName": "மஞ்சள் தூள்",
+    "aliases": [
+      "manjal thool",
+      "haldi"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "chilli_powder",
+    "name": "Red Chilli Powder",
+    "taName": "மிளகாய் தூள்",
+    "aliases": [
+      "milagai thool",
+      "lal mirch"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "coriander_powder",
+    "name": "Coriander Powder",
+    "taName": "மல்லி தூள்",
+    "aliases": [
+      "malli thool",
+      "dhaniya powder"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "garam_masala",
+    "name": "Garam Masala",
+    "taName": "கரம் மசாலா",
+    "aliases": [
+      "spice blend"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "sambar_powder",
+    "name": "Sambar Powder",
+    "taName": "சாம்பார் பொடி",
+    "aliases": [
+      "sambar podi"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "rasam_powder",
+    "name": "Rasam Powder",
+    "taName": "ரசம் பொடி",
+    "aliases": [
+      "rasam podi"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "asafoetida",
+    "name": "Asafoetida",
+    "taName": "பெருங்காயம்",
+    "aliases": [
+      "perungayam",
+      "hing"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "cinnamon",
+    "name": "Cinnamon",
+    "taName": "பட்டை",
+    "aliases": [
+      "pattai",
+      "dalchini"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "cardamom",
+    "name": "Cardamom",
+    "taName": "ஏலக்காய்",
+    "aliases": [
+      "elakkai",
+      "elaichi"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "cloves",
+    "name": "Cloves",
+    "taName": "கிராம்பு",
+    "aliases": [
+      "krambu",
+      "laung"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "rice",
+    "name": "Rice",
+    "taName": "அரிசி",
+    "aliases": [
+      "arisi",
+      "raw rice",
+      "sona masoori",
+      "chawal"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "basmati_rice",
+    "name": "Basmati Rice",
+    "taName": "பாஸ்மதி அரிசி",
+    "aliases": [
+      "basmati"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "idli_batter",
+    "name": "Idli / Dosa Batter",
+    "taName": "இட்லி தோசை மாவு",
+    "aliases": [
+      "idli maavu",
+      "dosa batter",
+      "maavu"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "wheat_flour",
+    "name": "Whole Wheat Flour",
+    "taName": "கோதுமை மாவு",
+    "aliases": [
+      "godhumai maavu",
+      "atta"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "besan",
+    "name": "Gram Flour",
+    "taName": "கடலை மாவு",
+    "aliases": [
+      "kadalai maavu",
+      "chickpea flour"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "rava",
+    "name": "Semolina (Rava)",
+    "taName": "ரவை",
+    "aliases": [
+      "ravai",
+      "sooji"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "poha",
+    "name": "Flattened Rice (Poha)",
+    "taName": "அவல்",
+    "aliases": [
+      "aval"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "vermicelli",
+    "name": "Vermicelli",
+    "taName": "சேமியா",
+    "aliases": [
+      "semiya"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "oats",
+    "name": "Rolled Oats",
+    "taName": "ஓட்ஸ்",
+    "aliases": [
+      "oats"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "bread",
+    "name": "Bread",
+    "taName": "பிரெட்",
+    "aliases": [
+      "sandwich bread"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "noodles",
+    "name": "Noodles",
+    "taName": "நூடுல்ஸ்",
+    "aliases": [
+      "hakka noodles",
+      "instant noodles"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "taName": "பாஸ்தா",
+    "aliases": [
+      "penne",
+      "macaroni"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  },
+  {
+    "id": "toor_dal",
+    "name": "Toor Dal",
+    "taName": "துவரம் பருப்பு",
+    "aliases": [
+      "thuvaram paruppu",
+      "arhar dal"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "moong_dal",
+    "name": "Moong Dal",
+    "taName": "பாசிப்பருப்பு",
+    "aliases": [
+      "paasi paruppu",
+      "yellow moong"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "urad_dal",
+    "name": "Urad Dal",
+    "taName": "உளுத்தம் பருப்பு",
+    "aliases": [
+      "ulutham paruppu"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "chana_dal",
+    "name": "Chana Dal",
+    "taName": "கடலை பருப்பு",
+    "aliases": [
+      "kadalai paruppu",
+      "bengal gram"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "chickpeas",
+    "name": "Chickpeas (Chole)",
+    "taName": "கொண்டைக்கடலை",
+    "aliases": [
+      "kondaikadalai",
+      "kabuli chana"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "rajma",
+    "name": "Kidney Beans (Rajma)",
+    "taName": "ராஜ்மா",
+    "aliases": [
+      "kidney beans"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "black_chana",
+    "name": "Black Chickpeas",
+    "taName": "கருப்பு கொண்டைக்கடலை",
+    "aliases": [
+      "kala chana"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "taName": "உருளைக்கிழங்கு",
+    "aliases": [
+      "urulai",
+      "urulaikizhangu",
+      "aloo"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "taName": "கேரட்",
+    "aliases": [
+      "gajar"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "beans",
+    "name": "Green Beans",
+    "taName": "பீன்ஸ்",
+    "aliases": [
+      "french beans"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "peas",
+    "name": "Green Peas",
+    "taName": "பட்டாணி",
+    "aliases": [
+      "pattani",
+      "matar"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "taName": "முட்டைக்கோஸ்",
+    "aliases": [
+      "muttaikose",
+      "patta gobhi"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "taName": "காலிஃப்ளவர்",
+    "aliases": [
+      "gobi"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "okra",
+    "name": "Okra (Bhindi)",
+    "taName": "வெண்டைக்காய்",
+    "aliases": [
+      "vendakkai",
+      "bhindi",
+      "ladies finger"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "brinjal",
+    "name": "Brinjal (Eggplant)",
+    "taName": "கத்திரிக்காய்",
+    "aliases": [
+      "kathirikai",
+      "baingan"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "drumstick",
+    "name": "Drumstick",
+    "taName": "முருங்கைக்காய்",
+    "aliases": [
+      "murungakkai"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "pumpkin",
+    "name": "Pumpkin",
+    "taName": "பூசணிக்காய்",
+    "aliases": [
+      "poosanikai",
+      "kaddu"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "bottle_gourd",
+    "name": "Bottle Gourd",
+    "taName": "சுரைக்காய்",
+    "aliases": [
+      "suraikkai",
+      "lauki"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach (Palak)",
+    "taName": "பசலைக்கீரை",
+    "aliases": [
+      "palak",
+      "keerai"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "capsicum",
+    "name": "Capsicum",
+    "taName": "குடைமிளகாய்",
+    "aliases": [
+      "kudaimilagai",
+      "bell pepper",
+      "shimla mirch"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "beetroot",
+    "name": "Beetroot",
+    "taName": "பீட்ரூட்",
+    "aliases": [
+      "beet"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "mushroom",
+    "name": "Mushroom",
+    "taName": "காளான்",
+    "aliases": [
+      "kaalan"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "sweet_corn",
+    "name": "Sweet Corn",
+    "taName": "சோளம்",
+    "aliases": [
+      "corn"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "coconut",
+    "name": "Grated Coconut",
+    "taName": "தேங்காய்",
+    "aliases": [
+      "thengai",
+      "nariyal"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "coconut_milk",
+    "name": "Coconut Milk",
+    "taName": "தேங்காய் பால்",
+    "aliases": [
+      "thengai paal"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "tamarind",
+    "name": "Tamarind",
+    "taName": "புளி",
+    "aliases": [
+      "puli",
+      "imli"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "taName": "எலுமிச்சை",
+    "aliases": [
+      "elumichai",
+      "nimbu",
+      "lime"
+    ],
+    "isStaple": false,
+    "category": "vegetables"
+  },
+  {
+    "id": "peanut",
+    "name": "Peanuts",
+    "taName": "வேர்க்கடலை",
+    "aliases": [
+      "verkadalai",
+      "moongphali",
+      "groundnut"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "cashew",
+    "name": "Cashews",
+    "taName": "முந்திரி",
+    "aliases": [
+      "mundhiri",
+      "kaju"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "jaggery",
+    "name": "Jaggery",
+    "taName": "வெல்லம்",
+    "aliases": [
+      "vellam",
+      "gud"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "taName": "சர்க்கரை",
+    "aliases": [
+      "sarkarai",
+      "cheeni"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "curd",
+    "name": "Curd (Yogurt)",
+    "taName": "தயிர்",
+    "aliases": [
+      "yogurt",
+      "thayir",
+      "dahi"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "buttermilk",
+    "name": "Buttermilk",
+    "taName": "மோர்",
+    "aliases": [
+      "mor",
+      "chaas"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "milk",
+    "name": "Milk",
+    "taName": "பால்",
+    "aliases": [
+      "paal",
+      "doodh"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "paneer",
+    "name": "Paneer",
+    "taName": "பன்னீர்",
+    "aliases": [
+      "cottage cheese"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "taName": "வெண்ணெய்",
+    "aliases": [
+      "vennai",
+      "makhan"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "ghee",
+    "name": "Ghee",
+    "taName": "நெய்",
+    "aliases": [
+      "nei"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese",
+    "taName": "சீஸ்",
+    "aliases": [
+      "cheddar",
+      "mozzarella"
+    ],
+    "isStaple": false,
+    "category": "dairy"
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "taName": "முட்டை",
+    "aliases": [
+      "muttai",
+      "anda"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "chicken",
+    "name": "Chicken",
+    "taName": "கோழி இறைச்சி",
+    "aliases": [
+      "kozhi",
+      "murgh"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "fish",
+    "name": "Fish",
+    "taName": "மீன்",
+    "aliases": [
+      "meen",
+      "machli"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "prawns",
+    "name": "Prawns",
+    "taName": "இறால்",
+    "aliases": [
+      "eral",
+      "shrimp"
+    ],
+    "isStaple": false,
+    "category": "protein"
+  },
+  {
+    "id": "soy_sauce",
+    "name": "Soy Sauce",
+    "taName": "சோயா சாஸ்",
+    "aliases": [
+      "soya sauce"
+    ],
+    "isStaple": false,
+    "category": "spices"
+  },
+  {
+    "id": "millet",
+    "name": "Millet (Foxtail/Little)",
+    "taName": "தினை / சாமை",
+    "aliases": [
+      "thinai",
+      "samai",
+      "varagu",
+      "ragi"
+    ],
+    "isStaple": false,
+    "category": "grains"
+  }
 ]

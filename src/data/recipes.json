@@ -38,7 +38,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "plain-dosa",
@@ -76,7 +78,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "masala-dosa",
@@ -149,7 +153,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "onion-uttapam",
@@ -200,7 +206,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "ven-pongal",
@@ -284,7 +292,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "rava-upma",
@@ -356,7 +366,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rava",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "semiya-upma",
@@ -430,7 +442,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "vermicelli",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "poha-kanda",
@@ -506,7 +520,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "poha",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "kuzhi-paniyaram",
@@ -563,7 +579,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "pesarattu-dosa",
@@ -625,7 +643,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "moong_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "wheat-dosa",
@@ -688,7 +708,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "rava-dosa",
@@ -757,7 +779,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rava",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "coconut-chutney",
@@ -828,7 +852,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "coconut",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tomato-chutney",
@@ -889,7 +915,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "tomato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "peanut-chutney",
@@ -957,7 +985,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "peanut",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "mint-coriander-chutney",
@@ -1010,7 +1040,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "mint_leaves",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "adai-dosa",
@@ -1086,7 +1118,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "oats-upma",
@@ -1161,7 +1195,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "oats",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "aloo-paratha",
@@ -1240,7 +1276,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "besan-chilla",
@@ -1312,7 +1350,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "besan",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tiffin-sambar",
@@ -1408,7 +1448,9 @@
         "useId": "onion",
         "note": "Use 1 medium sliced onion"
       }
-    ]
+    ],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tomato-rasam",
@@ -1502,7 +1544,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "tomato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "pepper-jeera-rasam",
@@ -1589,7 +1633,9 @@
         "useId": "oil",
         "note": "Use oil for tempering"
       }
-    ]
+    ],
+    "mainIngredientId": "tamarind",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "garlic-rasam",
@@ -1661,7 +1707,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "garlic",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "mor-kuzhambu",
@@ -1749,7 +1797,9 @@
         "useId": "curd",
         "note": "Whisk 1 cup curd with 1 cup water"
       }
-    ]
+    ],
+    "mainIngredientId": "buttermilk",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "vatha-kuzhambu",
@@ -1841,7 +1891,9 @@
         "useId": "onion",
         "note": "Use 1 chopped onion"
       }
-    ]
+    ],
+    "mainIngredientId": "shallots",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "kara-kuzhambu",
@@ -1931,7 +1983,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "brinjal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "beans-poriyal",
@@ -2006,7 +2060,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "beans",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "carrot-poriyal",
@@ -2071,7 +2127,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "carrot",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "cabbage-poriyal",
@@ -2147,7 +2205,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "cabbage",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "okra-poriyal",
@@ -2215,7 +2275,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "okra",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "potato-varuval",
@@ -2280,7 +2342,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "brinjal-varuval",
@@ -2337,7 +2401,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "brinjal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "beetroot-poriyal",
@@ -2407,7 +2473,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "beetroot",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "bottle-gourd-kootu",
@@ -2487,7 +2555,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bottle_gourd",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "spinach-kootu",
@@ -2558,7 +2628,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "spinach",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "avial",
@@ -2647,7 +2719,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "carrot",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "lemon-rice",
@@ -2733,7 +2807,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tamarind-rice",
@@ -2826,7 +2902,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "curd-rice",
@@ -2905,7 +2983,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "coconut-rice",
@@ -2984,7 +3064,9 @@
     "allergens": [
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tomato-rice",
@@ -3061,7 +3143,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "bisibelebath",
@@ -3151,7 +3235,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "veg-kurma",
@@ -3247,7 +3333,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "carrot",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "dal-tadka",
@@ -3338,7 +3426,9 @@
         "useId": "oil",
         "note": "Use oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "moong-dal-fry",
@@ -3412,7 +3502,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "moong_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "rajma-masala",
@@ -3497,7 +3589,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rajma",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chana-masala",
@@ -3579,7 +3673,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chickpeas",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "kala-chana-curry",
@@ -3656,7 +3752,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "black_chana",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "palak-paneer",
@@ -3743,7 +3841,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of butter"
       }
-    ]
+    ],
+    "mainIngredientId": "spinach",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "paneer-butter-masala",
@@ -3838,7 +3938,9 @@
         "useId": "oil",
         "note": "Use oil instead of butter"
       }
-    ]
+    ],
+    "mainIngredientId": "paneer",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "paneer-bhurji",
@@ -3915,7 +4017,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "paneer",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "matar-paneer",
@@ -3994,7 +4098,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "paneer",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "aloo-gobi",
@@ -4071,7 +4177,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "aloo-matar",
@@ -4148,7 +4256,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "jeera-aloo",
@@ -4210,7 +4320,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "baingan-bharta",
@@ -4276,7 +4388,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "brinjal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "bhindi-do-pyaza",
@@ -4342,7 +4456,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "okra",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "kadhi-pakora",
@@ -4429,7 +4545,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "curd",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "dal-khichdi",
@@ -4506,7 +4624,9 @@
         "useId": "oil",
         "note": "Use cooking oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "jeera-rice",
@@ -4581,7 +4701,9 @@
         "useId": "oil",
         "note": "Use oil instead of ghee"
       }
-    ]
+    ],
+    "mainIngredientId": "basmati_rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "veg-pulao",
@@ -4676,7 +4798,9 @@
         "useId": "rice",
         "note": "Use regular rice"
       }
-    ]
+    ],
+    "mainIngredientId": "basmati_rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "wheat-roti",
@@ -4721,7 +4845,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "ajwain-paratha",
@@ -4769,7 +4895,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "gobi-paratha",
@@ -4833,7 +4961,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "palak-dal",
@@ -4900,7 +5030,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "mushroom-masala",
@@ -4967,7 +5099,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "mushroom",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "corn-palak",
@@ -5030,7 +5164,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "spinach",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "garlic-naan-tawa",
@@ -5090,7 +5226,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "masala-omelette",
@@ -5155,7 +5293,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-bhurji",
@@ -5224,7 +5364,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-curry",
@@ -5308,7 +5450,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-fried-rice",
@@ -5383,7 +5527,9 @@
       "egg",
       "soy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-roast",
@@ -5451,7 +5597,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "south-chicken-curry",
@@ -5544,7 +5692,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chicken",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "pepper-chicken",
@@ -5630,7 +5780,9 @@
         "useId": "onion",
         "note": "Use 1 large sliced onion"
       }
-    ]
+    ],
+    "mainIngredientId": "chicken",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chicken-65-pan",
@@ -5704,7 +5856,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chicken",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "butter-chicken",
@@ -5792,7 +5946,9 @@
       "dairy",
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chicken",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chicken-pulao",
@@ -5891,7 +6047,9 @@
         "useId": "rice",
         "note": "Use regular rice"
       }
-    ]
+    ],
+    "mainIngredientId": "basmati_rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "fish-fry",
@@ -5960,7 +6118,9 @@
     "allergens": [
       "fish"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "fish",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "meen-kuzhambu",
@@ -6063,7 +6223,9 @@
         "useId": "onion",
         "note": "Use 1 chopped onion"
       }
-    ]
+    ],
+    "mainIngredientId": "fish",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "prawn-masala",
@@ -6142,7 +6304,9 @@
     "allergens": [
       "shellfish"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "prawns",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "medu-vada",
@@ -6204,7 +6368,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "urad_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "masala-vada",
@@ -6265,7 +6431,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chana_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "onion-pakoda",
@@ -6331,7 +6499,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "onion",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "potato-bajji",
@@ -6392,7 +6562,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "veg-sandwich",
@@ -6457,7 +6629,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bread",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "cheese-garlic-toast",
@@ -6512,7 +6686,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bread",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "masala-pasta",
@@ -6586,7 +6762,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "pasta",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "veg-hakka-noodles",
@@ -6661,7 +6839,9 @@
       "gluten",
       "soy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "noodles",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "veg-fried-rice",
@@ -6734,7 +6914,9 @@
     "allergens": [
       "soy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "sundal-chickpea",
@@ -6806,7 +6988,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chickpeas",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "kala-chana-sundal",
@@ -6868,7 +7052,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "black_chana",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "peanut-masala",
@@ -6932,7 +7118,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "peanut",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "sweet-corn-chaat",
@@ -6991,7 +7179,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "sweet_corn",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "bread-upma",
@@ -7062,7 +7252,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bread",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "rava-kesari",
@@ -7118,7 +7310,9 @@
       "dairy",
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rava",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "semiya-payasam",
@@ -7174,7 +7368,9 @@
       "dairy",
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "vermicelli",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "moong-dal-payasam",
@@ -7233,7 +7429,9 @@
       "dairy",
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "moong_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "oats-porridge",
@@ -7279,7 +7477,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "oats",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-dosa",
@@ -7332,7 +7532,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chicken-kothu-roti",
@@ -7401,7 +7603,9 @@
       "gluten",
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "pongal-sweet",
@@ -7464,7 +7668,9 @@
       "dairy",
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "rava-idli",
@@ -7532,7 +7738,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rava",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "podi-idli",
@@ -7589,7 +7797,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "onion-dosa",
@@ -7634,7 +7844,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "ghee-roast",
@@ -7671,7 +7883,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "set-dosa",
@@ -7712,7 +7926,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "idli_batter",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tomato-upma",
@@ -7779,7 +7995,9 @@
     "allergens": [
       "gluten"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rava",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "bread-omelette",
@@ -7838,7 +8056,9 @@
       "egg",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bread",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "boiled-egg-masala",
@@ -7890,7 +8110,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "drumstick-sambar",
@@ -7970,7 +8192,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "pumpkin-sambar",
@@ -8045,7 +8269,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "radish-brinjal-sambar",
@@ -8125,7 +8351,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "paruppu-rasam",
@@ -8197,7 +8425,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "lemon-rasam",
@@ -8274,7 +8504,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "lemon",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "potato-podimas",
@@ -8349,7 +8581,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "cauliflower-poriyal",
@@ -8409,7 +8643,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "cauliflower",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "pumpkin-kootu",
@@ -8484,7 +8720,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "pumpkin",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "cabbage-kootu",
@@ -8559,7 +8797,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "cabbage",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "beans-carrot-poriyal",
@@ -8624,7 +8864,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "beans",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "capsicum-rice",
@@ -8701,7 +8943,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "mint-rice",
@@ -8779,7 +9023,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "coriander-rice",
@@ -8851,7 +9097,9 @@
     "allergens": [
       "peanut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "garlic-pepper-rice",
@@ -8918,7 +9166,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-pulao",
@@ -8990,7 +9240,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "basmati_rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "peas-pulao",
@@ -9057,7 +9309,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "basmati_rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "rajma-rice-bowl",
@@ -9132,7 +9386,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rajma",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chole-bhindi-bowl",
@@ -9202,7 +9458,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chickpeas",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "moong-khichdi-veg",
@@ -9274,7 +9532,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "curd-oats",
@@ -9341,7 +9601,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "oats",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "tomato-dal",
@@ -9426,7 +9688,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "dal-palak-garlic",
@@ -9498,7 +9762,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "moong_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "aloo-palak",
@@ -9563,7 +9829,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "potato",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "gobi-matar",
@@ -9633,7 +9901,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "cauliflower",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "paneer-capsicum",
@@ -9705,7 +9975,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "paneer",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "paneer-tikka-tawa",
@@ -9777,7 +10049,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "paneer",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "mushroom-peas",
@@ -9847,7 +10121,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "mushroom",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-paratha",
@@ -9910,7 +10186,9 @@
       "gluten",
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "wheat_flour",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chicken-curry-coconut",
@@ -9990,7 +10268,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chicken",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chicken-fried-rice",
@@ -10068,7 +10348,9 @@
       "egg",
       "soy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "fish-pulusu",
@@ -10150,7 +10432,9 @@
     "allergens": [
       "fish"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "fish",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "prawn-fry",
@@ -10217,7 +10501,9 @@
     "allergens": [
       "shellfish"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "prawns",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "cheese-omelette",
@@ -10270,7 +10556,9 @@
       "egg",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "creamy-tomato-pasta",
@@ -10338,7 +10626,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "pasta",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "curd-poha",
@@ -10400,7 +10690,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "poha",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "carrot-halwa",
@@ -10458,7 +10750,9 @@
       "dairy",
       "tree_nut"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "carrot",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "beetroot-rice",
@@ -10525,7 +10819,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "aloo-toast",
@@ -10583,7 +10879,9 @@
       "gluten",
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bread",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "egg-noodles",
@@ -10657,7 +10955,9 @@
       "egg",
       "soy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "noodles",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "spinach-omelette",
@@ -10714,7 +11014,9 @@
     "allergens": [
       "egg"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "egg",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "dal-makhani-simple",
@@ -10786,7 +11088,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "onion-raita",
@@ -10844,7 +11148,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "curd",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "cucumber-less-boondi-raita",
@@ -10891,7 +11197,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "curd",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "spiced-buttermilk",
@@ -10954,7 +11262,9 @@
         "useId": "curd",
         "note": "Whisk 1 cup curd with 1 cup cold water"
       }
-    ]
+    ],
+    "mainIngredientId": "buttermilk",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "garlic-dal-khichdi",
@@ -11021,7 +11331,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "okra-sambar",
@@ -11101,7 +11413,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "toor_dal",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "bottle-gourd-chana",
@@ -11176,7 +11490,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "bottle_gourd",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "corn-fried-rice",
@@ -11248,7 +11564,9 @@
     "allergens": [
       "soy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "paneer-pulao",
@@ -11320,7 +11638,9 @@
     "allergens": [
       "dairy"
     ],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "basmati_rice",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "chicken-pepper-soup",
@@ -11390,7 +11710,9 @@
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "mainIngredientId": "chicken",
+    "tip": "Adjust seasoning to taste and serve warm."
   },
   {
     "id": "semiya-kesari",
@@ -11448,6 +11770,6734 @@
       "gluten",
       "dairy",
       "tree_nut"
+    ],
+    "substitutions": [],
+    "mainIngredientId": "vermicelli",
+    "tip": "Adjust seasoning to taste and serve warm."
+  },
+  {
+    "id": "tomato-egg-stirfry",
+    "name": "Tomato Egg Stir-Fry",
+    "taName": "தக்காளி முட்டை வதக்கல்",
+    "mealType": "breakfast",
+    "isVeg": false,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "egg",
+    "tip": "Do not over-stir so the egg curds stay soft yet cooked through.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 3,
+        "unit": "pcs"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Beat eggs with salt."
+      },
+      {
+        "text": "Saute chopped tomatoes in oil until soft."
+      },
+      {
+        "text": "Pour in eggs and scramble until fully cooked and firm.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "onion-egg-scramble",
+    "name": "Onion Pepper Egg Scramble",
+    "taName": "வெங்காய முட்டை பொரியல்",
+    "mealType": "breakfast",
+    "isVeg": false,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "egg",
+    "tip": "Season with a pinch of salt at the table if needed.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 3,
+        "unit": "pcs"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute sliced onion in oil 3 minutes."
+      },
+      {
+        "text": "Add beaten eggs and pepper; cook until eggs are completely set.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "potato-onion-roast",
+    "name": "Crispy Potato Onion Roast",
+    "taName": "உருளை வெங்காய வறுவல்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "potato",
+    "tip": "Dry potato slices with a cloth before roasting for extra crispiness.",
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Slice potatoes and onions thinly."
+      },
+      {
+        "text": "Pan-roast in oil over medium heat until golden and crisp.",
+        "timerSec": 600
+      },
+      {
+        "text": "Season with salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "bread-butter-sugar",
+    "name": "Toasted Milk Bread",
+    "taName": "பால் பிரெட் டோஸ்ட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 1,
+    "mainIngredientId": "bread",
+    "tip": "Serve immediately while edges are crisp.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2,
+        "unit": "slices"
+      },
+      {
+        "id": "milk",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Toast bread with butter in a pan."
+      },
+      {
+        "text": "Pour warm milk slowly over the toast until absorbed and sprinkle sugar."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "butter",
+        "useId": "ghee",
+        "note": "Use ghee for a richer aroma"
+      }
+    ]
+  },
+  {
+    "id": "cucumber-less-onion-salad",
+    "name": "Kachumber Onion Tomato Salad",
+    "taName": "வெங்காய தக்காளி சாலட்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "onion",
+    "tip": "Add salt only just before eating so the salad stays crunchy.",
+    "ingredients": [
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dice onion and tomato finely."
+      },
+      {
+        "text": "Toss with fresh lemon juice and salt right before serving."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "sweet-corn-butter-cup",
+    "name": "Steamed Butter Sweet Corn",
+    "taName": "வெண்ணெய் சோளம்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 2,
+    "mainIngredientId": "sweet_corn",
+    "tip": "Great quick evening snack.",
+    "ingredients": [
+      {
+        "id": "sweet_corn",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil or steam sweet corn kernels for 5 minutes and drain.",
+        "timerSec": 300
+      },
+      {
+        "text": "Toss hot corn with butter, pepper, and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "cheese-bread-toast",
+    "name": "Pan Cheese Toast",
+    "taName": "சீஸ் பிரெட் டோஸ்ட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 1,
+    "mainIngredientId": "bread",
+    "tip": "Low heat melts cheese before the bread burns.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2,
+        "unit": "slices"
+      },
+      {
+        "id": "cheese",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Butter bread slices and place grated cheese between them."
+      },
+      {
+        "text": "Toast covered on low heat 2 minutes per side until cheese melts.",
+        "timerSec": 120
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "curd-rice-quick",
+    "name": "Quick Curd Rice",
+    "taName": "எளிய தயிர் சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "rice",
+    "tip": "Adding a splash of milk keeps curd rice creamy for hours.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "milk",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mash warm cooked rice gently."
+      },
+      {
+        "text": "Cool slightly and mix with curd, milk, and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "buttermilk-spiced-quick",
+    "name": "Quick Jeera Chaas",
+    "taName": "சீரக மோர்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "buttermilk",
+    "tip": "Serve chilled.",
+    "ingredients": [
+      {
+        "id": "buttermilk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Crush roasted cumin seeds."
+      },
+      {
+        "text": "Whisk into chilled buttermilk with salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "buttermilk",
+        "useId": "curd",
+        "note": "Blend 1 cup curd with 1 cup water"
+      }
+    ]
+  },
+  {
+    "id": "buttermilk-mint-cooler",
+    "name": "Mint Buttermilk Cooler",
+    "taName": "புதினா மோர்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "buttermilk",
+    "tip": "Refreshing summer drink.",
+    "ingredients": [
+      {
+        "id": "buttermilk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "mint_leaves",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "ginger",
+        "qty": 0.25,
+        "unit": "inch"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend mint leaves and ginger with a splash of buttermilk."
+      },
+      {
+        "text": "Stir into remaining buttermilk with salt and serve cold."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "buttermilk",
+        "useId": "curd",
+        "note": "Blend 1 cup curd with 1 cup water"
+      }
+    ]
+  },
+  {
+    "id": "buttermilk-curry-quick",
+    "name": "5-Min Mor Thali",
+    "taName": "தாளித்த மோர்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "buttermilk",
+    "tip": "Serve alongside steamed rice.",
+    "ingredients": [
+      {
+        "id": "buttermilk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk buttermilk with a pinch of salt."
+      },
+      {
+        "text": "Temper mustard seeds and curry leaves in oil and pour over buttermilk."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "buttermilk",
+        "useId": "curd",
+        "note": "Whisk curd with equal water"
+      }
+    ]
+  },
+  {
+    "id": "milk-vermicelli-quick",
+    "name": "Quick Milk Semiya",
+    "taName": "பால் சேமியா",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "vermicelli",
+    "tip": "Use low heat so milk does not scorch.",
+    "ingredients": [
+      {
+        "id": "vermicelli",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "milk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "sugar",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cardamom",
+        "qty": 1,
+        "unit": "pc"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dry roast vermicelli 2 minutes."
+      },
+      {
+        "text": "Simmer in milk for 7 minutes until soft, then stir in sugar and cardamom.",
+        "timerSec": 420
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "millet-porridge-sweet",
+    "name": "Sweet Millet Kanji",
+    "taName": "தினை பால் கஞ்சி",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "millet",
+    "tip": "Turn off heat before adding jaggery if milk is very hot.",
+    "ingredients": [
+      {
+        "id": "millet",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "milk",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "jaggery",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cardamom",
+        "qty": 1,
+        "unit": "pc"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil rinsed millet in 1.5 cups water for 10 minutes until soft.",
+        "timerSec": 600
+      },
+      {
+        "text": "Stir in milk, jaggery, and crushed cardamom; warm 2 minutes."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "millet-curd-bowl",
+    "name": "Cooling Millet Curd Bowl",
+    "taName": "தினை தயிர் சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "millet",
+    "tip": "Top with mustard and curry leaf tempering if desired.",
+    "ingredients": [
+      {
+        "id": "millet",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook millet with water until soft and fluffy, then cool.",
+        "timerSec": 600
+      },
+      {
+        "text": "Fold in curd and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "millet-upma",
+    "name": "Foxtail Millet Upma",
+    "taName": "தினை உப்புமா",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "millet",
+    "tip": "Let millet rest 5 minutes after cooking.",
+    "ingredients": [
+      {
+        "id": "millet",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Temper mustard, curry leaves, onion, and carrot in oil."
+      },
+      {
+        "text": "Add water and salt, boil, stir in rinsed millet, and cook covered 12 minutes.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "millet-khichdi",
+    "name": "Millet Moong Dal Khichdi",
+    "taName": "தினை பருப்பு கிச்சடி",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "millet",
+    "tip": "Light, protein-rich dinner.",
+    "ingredients": [
+      {
+        "id": "millet",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "moong_dal",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 3.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute cumin in ghee, add millet, moong dal, turmeric, salt, and water."
+      },
+      {
+        "text": "Pressure cook for 3 whistles until creamy.",
+        "timerSec": 480
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "ghee",
+        "useId": "oil",
+        "note": "Use cooking oil instead of ghee"
+      }
+    ]
+  },
+  {
+    "id": "millet-tomato-rice",
+    "name": "Millet Tomato Bath",
+    "taName": "தினை தக்காளி சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 2,
+    "mainIngredientId": "millet",
+    "tip": "Fluff gently with a fork.",
+    "ingredients": [
+      {
+        "id": "millet",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and tomato with chilli powder and turmeric."
+      },
+      {
+        "text": "Add millet, water, and salt; cook covered 12 minutes.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "millet-pongal",
+    "name": "Healthy Millet Pongal",
+    "taName": "தினை பொங்கல்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "millet",
+    "tip": "Serve warm with coconut chutney.",
+    "ingredients": [
+      {
+        "id": "millet",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "moong_dal",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "ghee",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 3.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Pressure cook millet, moong dal, salt, and water for 3 whistles.",
+        "timerSec": 480
+      },
+      {
+        "text": "Temper pepper and cumin in ghee and fold in."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "ghee",
+        "useId": "oil",
+        "note": "Use oil instead of ghee"
+      }
+    ]
+  },
+  {
+    "id": "garlic-butter-pasta",
+    "name": "Garlic Butter Herb Pasta",
+    "taName": "பூண்டு வெண்ணெய் பாஸ்தா",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "pasta",
+    "tip": "Do not brown the garlic.",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "butter",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil pasta in salted water 9 minutes and reserve 2 tbsp pasta water.",
+        "timerSec": 540
+      },
+      {
+        "text": "Warm garlic in butter 1 minute, toss pasta with pepper and pasta water."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "butter",
+        "useId": "oil",
+        "note": "Use olive or cooking oil"
+      }
+    ]
+  },
+  {
+    "id": "cheese-pasta-simple",
+    "name": "Quick Cheesy Pasta",
+    "taName": "சீஸ் பாஸ்தா",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "pasta",
+    "tip": "Stir continuously while melting cheese.",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "milk",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "cheese",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil pasta 9 minutes and drain.",
+        "timerSec": 540
+      },
+      {
+        "text": "Warm milk and melt cheese into a smooth sauce; toss pasta with pepper and salt."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "corn-spinach-pasta",
+    "name": "Spinach Corn Pasta",
+    "taName": "கீரை சோளம் பாஸ்தா",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "pasta",
+    "tip": "Add a splash of pasta water for gloss.",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "spinach",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "sweet_corn",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil pasta 9 minutes.",
+        "timerSec": 540
+      },
+      {
+        "text": "Saute garlic, corn, and spinach in butter; toss with pasta and salt."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "soy-garlic-noodles",
+    "name": "5-Min Soy Garlic Noodles",
+    "taName": "பூண்டு சோயா நூடுல்ஸ்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "noodles",
+    "tip": "Top with toasted peanuts or pepper.",
+    "ingredients": [
+      {
+        "id": "noodles",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "soy_sauce",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil noodles 5 minutes and drain.",
+        "timerSec": 300
+      },
+      {
+        "text": "Saute minced garlic in oil 30 seconds, toss noodles with soy sauce on high heat."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "chilli-paneer-noodles",
+    "name": "Paneer Stir-Fry Noodles",
+    "taName": "பன்னீர் நூடுல்ஸ்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "noodles",
+    "tip": "Cut paneer into bite-sized cubes.",
+    "ingredients": [
+      {
+        "id": "noodles",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "paneer",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "capsicum",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "soy_sauce",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil noodles 5 minutes and drain.",
+        "timerSec": 300
+      },
+      {
+        "text": "Sear paneer cubes and capsicum in oil, toss in noodles and soy sauce."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy",
+      "soy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "sweet-corn-soup",
+    "name": "Homestyle Sweet Corn Soup",
+    "taName": "சோளம் சூப்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "sweet_corn",
+    "tip": "Serve piping hot.",
+    "ingredients": [
+      {
+        "id": "sweet_corn",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "garlic",
+        "qty": 2,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Coarsely crush half the corn."
+      },
+      {
+        "text": "Simmer all corn, finely diced carrot, garlic, water, and salt 10 minutes.",
+        "timerSec": 600
+      },
+      {
+        "text": "Finish with black pepper."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "tomato-garlic-soup",
+    "name": "Warm Tomato Garlic Soup",
+    "taName": "தக்காளி சூப்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 18,
+    "servings": 2,
+    "mainIngredientId": "tomato",
+    "tip": "Serve with toasted bread cubes.",
+    "ingredients": [
+      {
+        "id": "tomato",
+        "qty": 4,
+        "unit": "medium"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer chopped tomatoes and garlic in water 10 minutes, then blend smooth."
+      },
+      {
+        "text": "Reheat with butter, pepper, and salt for 3 minutes.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "butter",
+        "useId": "oil",
+        "note": "Use cooking oil"
+      }
+    ]
+  },
+  {
+    "id": "chickpea-salad",
+    "name": "Lemon Herb Chickpea Salad",
+    "taName": "கொண்டைக்கடலை சாலட்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "chickpeas",
+    "tip": "Great protein-packed lunch.",
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "coriander_leaves",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Use boiled, drained chickpeas."
+      },
+      {
+        "text": "Toss with diced onion, tomato, coriander, lemon juice, and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "mint-potato-sandwich",
+    "name": "Mint Chutney Potato Sandwich",
+    "taName": "புதினா உருளை சாண்ட்விச்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "bread",
+    "tip": "Press lightly with a spatula while toasting.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "small"
+      },
+      {
+        "id": "mint_leaves",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "green_chilli",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend mint, green chilli, and salt into a spread."
+      },
+      {
+        "text": "Layer sliced boiled potato and mint spread between buttered bread and toast crisp."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "egg-mayo-less-sandwich",
+    "name": "Pepper Egg Toast Sandwich",
+    "taName": "முட்டை சாண்ட்விச்",
+    "mealType": "breakfast",
+    "isVeg": false,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "egg",
+    "tip": "Ensure eggs are cooked firm.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "egg",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Hard-boil eggs 9 minutes, peel, and mash with chopped onion, pepper, and salt."
+      },
+      {
+        "text": "Spread between buttered bread slices and toast 2 minutes per side."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "egg",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "fish-pepper-roast",
+    "name": "Pepper Garlic Fish Roast",
+    "taName": "மிளகு மீன் வறுவல்",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "fish",
+    "tip": "Fish is done when it flakes easily with a fork.",
+    "ingredients": [
+      {
+        "id": "fish",
+        "qty": 350,
+        "unit": "g"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "cloves"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Rub fish with crushed garlic, pepper, and salt."
+      },
+      {
+        "text": "Pan-sear with curry leaves 4 minutes per side until flaky and cooked through.",
+        "timerSec": 240
+      }
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "fish-coconut-curry",
+    "name": "Kerala Coconut Fish Curry",
+    "taName": "தேங்காய் மீன் குழம்பு",
+    "mealType": "lunch",
+    "isVeg": false,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "fish",
+    "tip": "Do not boil hard after adding coconut milk.",
+    "ingredients": [
+      {
+        "id": "fish",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "id": "coconut_milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "shallots",
+        "qty": 8,
+        "unit": "pcs"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute shallots, curry leaves, tomato, turmeric, and chilli powder."
+      },
+      {
+        "text": "Add coconut milk and salt, bring to a gentle simmer."
+      },
+      {
+        "text": "Add fish pieces and poach gently 8 minutes until opaque.",
+        "timerSec": 480
+      }
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "substitutions": [
+      {
+        "missingId": "shallots",
+        "useId": "onion",
+        "note": "Use 1 small onion"
+      }
+    ]
+  },
+  {
+    "id": "prawn-coconut-curry",
+    "name": "Coconut Milk Prawn Curry",
+    "taName": "தேங்காய் இறால் குழம்பு",
+    "mealType": "lunch",
+    "isVeg": false,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "prawns",
+    "tip": "Avoid overcooking prawns so they stay tender.",
+    "ingredients": [
+      {
+        "id": "prawns",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "coconut_milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "ginger",
+        "qty": 0.5,
+        "unit": "inch"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion, ginger, garlic, curry leaves, and turmeric."
+      },
+      {
+        "text": "Add prawns and coconut milk; simmer gently 6 minutes until prawns turn pink and firm.",
+        "timerSec": 360
+      }
+    ],
+    "allergens": [
+      "shellfish"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "prawn-fried-rice",
+    "name": "Garlic Prawn Fried Rice",
+    "taName": "இறால் ஃப்ரைடு ரைஸ்",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "prawns",
+    "tip": "Use day-old or cooled rice for best texture.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "prawns",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "soy_sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Sear prawns with garlic and pepper 4 minutes until cooked through."
+      },
+      {
+        "text": "Toss in cooked rice, soy sauce, and salt on high heat."
+      }
+    ],
+    "allergens": [
+      "shellfish",
+      "soy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "prawn-chilli-roast",
+    "name": "Spicy Onion Prawn Roast",
+    "taName": "இறால் வறுவல்",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "prawns",
+    "tip": "Finish with a squeeze of lemon if desired.",
+    "ingredients": [
+      {
+        "id": "prawns",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "onion",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "fennel_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute fennel, curry leaves, and sliced onions until golden."
+      },
+      {
+        "text": "Add prawns, turmeric, chilli powder, and salt; roast 6 minutes until dry and cooked.",
+        "timerSec": 360
+      }
+    ],
+    "allergens": [
+      "shellfish"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "appam-stew-veg",
+    "name": "Vegetable Coconut Milk Stew",
+    "taName": "வெஜ் தேங்காய் பால் ஸ்டூ",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "coconut_milk",
+    "tip": "Great with idli, dosa, or chapati.",
+    "ingredients": [
+      {
+        "id": "coconut_milk",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "potato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "peas",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "ginger",
+        "qty": 0.5,
+        "unit": "inch"
+      },
+      {
+        "id": "green_chilli",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer potato, carrot, peas, onion, ginger, and green chilli in 1 cup water until soft."
+      },
+      {
+        "text": "Lower heat, pour in coconut milk and curry leaves, and warm 3 minutes.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "bottle-gourd-soup",
+    "name": "Light Bottle Gourd Soup",
+    "taName": "சுரைக்காய் சூப்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "bottle_gourd",
+    "tip": "Light, soothing evening soup.",
+    "ingredients": [
+      {
+        "id": "bottle_gourd",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil diced bottle gourd and garlic in water 10 minutes until tender.",
+        "timerSec": 600
+      },
+      {
+        "text": "Blend smooth and season with cumin, pepper, and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "bottle-gourd-poriyal",
+    "name": "Sorakkai Poriyal",
+    "taName": "சுரைக்காய் பொரியல்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 3,
+    "mainIngredientId": "bottle_gourd",
+    "tip": "Bottle gourd releases its own water while cooking.",
+    "ingredients": [
+      {
+        "id": "bottle_gourd",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "coconut",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "urad_dal",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "green_chilli",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Temper mustard, urad dal, chilli, and curry leaves."
+      },
+      {
+        "text": "Cook diced bottle gourd with salt covered 8 minutes without extra water.",
+        "timerSec": 480
+      },
+      {
+        "text": "Toss with grated coconut."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "bottle-gourd-raita",
+    "name": "Lauki Curd Raita",
+    "taName": "சுரைக்காய் தயிர் பச்சடி",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "bottle_gourd",
+    "tip": "Cool the boiled gourd completely before mixing into curd.",
+    "ingredients": [
+      {
+        "id": "bottle_gourd",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Grate bottle gourd and boil 5 minutes, drain and squeeze dry.",
+        "timerSec": 300
+      },
+      {
+        "text": "Fold into whisked curd with roasted cumin and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "beetroot-cutlet",
+    "name": "Spiced Beetroot Patties",
+    "taName": "பீட்ரூட் கட்லெட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "beetroot",
+    "tip": "Squeeze excess moisture from grated beetroot first.",
+    "ingredients": [
+      {
+        "id": "beetroot",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "besan",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and mash potatoes with grated beetroot, besan, garam masala, and salt."
+      },
+      {
+        "text": "Shape flat patties and pan-sear in oil 3 minutes per side.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "beetroot-raita",
+    "name": "Pink Beetroot Raita",
+    "taName": "பீட்ரூட் தயிர் பச்சடி",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "beetroot",
+    "tip": "Vibrant side dish for pulao or biryani.",
+    "ingredients": [
+      {
+        "id": "beetroot",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Grate and steam beetroot 5 minutes, then cool."
+      },
+      {
+        "text": "Mix into curd with salt and top with mustard and curry leaf tempering."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "beetroot-soup",
+    "name": "Roasted Beetroot Tomato Soup",
+    "taName": "பீட்ரூட் சூப்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "beetroot",
+    "tip": "Add a squeeze of lemon to brighten the flavor.",
+    "ingredients": [
+      {
+        "id": "beetroot",
+        "qty": 1,
+        "unit": "large"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer chopped beetroot, tomato, and garlic in water 15 minutes until soft.",
+        "timerSec": 900
+      },
+      {
+        "text": "Blend smooth and season with pepper and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "mushroom-pepper-fry",
+    "name": "Chettinad Mushroom Pepper Fry",
+    "taName": "காளான் மிளகு வறுவல்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 18,
+    "servings": 2,
+    "mainIngredientId": "mushroom",
+    "tip": "Avoid salting mushrooms too early or they release excess water.",
+    "ingredients": [
+      {
+        "id": "mushroom",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "fennel_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute fennel, curry leaves, and sliced onion."
+      },
+      {
+        "text": "Add sliced mushrooms, pepper, and salt; cook on medium-high heat until dry and browned.",
+        "timerSec": 420
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "mushroom-fried-rice",
+    "name": "Garlic Mushroom Fried Rice",
+    "taName": "காளான் ஃப்ரைடு ரைஸ்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 18,
+    "servings": 2,
+    "mainIngredientId": "mushroom",
+    "tip": "Great quick weeknight dinner.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "mushroom",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "soy_sauce",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Sear sliced mushrooms with garlic on high heat until browned."
+      },
+      {
+        "text": "Toss in cooked rice, soy sauce, pepper, and salt."
+      }
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "mushroom-omelette",
+    "name": "Garlic Mushroom Omelette",
+    "taName": "காளான் ஆம்லெட்",
+    "mealType": "breakfast",
+    "isVeg": false,
+    "timeMin": 12,
+    "servings": 1,
+    "mainIngredientId": "egg",
+    "tip": "Fold in half once the top is set.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "mushroom",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute sliced mushrooms in butter until tender."
+      },
+      {
+        "text": "Pour beaten eggs with salt and pepper over mushrooms and cook until fully set.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [
+      "egg",
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "butter",
+        "useId": "oil",
+        "note": "Use cooking oil"
+      }
+    ]
+  },
+  {
+    "id": "mysore-rasam",
+    "name": "Lentil Mysore Rasam",
+    "taName": "மைசூர் ரசம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "rasam_powder",
+    "tip": "Do not hard boil after adding dal.",
+    "ingredients": [
+      {
+        "id": "toor_dal",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "tamarind",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "rasam_powder",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "asafoetida",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook toor dal soft and mash."
+      },
+      {
+        "text": "Boil tamarind water with tomato, rasam powder, asafoetida, and salt."
+      },
+      {
+        "text": "Stir in dal, simmer until frothy, and temper mustard and curry leaves in ghee."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "ghee",
+        "useId": "oil",
+        "note": "Use oil"
+      }
+    ]
+  },
+  {
+    "id": "pineapple-less-jeera-rasam",
+    "name": "Quick Rasam (No Dal)",
+    "taName": "திடீர் ரசம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 3,
+    "mainIngredientId": "rasam_powder",
+    "tip": "Ready in 12 minutes when you are short on time.",
+    "ingredients": [
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "tamarind",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "rasam_powder",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "asafoetida",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil crushed tomatoes, tamarind water, rasam powder, asafoetida, and salt 6 minutes."
+      },
+      {
+        "text": "Add mustard and curry leaf tempering."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "beetroot-rasam",
+    "name": "Beetroot Pepper Rasam",
+    "taName": "பீட்ரூட் ரசம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 18,
+    "servings": 3,
+    "mainIngredientId": "rasam_powder",
+    "tip": "Rich ruby color and earthy taste.",
+    "ingredients": [
+      {
+        "id": "beetroot",
+        "qty": 0.5,
+        "unit": "medium"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "rasam_powder",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "tamarind",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil grated beetroot and tomato in tamarind water with rasam powder and salt 8 minutes."
+      },
+      {
+        "text": "Finish with ghee, mustard, and curry leaves."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "rajma-tikki",
+    "name": "Spiced Rajma Cutlets",
+    "taName": "ராஜ்மா கட்லெட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "rajma",
+    "tip": "Drain cooked rajma thoroughly before mashing.",
+    "ingredients": [
+      {
+        "id": "rajma",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "potato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mash cooked rajma and boiled potato with onion, garam masala, and salt."
+      },
+      {
+        "text": "Pan-sear patties in oil 3 minutes per side until crisp.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "rajma-salad",
+    "name": "Protein Rajma Chaat",
+    "taName": "ராஜ்மா சாலட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "rajma",
+    "tip": "Great high-protein evening snack.",
+    "ingredients": [
+      {
+        "id": "rajma",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Toss cooked, cooled rajma with diced onion, tomato, chilli powder, lemon juice, and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "rajma-pulao",
+    "name": "One-Pot Rajma Pulao",
+    "taName": "ராஜ்மா புலாவ்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 30,
+    "servings": 3,
+    "mainIngredientId": "rajma",
+    "tip": "Soak basmati rice 15 minutes first.",
+    "ingredients": [
+      {
+        "id": "basmati_rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "rajma",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "ghee",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion, tomato, and garam masala in ghee."
+      },
+      {
+        "text": "Stir in cooked rajma, soaked basmati rice, water, and salt; cook covered 12 minutes.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "basmati_rice",
+        "useId": "rice",
+        "note": "Use regular rice"
+      }
+    ]
+  },
+  {
+    "id": "kala-chana-chaat",
+    "name": "Tangy Kala Chana Chaat",
+    "taName": "கருப்பு சுண்டல் சாட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "black_chana",
+    "tip": "Refreshing street-style snack.",
+    "ingredients": [
+      {
+        "id": "black_chana",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Toss boiled black chana with onion, tomato, roasted cumin, lemon juice, and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "kala-chana-pulao",
+    "name": "Kala Chana Masala Rice",
+    "taName": "கொண்டைக்கடலை சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "black_chana",
+    "tip": "Pair with plain curd or raita.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "black_chana",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and garam masala in oil."
+      },
+      {
+        "text": "Add boiled black chana, rice, water, and salt; cook covered 15 minutes.",
+        "timerSec": 900
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "kala-chana-dry",
+    "name": "Dry Roasted Kala Chana",
+    "taName": "கொண்டைக்கடலை வறுவல்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "black_chana",
+    "tip": "Crunchy high-fiber snack.",
+    "ingredients": [
+      {
+        "id": "black_chana",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute crushed garlic and curry leaves in oil."
+      },
+      {
+        "text": "Toss boiled black chana with chilli powder and salt on high heat 4 minutes."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "batata-poha",
+    "name": "Aloo Poha",
+    "taName": "உருளை அவல்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "poha",
+    "tip": "Finish with lemon juice.",
+    "ingredients": [
+      {
+        "id": "poha",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "potato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cube and saute potato until tender."
+      },
+      {
+        "text": "Add mustard, onion, turmeric, salt, and rinsed poha; steam 2 minutes."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "jaggery-poha",
+    "name": "Sweet Jaggery Aval",
+    "taName": "வெல்ல அவல்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "poha",
+    "tip": "Traditional quick sweet snack.",
+    "ingredients": [
+      {
+        "id": "poha",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "jaggery",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "coconut",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "cardamom",
+        "qty": 1,
+        "unit": "pc"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Rinse poha briefly and drain soft."
+      },
+      {
+        "text": "Mix warm poha with grated jaggery, fresh coconut, and crushed cardamom."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "oats-chilla",
+    "name": "Savory Oats Besan Chilla",
+    "taName": "ஓட்ஸ் தோசை",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "oats",
+    "tip": "Crisp healthy breakfast.",
+    "ingredients": [
+      {
+        "id": "oats",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "besan",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "green_chilli",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "water",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend oats coarse and whisk with besan, water, onion, chilli, and salt."
+      },
+      {
+        "text": "Cook thin crepes on a hot tawa 2 minutes per side."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "oats-khichdi",
+    "name": "Vegetable Oats Khichdi",
+    "taName": "ஓட்ஸ் கிச்சடி",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "oats",
+    "tip": "Quick, comforting one-pot meal.",
+    "ingredients": [
+      {
+        "id": "oats",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "moong_dal",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook moong dal and diced carrot with turmeric and water 8 minutes."
+      },
+      {
+        "text": "Stir in oats, cumin, and salt; simmer 4 minutes.",
+        "timerSec": 240
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "bhindi-masala-gravy",
+    "name": "Semi-Dry Bhindi Tomato Masala",
+    "taName": "வெண்டைக்காய் மசாலா",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "okra",
+    "tip": "Wipe okra dry before cutting.",
+    "ingredients": [
+      {
+        "id": "okra",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "coriander_powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute cut okra until non-sticky and set aside."
+      },
+      {
+        "text": "Cook onion, tomato, and spices, then fold okra back in for 4 minutes."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "bhindi-besan",
+    "name": "Crispy Besan Bhindi",
+    "taName": "கடலை மாவு வெண்டைக்காய்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "okra",
+    "tip": "Great crunchy side for dal-rice.",
+    "ingredients": [
+      {
+        "id": "okra",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "id": "besan",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Toss slit okra with besan, turmeric, chilli powder, and salt."
+      },
+      {
+        "text": "Pan-roast in oil stirring gently until besan is toasted and okra is crisp.",
+        "timerSec": 600
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "aloo-baingan",
+    "name": "Homestyle Aloo Baingan",
+    "taName": "உருளை கத்திரிக்காய் கறி",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "brinjal",
+    "tip": "Cut brinjal into water until ready to cook so it does not brown.",
+    "ingredients": [
+      {
+        "id": "brinjal",
+        "qty": 3,
+        "unit": "small"
+      },
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute cumin, cubed potato, and brinjal in oil 5 minutes."
+      },
+      {
+        "text": "Add tomato, spices, and salt; cover and cook 12 minutes until tender.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "drumstick-poriyal",
+    "name": "Spiced Drumstick Fry",
+    "taName": "முருங்கைக்காய் பொரியல்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "drumstick",
+    "tip": "Great alongside rasam rice.",
+    "ingredients": [
+      {
+        "id": "drumstick",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil drumstick pieces in salted water with turmeric 8 minutes and drain."
+      },
+      {
+        "text": "Temper mustard, curry leaves, onion, and chilli powder; toss drumsticks 3 minutes."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "pumpkin-erisseri",
+    "name": "Sweet Pumpkin Coconut Curry",
+    "taName": "பூசணிக்காய் எரிசேரி",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "pumpkin",
+    "tip": "Naturally sweet and comforting.",
+    "ingredients": [
+      {
+        "id": "pumpkin",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "coconut",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "dry_red_chilli",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 8,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer cubed pumpkin with turmeric, salt, and splash of water until tender."
+      },
+      {
+        "text": "Fold in ground coconut-cumin paste and top with mustard, red chilli, and curry leaf tempering."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "gobi-manchurian-dry",
+    "name": "Crispy Cauliflower Pepper Toss",
+    "taName": "கோபி வறுவல்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 2,
+    "mainIngredientId": "cauliflower",
+    "tip": "High heat keeps the florets crisp.",
+    "ingredients": [
+      {
+        "id": "cauliflower",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "soy_sauce",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "capsicum",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blanch cauliflower florets 3 minutes and drain dry."
+      },
+      {
+        "text": "Sear florets in hot oil until browned, then toss with garlic, capsicum, soy sauce, and pepper."
+      }
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "mint-lemon-cooler",
+    "name": "Mint Lemon Soda/Water",
+    "taName": "புதினா எலுமிச்சை ஜூஸ்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "mint_leaves",
+    "tip": "Adjust sugar to taste.",
+    "ingredients": [
+      {
+        "id": "mint_leaves",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "lemon",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Muddle mint leaves with sugar and salt."
+      },
+      {
+        "text": "Stir in fresh lemon juice and chilled water."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "mint-paneer-tikka",
+    "name": "Mint Coriander Paneer",
+    "taName": "புதினா பன்னீர்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "paneer",
+    "tip": "Do not overcook paneer so it stays soft.",
+    "ingredients": [
+      {
+        "id": "paneer",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "mint_leaves",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "coriander_leaves",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "green_chilli",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "curd",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend mint, coriander, chilli, curd, and salt into a green marinade."
+      },
+      {
+        "text": "Coat paneer cubes and sear on a hot pan 2 minutes per side."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "besan-pakoda-kadhi",
+    "name": "Asafoetida Besan Chilla",
+    "taName": "பெருங்காய கடலை தோசை",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "besan",
+    "tip": "Asafoetida aids digestion.",
+    "ingredients": [
+      {
+        "id": "besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "asafoetida",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk besan, asafoetida, turmeric, cumin, salt, and water."
+      },
+      {
+        "text": "Pour onto a hot tawa and cook thin crepes 2 minutes per side."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "hing-jeera-aloo",
+    "name": "Hing Jeera Aloo",
+    "taName": "பெருங்காய சீரக உருளை",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "potato",
+    "tip": "Classic no-onion no-garlic side dish.",
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 3,
+        "unit": "medium"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "asafoetida",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and cube potatoes."
+      },
+      {
+        "text": "Crackle cumin and asafoetida in oil, toss potatoes with turmeric and salt 5 minutes."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "hing-dal-tadka",
+    "name": "Simple Hing Toor Dal",
+    "taName": "பெருங்காய பருப்பு",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "toor_dal",
+    "tip": "Comforting with steamed rice.",
+    "ingredients": [
+      {
+        "id": "toor_dal",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "asafoetida",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Pressure cook toor dal with turmeric, salt, and water until soft.",
+        "timerSec": 480
+      },
+      {
+        "text": "Temper cumin and asafoetida in ghee and pour over dal."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "ghee",
+        "useId": "oil",
+        "note": "Use cooking oil"
+      }
+    ]
+  },
+  {
+    "id": "chana-masala-quick",
+    "name": "Quick Chole Stir-Fry",
+    "taName": "சன்னா வறுவல்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "chickpeas",
+    "tip": "Fast protein snack.",
+    "ingredients": [
+      {
+        "id": "chickpeas",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and tomato with garam masala."
+      },
+      {
+        "text": "Toss boiled chickpeas 4 minutes and finish with lemon juice and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "jaggery-peanut-chikki",
+    "name": "Quick Peanut Jaggery Bites",
+    "taName": "கடலை மிட்டாய்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 4,
+    "mainIngredientId": "peanut",
+    "tip": "Grease the plate with ghee before spreading.",
+    "ingredients": [
+      {
+        "id": "peanut",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "jaggery",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dry roast peanuts, cool, and crush coarsely."
+      },
+      {
+        "text": "Melt jaggery with 2 tbsp water until syrupy, fold in peanuts and ghee, press flat, and cut when warm."
+      }
+    ],
+    "allergens": [
+      "peanut",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "jaggery-milk-kheer",
+    "name": "Jaggery Rice Kheer",
+    "taName": "வெல்லம் பால் பாயசம்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "rice",
+    "tip": "Cooling milk slightly prevents jaggery from curdling it.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "milk",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "id": "jaggery",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cardamom",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "cashew",
+        "qty": 6,
+        "unit": "pcs"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer washed rice in milk 18 minutes until soft and thick.",
+        "timerSec": 1080
+      },
+      {
+        "text": "Remove from heat, cool 3 minutes, and stir in melted jaggery syrup, cardamom, and roasted cashews."
+      }
+    ],
+    "allergens": [
+      "dairy",
+      "tree_nut"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "cheese-garlic-noodles",
+    "name": "Cheesy Garlic Noodles",
+    "taName": "சீஸ் நூடுல்ஸ்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "noodles",
+    "tip": "Serve immediately while cheesy.",
+    "ingredients": [
+      {
+        "id": "noodles",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "cheese",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil noodles 5 minutes and reserve 2 tbsp water.",
+        "timerSec": 300
+      },
+      {
+        "text": "Warm garlic in butter, toss noodles with cheese, pepper, and cooking water."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "pasta-arrabbiata",
+    "name": "Spicy Tomato Garlic Pasta",
+    "taName": "கார தக்காளி பாஸ்தா",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "pasta",
+    "tip": "Add fresh coriander or basil on top.",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "tomato",
+        "qty": 3,
+        "unit": "medium"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "dry_red_chilli",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil pasta 9 minutes.",
+        "timerSec": 540
+      },
+      {
+        "text": "Saute garlic and crushed red chilli in oil, simmer chopped tomatoes until saucy, and toss pasta."
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "vermicelli-curd-bath",
+    "name": "Curd Semiya (Bagala Bath)",
+    "taName": "தயிர் சேமியா",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "vermicelli",
+    "tip": "Great lunchbox dish.",
+    "ingredients": [
+      {
+        "id": "vermicelli",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil vermicelli 4 minutes, drain, and cool.",
+        "timerSec": 240
+      },
+      {
+        "text": "Mix with curd and salt; top with mustard and curry leaf tempering."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "vermicelli-lemon",
+    "name": "Lemon Semiya",
+    "taName": "எலுமிச்சை சேமியா",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "vermicelli",
+    "tip": "Do not overcook vermicelli so strands stay separate.",
+    "ingredients": [
+      {
+        "id": "vermicelli",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "lemon",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "peanut",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil vermicelli 4 minutes and drain.",
+        "timerSec": 240
+      },
+      {
+        "text": "Temper mustard, peanuts, curry leaves, and turmeric; toss vermicelli with lemon juice and salt."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "peanut"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "pav-style-bhaji-mash",
+    "name": "Tawa Spiced Veg Bhaji",
+    "taName": "தவா வெஜ் பாஜி",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "potato",
+    "tip": "Serve hot with toasted bread and lemon.",
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "peas",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cauliflower",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and mash potato, peas, and cauliflower."
+      },
+      {
+        "text": "Saute onion, tomato, and spices in butter, then simmer mashed veggies 8 minutes."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "besan-ladoo-quick",
+    "name": "Quick Roasted Besan Ladoo",
+    "taName": "கடலை மாவு லட்டு",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 4,
+    "mainIngredientId": "besan",
+    "tip": "Low heat prevents burning the besan.",
+    "ingredients": [
+      {
+        "id": "besan",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "ghee",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "sugar",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cardamom",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "cashew",
+        "qty": 6,
+        "unit": "pcs"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast besan in ghee on low heat 10 minutes until nutty and golden.",
+        "timerSec": 600
+      },
+      {
+        "text": "Cool until warm, mix in powdered sugar, cardamom, and chopped cashews, and roll into balls."
+      }
+    ],
+    "allergens": [
+      "dairy",
+      "tree_nut"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "paneer-butter-toast",
+    "name": "Spiced Paneer Toast",
+    "taName": "பன்னீர் டோஸ்ட்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "bread",
+    "tip": "Quick high-protein breakfast.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "paneer",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Crumble paneer with chopped onion, pepper, and salt."
+      },
+      {
+        "text": "Spread on bread, butter outside, and toast crisp on a tawa."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "egg-korma",
+    "name": "Coconut Egg Kurma",
+    "taName": "முட்டை குருமா",
+    "mealType": "lunch",
+    "isVeg": false,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "egg",
+    "tip": "Great with chapati or dosa.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "id": "coconut",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "fennel_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Hard-boil eggs 9 minutes and halve.",
+        "timerSec": 540
+      },
+      {
+        "text": "Grind coconut and fennel; saute onion and tomato, simmer paste 6 minutes, and place eggs in gravy."
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "chicken-egg-drop-soup",
+    "name": "Pepper Chicken Egg Soup",
+    "taName": "சிக்கன் முட்டை சூப்",
+    "mealType": "snack",
+    "isVeg": false,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "chicken",
+    "tip": "Ensure chicken is cooked through before adding egg.",
+    "ingredients": [
+      {
+        "id": "chicken",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "egg",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer minced chicken, garlic, water, and salt 12 minutes until chicken is fully cooked.",
+        "timerSec": 720
+      },
+      {
+        "text": "Slowly swirl in beaten egg while stirring and season with black pepper."
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "curd-chutney",
+    "name": "Spiced Curd Dip",
+    "taName": "தயிர் சட்னி",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "curd",
+    "tip": "Serve with cutlets or parathas.",
+    "ingredients": [
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "mint_leaves",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "green_chilli",
+        "qty": 1,
+        "unit": "pc"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blend mint and green chilli with 2 tbsp curd, then fold into remaining curd with salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "tomato-oats-soup",
+    "name": "Tomato Oats Thick Soup",
+    "taName": "தக்காளி ஓட்ஸ் சூப்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "tomato",
+    "tip": "Oats thicken the soup naturally without cream.",
+    "ingredients": [
+      {
+        "id": "tomato",
+        "qty": 3,
+        "unit": "medium"
+      },
+      {
+        "id": "oats",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer chopped tomatoes, oats, and garlic in water 10 minutes."
+      },
+      {
+        "text": "Blend smooth and season with pepper and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "cheese-corn-sandwich",
+    "name": "Grilled Cheese Corn Sandwich",
+    "taName": "சீஸ் சோளம் சாண்ட்விச்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "bread",
+    "tip": "Kid-friendly evening snack.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "sweet_corn",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cheese",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mix boiled corn with grated cheese and black pepper."
+      },
+      {
+        "text": "Fill between buttered bread slices and grill on a tawa until golden."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "cauliflower-masala-rice",
+    "name": "Gobi Masala Rice",
+    "taName": "காலிஃப்ளவர் சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 2,
+    "mainIngredientId": "cauliflower",
+    "tip": "Serve with onion raita.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "cauliflower",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "garam_masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion, cauliflower florets, turmeric, and garam masala."
+      },
+      {
+        "text": "Add rice, water, and salt; cook covered 15 minutes.",
+        "timerSec": 900
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "tomato-pasta-cheese",
+    "name": "Baked-Style Stovetop Pasta",
+    "taName": "சீஸ் தக்காளி பாஸ்தா",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "pasta",
+    "tip": "Cover pan 1 minute to melt cheese.",
+    "ingredients": [
+      {
+        "id": "pasta",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "tomato",
+        "qty": 3,
+        "unit": "medium"
+      },
+      {
+        "id": "cheese",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil pasta 9 minutes.",
+        "timerSec": 540
+      },
+      {
+        "text": "Simmer garlic and chopped tomatoes into a thick sauce, toss pasta, and melt cheese on top."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "potato-curd-curry",
+    "name": "Dahi Aloo Curry",
+    "taName": "தயிர் உருளை கறி",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "potato",
+    "tip": "Keep heat low when adding curd.",
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 3,
+        "unit": "medium"
+      },
+      {
+        "id": "curd",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil and cube potatoes."
+      },
+      {
+        "text": "Saute cumin, turmeric, and chilli powder, lower heat, whisk in curd, and simmer potatoes 6 minutes."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "egg-pepper-fry-quick",
+    "name": "5-Min Pepper Boiled Egg Fry",
+    "taName": "மிளகு முட்டை வறுவல்",
+    "mealType": "snack",
+    "isVeg": false,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "egg",
+    "tip": "Great quick protein side.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Hard-boil eggs 9 minutes, peel, and halve.",
+        "timerSec": 540
+      },
+      {
+        "text": "Sear cut-side down in oil with turmeric, pepper, and salt for 2 minutes."
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "chicken-garlic-roast",
+    "name": "Simple Garlic Chicken Fry",
+    "taName": "பூண்டு கோழி வறுவல்",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "chicken",
+    "tip": "Check thickest piece is white inside with no pink.",
+    "ingredients": [
+      {
+        "id": "chicken",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 8,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Marinate chicken with crushed garlic, turmeric, pepper, and salt."
+      },
+      {
+        "text": "Cook covered on medium heat 15 minutes, then uncover and roast 5 minutes until browned and cooked through.",
+        "timerSec": 900
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "milk-banana-less-oats",
+    "name": "Cardamom Sweet Oats",
+    "taName": "ஏலக்காய் ஓட்ஸ்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 1,
+    "mainIngredientId": "oats",
+    "tip": "Naturally sweetened without refined sugar.",
+    "ingredients": [
+      {
+        "id": "oats",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "jaggery",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cardamom",
+        "qty": 1,
+        "unit": "pc"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer oats in milk 5 minutes until creamy.",
+        "timerSec": 300
+      },
+      {
+        "text": "Turn off heat and stir in grated jaggery and cardamom."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "drumstick-tomato-curry",
+    "name": "Murungakkai Tomato Gravy",
+    "taName": "முருங்கைக்காய் தக்காளி கறி",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "drumstick",
+    "tip": "Great with chapati or rice.",
+    "ingredients": [
+      {
+        "id": "drumstick",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and tomato with turmeric and chilli powder."
+      },
+      {
+        "text": "Add drumstick pieces, 1 cup water, and salt; simmer covered 12 minutes.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "pumpkin-soup-garlic",
+    "name": "Creamy Pumpkin Soup",
+    "taName": "பூசணிக்காய் சூப்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "pumpkin",
+    "tip": "Naturally velvety without heavy cream.",
+    "ingredients": [
+      {
+        "id": "pumpkin",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and garlic in butter."
+      },
+      {
+        "text": "Simmer cubed pumpkin in water 12 minutes until soft, then blend smooth with pepper and salt.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "butter",
+        "useId": "oil",
+        "note": "Use cooking oil"
+      }
+    ]
+  },
+  {
+    "id": "pumpkin-sweet-halwa",
+    "name": "Pumpkin Jaggery Halwa",
+    "taName": "பூசணி அல்வா",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "pumpkin",
+    "tip": "Traditional festive sweet.",
+    "ingredients": [
+      {
+        "id": "pumpkin",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "jaggery",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "ghee",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cashew",
+        "qty": 6,
+        "unit": "pcs"
+      },
+      {
+        "id": "cardamom",
+        "qty": 2,
+        "unit": "pcs"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Grate pumpkin and saute in ghee 10 minutes until soft."
+      },
+      {
+        "text": "Stir in jaggery and cook until glossy; finish with cardamom and cashews."
+      }
+    ],
+    "allergens": [
+      "dairy",
+      "tree_nut"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "buttermilk-kadhi-simple",
+    "name": "5-Min Seasoned Buttermilk Kadhi",
+    "taName": "மோர் கறி",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "buttermilk",
+    "tip": "Stir continuously so besan stays lump-free.",
+    "ingredients": [
+      {
+        "id": "buttermilk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "besan",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "curry_leaves",
+        "qty": 6,
+        "unit": "leaves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk buttermilk, besan, turmeric, and salt smoothly."
+      },
+      {
+        "text": "Simmer stirring constantly 6 minutes until lightly thickened, then add mustard and curry leaf tempering.",
+        "timerSec": 360
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "buttermilk",
+        "useId": "curd",
+        "note": "Whisk curd with water"
+      }
+    ]
+  },
+  {
+    "id": "garlic-toast-simple",
+    "name": "Crispy Garlic Butter Bread",
+    "taName": "பூண்டு பிரெட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 2,
+    "mainIngredientId": "bread",
+    "tip": "Great side for soups.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "butter",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "salt",
+        "qty": 0.125,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mash softened butter with minced garlic and salt."
+      },
+      {
+        "text": "Spread on bread and toast in a pan until golden."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "onion-tomato-toast",
+    "name": "Masala Onion Tomato Toast",
+    "taName": "மசாலா டோஸ்ட்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "bread",
+    "tip": "Quick college breakfast.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "tomato",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Top buttered bread with finely chopped onion, tomato, and a pinch of salt and pepper."
+      },
+      {
+        "text": "Toast covered on low heat 3 minutes."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "boiled-egg-butter-pepper",
+    "name": "Butter Pepper Boiled Eggs",
+    "taName": "வெண்ணெய் மிளகு முட்டை",
+    "mealType": "breakfast",
+    "isVeg": false,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "egg",
+    "tip": "Simple protein-rich breakfast.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Hard-boil eggs 9 minutes, peel, and slice.",
+        "timerSec": 540
+      },
+      {
+        "text": "Toss gently in melted butter, pepper, and salt."
+      }
+    ],
+    "allergens": [
+      "egg",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "potato-pepper-fry-quick",
+    "name": "Quick Potato Pepper Fry",
+    "taName": "உருளை மிளகு வறுவல்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "potato",
+    "tip": "Uniform cubes cook evenly.",
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cube potatoes small."
+      },
+      {
+        "text": "Pan-roast in oil 10 minutes until golden, then toss with black pepper and salt.",
+        "timerSec": 600
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "paneer-pepper-sear",
+    "name": "Pan-Seared Pepper Paneer",
+    "taName": "மிளகு பன்னீர்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "paneer",
+    "tip": "Serve warm with lemon.",
+    "ingredients": [
+      {
+        "id": "paneer",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.75,
+        "unit": "tsp"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Slice paneer into slabs."
+      },
+      {
+        "text": "Sear in butter 2 minutes per side and season with pepper and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "butter",
+        "useId": "oil",
+        "note": "Use cooking oil"
+      }
+    ]
+  },
+  {
+    "id": "paneer-tomato-quick",
+    "name": "5-Min Tomato Paneer",
+    "taName": "தக்காளி பன்னீர்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "paneer",
+    "tip": "Great quick curry for rotis.",
+    "ingredients": [
+      {
+        "id": "paneer",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook chopped tomatoes in oil until soft."
+      },
+      {
+        "text": "Fold in paneer cubes and salt; simmer 3 minutes."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "moong-dal-plain",
+    "name": "Simple Yellow Moong Dal",
+    "taName": "எளிய பாசிப்பருப்பு",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "moong_dal",
+    "tip": "Gentle, soothing meal.",
+    "ingredients": [
+      {
+        "id": "moong_dal",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil moong dal with turmeric and 2.5 cups water until creamy.",
+        "timerSec": 600
+      },
+      {
+        "text": "Stir in salt and a spoon of ghee."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "ghee",
+        "useId": "oil",
+        "note": "Use oil"
+      }
+    ]
+  },
+  {
+    "id": "toor-dal-plain",
+    "name": "Homestyle Paruppu (Plain Dal)",
+    "taName": "சாதம் பருப்பு",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 3,
+    "mainIngredientId": "toor_dal",
+    "tip": "Classic South Indian first course with rice.",
+    "ingredients": [
+      {
+        "id": "toor_dal",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Pressure cook toor dal with turmeric and 2.5 cups water until soft.",
+        "timerSec": 480
+      },
+      {
+        "text": "Mash smoothly with salt and ghee."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "carrot-onion-salad",
+    "name": "Lemon Carrot Onion Salad",
+    "taName": "கேரட் சாலட்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 5,
+    "servings": 2,
+    "mainIngredientId": "carrot",
+    "tip": "Crunchy side salad.",
+    "ingredients": [
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Grate carrots and thinly slice onion."
+      },
+      {
+        "text": "Toss with lemon juice and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "cabbage-carrot-salad",
+    "name": "Crunchy Cabbage Carrot Slaw",
+    "taName": "முட்டைக்கோஸ் சாலட்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 2,
+    "mainIngredientId": "cabbage",
+    "tip": "Refreshingly crisp.",
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "carrot",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "lemon",
+        "qty": 0.5,
+        "unit": "pc"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Shred cabbage and grate carrot."
+      },
+      {
+        "text": "Toss with lemon juice, pepper, and a pinch of salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "spinach-garlic-saute",
+    "name": "Garlic Sauteed Spinach",
+    "taName": "பூண்டு கீரை வதக்கல்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 2,
+    "mainIngredientId": "spinach",
+    "tip": "Do not overcook spinach.",
+    "ingredients": [
+      {
+        "id": "spinach",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute sliced garlic in oil 30 seconds."
+      },
+      {
+        "text": "Toss spinach leaves 2 minutes until wilted and season with salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "peas-butter-pepper",
+    "name": "Butter Pepper Green Peas",
+    "taName": "பட்டாணி சுண்டல்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 2,
+    "mainIngredientId": "peas",
+    "tip": "Fast healthy snack.",
+    "ingredients": [
+      {
+        "id": "peas",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil or steam green peas 4 minutes and drain.",
+        "timerSec": 240
+      },
+      {
+        "text": "Toss with butter, pepper, and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "rice-ghee-pepper",
+    "name": "Milagu Ghee Rice",
+    "taName": "நெய் மிளகு சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "rice",
+    "tip": "Comforting 4-ingredient meal.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "ghee",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook rice fluffy."
+      },
+      {
+        "text": "Toss warm rice with melted ghee, crushed black pepper, and salt."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "curd-sugar-bowl",
+    "name": "Sweetened Curd Bowl",
+    "taName": "இனிப்பு தயிர்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 2,
+    "servings": 1,
+    "mainIngredientId": "curd",
+    "tip": "Quick cooling dessert.",
+    "ingredients": [
+      {
+        "id": "curd",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cardamom",
+        "qty": 1,
+        "unit": "pc"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk chilled curd with sugar and a pinch of crushed cardamom."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "milk-turmeric-golden",
+    "name": "Warm Turmeric Pepper Milk",
+    "taName": "மஞ்சள் பால்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 6,
+    "servings": 1,
+    "mainIngredientId": "milk",
+    "tip": "Soothing bedtime drink.",
+    "ingredients": [
+      {
+        "id": "milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.125,
+        "unit": "tsp"
+      },
+      {
+        "id": "jaggery",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Simmer milk with turmeric and black pepper 3 minutes."
+      },
+      {
+        "text": "Remove from heat and stir in jaggery."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "jaggery",
+        "useId": "sugar",
+        "note": "Use sugar"
+      }
+    ]
+  },
+  {
+    "id": "peanut-garlic-podi",
+    "name": "Spicy Peanut Garlic Roast",
+    "taName": "பூண்டு வேர்க்கடலை",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 8,
+    "servings": 2,
+    "mainIngredientId": "peanut",
+    "tip": "Store in an airtight jar.",
+    "ingredients": [
+      {
+        "id": "peanut",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast peanuts in 1 tsp oil with crushed garlic 4 minutes."
+      },
+      {
+        "text": "Toss with chilli powder and salt off heat."
+      }
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "chana-dal-sundal-quick",
+    "name": "Quick Chana Dal Sundal",
+    "taName": "கடலை பருப்பு சுண்டல்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "chana_dal",
+    "tip": "Keep dal al dente.",
+    "ingredients": [
+      {
+        "id": "chana_dal",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "coconut",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "id": "mustard_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil soaked chana dal until just tender (not mushy) and drain."
+      },
+      {
+        "text": "Temper mustard seeds in 1 tsp oil and toss with dal, coconut, and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "tomato-onion-chutney-quick",
+    "name": "Quick Onion Tomato Dip",
+    "taName": "வெங்காய தக்காளி சட்னி",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "tomato",
+    "tip": "Pairs well with idli and dosa.",
+    "ingredients": [
+      {
+        "id": "tomato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and tomato in oil until soft."
+      },
+      {
+        "text": "Cool, add salt and chilli powder, and blend smooth."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "egg-tomato-curry-quick",
+    "name": "Quick Egg Tomato Gravy",
+    "taName": "முட்டை தக்காளி கறி",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 18,
+    "servings": 2,
+    "mainIngredientId": "egg",
+    "tip": "Ready in under 20 minutes.",
+    "ingredients": [
+      {
+        "id": "egg",
+        "qty": 4,
+        "unit": "pcs"
+      },
+      {
+        "id": "tomato",
+        "qty": 3,
+        "unit": "medium"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Hard-boil eggs 9 minutes and halve.",
+        "timerSec": 540
+      },
+      {
+        "text": "Cook onion, tomato, chilli powder, and salt into a thick sauce and simmer eggs 3 minutes."
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "potato-spinach-soup",
+    "name": "Potato Spinach Soup",
+    "taName": "உருளை கீரை சூப்",
+    "mealType": "dinner",
+    "isVeg": true,
+    "timeMin": 18,
+    "servings": 2,
+    "mainIngredientId": "spinach",
+    "tip": "Potato gives a creamy body without dairy.",
+    "ingredients": [
+      {
+        "id": "spinach",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "potato",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "id": "garlic",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil diced potato and garlic in 2.5 cups water 10 minutes.",
+        "timerSec": 600
+      },
+      {
+        "text": "Add spinach for 2 minutes, blend smooth, and season with pepper and salt."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "rice-carrot-pulao-simple",
+    "name": "Simple Carrot Ghee Rice",
+    "taName": "கேரட் சாதம்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "rice",
+    "tip": "Mild and kid-friendly.",
+    "ingredients": [
+      {
+        "id": "rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "carrot",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute cumin and grated carrot in ghee 2 minutes."
+      },
+      {
+        "text": "Add rice, 2 cups water, and salt; cook covered 14 minutes.",
+        "timerSec": 840
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": [
+      {
+        "missingId": "ghee",
+        "useId": "oil",
+        "note": "Use oil"
+      }
+    ]
+  },
+  {
+    "id": "wheat-sweet-roti",
+    "name": "Sweet Jaggery Chapati",
+    "taName": "வெல்லம் சப்பாத்தி",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "wheat_flour",
+    "tip": "Keep heat medium so jaggery does not char.",
+    "ingredients": [
+      {
+        "id": "wheat_flour",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "id": "jaggery",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "water",
+        "qty": 0.5,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dissolve jaggery in warm water and knead into wheat flour."
+      },
+      {
+        "text": "Roll rotis and roast on a tawa with ghee."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "rava-milk-porridge",
+    "name": "Sweet Rava Kanji",
+    "taName": "ரவை பால் கஞ்சி",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "rava",
+    "tip": "Whisk while pouring rava to prevent lumps.",
+    "ingredients": [
+      {
+        "id": "rava",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "milk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "id": "sugar",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "cardamom",
+        "qty": 1,
+        "unit": "pc"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dry roast rava 2 minutes."
+      },
+      {
+        "text": "Whisk into simmering milk and cook 4 minutes; add sugar and cardamom.",
+        "timerSec": 240
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "chicken-butter-pepper",
+    "name": "Butter Pepper Chicken",
+    "taName": "வெண்ணெய் மிளகு சிக்கன்",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 25,
+    "servings": 3,
+    "mainIngredientId": "chicken",
+    "tip": "Ensure chicken juices run clear.",
+    "ingredients": [
+      {
+        "id": "chicken",
+        "qty": 400,
+        "unit": "g"
+      },
+      {
+        "id": "butter",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "id": "garlic",
+        "qty": 5,
+        "unit": "cloves"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute crushed garlic in butter."
+      },
+      {
+        "text": "Add chicken, salt, and pepper; cook covered 15 minutes until fully cooked through and tender.",
+        "timerSec": 900
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "coconut-jaggery-burfi",
+    "name": "Quick Coconut Jaggery Bites",
+    "taName": "தேங்காய் பர்பி",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 15,
+    "servings": 4,
+    "mainIngredientId": "coconut",
+    "tip": "Do not overcook or it becomes brittle.",
+    "ingredients": [
+      {
+        "id": "coconut",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "jaggery",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "id": "cardamom",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "ghee",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Cook grated coconut and jaggery on low heat until thick and leaving the pan."
+      },
+      {
+        "text": "Add cardamom, spread on a greased plate, and cut squares."
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "bread-besan-toast",
+    "name": "Spiced Besan Bread Toast",
+    "taName": "கடலை மாவு டோஸ்ட்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "bread",
+    "tip": "Eggless French toast alternative.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "besan",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "onion",
+        "qty": 0.5,
+        "unit": "small"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk besan, turmeric, salt, chopped onion, and 0.5 cup water."
+      },
+      {
+        "text": "Dip bread slices and toast in oiled pan 2 minutes per side."
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "potato-peas-dry",
+    "name": "Simple Aloo Matar Dry",
+    "taName": "உருளை பட்டாணி பொரியல்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 20,
+    "servings": 2,
+    "mainIngredientId": "potato",
+    "tip": "Sprinkle 2 tbsp water if pan gets dry.",
+    "ingredients": [
+      {
+        "id": "potato",
+        "qty": 2,
+        "unit": "medium"
+      },
+      {
+        "id": "peas",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "cumin_seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Temper cumin in 1 tbsp oil."
+      },
+      {
+        "text": "Cook diced potatoes, peas, turmeric, and salt covered 12 minutes.",
+        "timerSec": 720
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "beans-garlic-stirfry",
+    "name": "Garlic Green Beans",
+    "taName": "பூண்டு பீன்ஸ் வதக்கல்",
+    "mealType": "lunch",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "beans",
+    "tip": "Bright green, crisp side dish.",
+    "ingredients": [
+      {
+        "id": "beans",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "id": "garlic",
+        "qty": 4,
+        "unit": "cloves"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Blanch trimmed beans 3 minutes and drain."
+      },
+      {
+        "text": "Toss with sauteed garlic, pepper, and salt 2 minutes."
+      }
+    ],
+    "allergens": [],
+    "substitutions": []
+  },
+  {
+    "id": "cabbage-egg-stirfry",
+    "name": "Cabbage Egg Poriyal",
+    "taName": "முட்டைக்கோஸ் முட்டை",
+    "mealType": "dinner",
+    "isVeg": false,
+    "timeMin": 15,
+    "servings": 2,
+    "mainIngredientId": "cabbage",
+    "tip": "Fast, low-carb dinner.",
+    "ingredients": [
+      {
+        "id": "cabbage",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "id": "egg",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "black_pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Saute onion and shredded cabbage in 1 tbsp oil 6 minutes."
+      },
+      {
+        "text": "Push aside, scramble eggs until fully cooked, and toss together with pepper and salt."
+      }
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "corn-cheese-toast",
+    "name": "Open Corn Cheese Toast",
+    "taName": "சோளம் சீஸ் டோஸ்ட்",
+    "mealType": "snack",
+    "isVeg": true,
+    "timeMin": 10,
+    "servings": 2,
+    "mainIngredientId": "sweet_corn",
+    "tip": "Cover pan with a lid to melt cheese evenly.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 4,
+        "unit": "slices"
+      },
+      {
+        "id": "sweet_corn",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "cheese",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "id": "butter",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Mix boiled corn with grated cheese and pepper."
+      },
+      {
+        "text": "Spread on buttered bread and toast covered 3 minutes until cheese melts."
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "simple-egg-toast",
+    "name": "Simple Egg Toast",
+    "taName": "முட்டை பிரெட் டோஸ்ட்",
+    "mealType": "breakfast",
+    "isVeg": false,
+    "timeMin": 10,
+    "servings": 1,
+    "mainIngredientId": "egg",
+    "tip": "Cook until egg is completely set.",
+    "ingredients": [
+      {
+        "id": "bread",
+        "qty": 2,
+        "unit": "slices"
+      },
+      {
+        "id": "egg",
+        "qty": 2,
+        "unit": "pcs"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Beat eggs with salt."
+      },
+      {
+        "text": "Dip bread slices and pan-toast in oil 3 minutes per side until egg is fully cooked.",
+        "timerSec": 180
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "quick-peanut-poha",
+    "name": "Quick Onion Peanut Poha",
+    "taName": "வேர்க்கடலை அவல்",
+    "mealType": "breakfast",
+    "isVeg": true,
+    "timeMin": 12,
+    "servings": 2,
+    "mainIngredientId": "poha",
+    "tip": "Rinse poha lightly so it stays fluffy.",
+    "ingredients": [
+      {
+        "id": "poha",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "id": "onion",
+        "qty": 1,
+        "unit": "small"
+      },
+      {
+        "id": "peanut",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Roast peanuts and saute onion with turmeric in oil."
+      },
+      {
+        "text": "Toss rinsed poha with salt for 2 minutes.",
+        "timerSec": 120
+      }
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "substitutions": []
+  },
+  {
+    "id": "simple-tawa-fish-fry",
+    "name": "Simple Turmeric Chilli Fish Fry",
+    "taName": "மஞ்சள் மிளகாய் மீன் வறுவல்",
+    "mealType": "lunch",
+    "isVeg": false,
+    "timeMin": 18,
+    "servings": 2,
+    "mainIngredientId": "fish",
+    "tip": "Fish is done when opaque and flaky.",
+    "ingredients": [
+      {
+        "id": "fish",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "id": "turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "id": "chilli_powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "id": "oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "id": "salt",
+        "qty": 0.75,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Rub fish with turmeric, chilli powder, and salt."
+      },
+      {
+        "text": "Pan-fry in oil 4 minutes per side until cooked through.",
+        "timerSec": 240
+      }
+    ],
+    "allergens": [
+      "fish"
     ],
     "substitutions": []
   }

@@ -4,20 +4,20 @@ An offline-first, installable web app (PWA) where you select the ingredients you
 
 ## The Problem
 
-Most recipe sites force you to browse dozens of dishes only to discover you are missing a key ingredient, or fail to recognize regional ingredient names (like *vengayam* for onion or *thayir* for curd). WhatToCook matches your actual kitchen inventory against 162 everyday South/North Indian and quick home-style recipes, ranks dishes using ingredients that will spoil soon, and keeps working offline even in a kitchen with poor signal.
+Most recipe sites force you to browse dozens of dishes only to discover you are missing a key ingredient, or fail to recognize regional ingredient names (like *vengayam* for onion or *thayir* for curd). WhatToCook matches your actual kitchen inventory against **287 everyday home-style recipes** (South/North Indian, street food, dals, millet meals, 10-minute dishes, sweets, and simple international meals), ranks dishes using ingredients that will spoil soon, and keeps working offline even in a kitchen with poor signal.
 
 ## Features
 
-1. **Enter-Key Ingredient Flow with Aliases**: Type one or comma-separated ingredients (`onion, tomato, rice` or Tamil aliases like `vengayam`) and press **Enter**—chips pop in immediately, input clears and stays focused, duplicates show a hint, unknown items shake with closest suggestions, Backspace removes the last chip, and empty **Enter** scrolls to results.
-2. **Instant Results & Layout Animations**: Live **Available now** (`N dishes you can cook now`) and **Possible with 1-2 more items** sections powered by Framer Motion layout transitions, respecting `prefers-reduced-motion`.
-3. **Pantry Staples Toggle**: Switch basics (`Salt`, `Water`, `Cooking Oil`) on or off as assumed available.
-4. **Smart Filters & Use It Soon Ranking**: Veg / Non-Veg, Meal type, Max cooking time, Allergens to avoid, plus **Use it soon** priority ranking.
-5. **Substitution Hints**: Helpful swaps (e.g., whisked curd instead of buttermilk) shown as tips—never counted as exact matches.
-6. **Recipe Page with Servings Scaler**: Scales quantities cleanly into readable fractions (`1/4`, `1/3`, `1/2`, `2/3`, `3/4`).
-7. **Cooking Mode**: One step at a time with large text and a built-in countdown timer.
-8. **Web Audio Sound Effects**: Lightweight synthesized tones (pop, buzz, whoosh, tick, happy chime) with a persistent Mute/Unmute button and volume slider (zero bundled audio files).
-9. **Favourites & My Pantry**: Saved locally on your device (`localStorage`).
-10. **Dark Theme by Default, English/Tamil & Installable PWA**: WCAG AA contrast, visible focus rings, EN/TA toggle, and offline-ready Service Worker + `HashRouter`.
+1. **Enter-Key Ingredient Flow with Aliases & Category Chips**: Type one or comma-separated ingredients (`onion, tomato, rice` or Tamil aliases like `vengayam`) and press **Enter**, or tap popular chips grouped by Vegetables, Grains, Dairy, Protein, and Spices.
+2. **Smart Non-Staple Matching**: Staples (`Salt`, `Water`, `Cooking Oil`) never count toward qualifying a recipe—a dish only appears if its main ingredient and at least 2 non-staple ingredients (or all if fewer) are in your pantry.
+3. **Instant Results, Progress Rings & "Surprise Me"**: Live **Available now** and **Possible with 1-2 more items** sections with `"you have X/Y"` progress rings, **"Show more"** pagination, a sticky summary bar, and a **"Surprise me"** picker.
+4. **How to Cook Preview & Shopping List**: Expand steps inline on any card, or open the full recipe for scaled quantities, step times, a chef tip, and one-tap **+ Shopping list** for missing items.
+5. **Collapsible Filters & Use It Soon Ranking**: Filter by Veg / Non-Veg, Meal type, Max time, and Allergens (shown as removable chips), plus **Use it soon** priority ranking.
+6. **Substitution Hints**: Helpful swaps (e.g., whisked curd instead of buttermilk) shown as tips—never counted as exact matches.
+7. **Cooking Mode with Wake Lock & Timer Sound**: One step at a time with large text, progress bar, built-in countdown timer with completion chime, Wake Lock API to keep the screen awake, and a last-step celebration.
+8. **Web Audio Sound Effects**: Lightweight synthesized tones (`pop`, `buzz`, `whoosh`, `tick`, `chime`, `timerDone`) with persistent Mute/Unmute and volume slider.
+9. **Favourites, My Pantry & Shopping List**: Saved locally on your device (`localStorage`).
+10. **Dark Theme by Default, English/Tamil & Mobile Bottom Nav**: WCAG AA contrast, visible focus rings, thumb-friendly mobile bottom navigation, EN/TA toggle, and offline-ready PWA.
 
 ## How Matching Works
 

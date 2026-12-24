@@ -71,8 +71,16 @@ const AnimatedRoutes: React.FC<{
                 pantryIds={state.pantryIds}
                 includeStaples={state.includeStaples}
                 favouriteIds={state.favouriteIds}
+                shoppingListIds={state.shoppingListIds}
                 language={state.language}
                 onToggleFavourite={toggleFavourite}
+                onAddToShoppingList={(id) =>
+                  setState((prev) =>
+                    prev.shoppingListIds.includes(id)
+                      ? prev
+                      : { ...prev, shoppingListIds: [...prev.shoppingListIds, id] },
+                  )
+                }
               />
             }
           />
@@ -89,6 +97,7 @@ const AnimatedRoutes: React.FC<{
                 pantryIds={state.pantryIds}
                 useItSoonIds={state.useItSoonIds}
                 favouriteIds={state.favouriteIds}
+                shoppingListIds={state.shoppingListIds}
                 language={state.language}
                 onRemoveIngredient={removeIngredient}
                 onToggleUseItSoon={toggleUseItSoon}
@@ -96,6 +105,24 @@ const AnimatedRoutes: React.FC<{
                   setState((prev) => ({ ...prev, pantryIds: [], useItSoonIds: [] }))
                 }
                 onToggleFavourite={toggleFavourite}
+                onMoveShoppingToPantry={(id) =>
+                  setState((prev) => ({
+                    ...prev,
+                    pantryIds: prev.pantryIds.includes(id)
+                      ? prev.pantryIds
+                      : [...prev.pantryIds, id],
+                    shoppingListIds: prev.shoppingListIds.filter((x) => x !== id),
+                  }))
+                }
+                onRemoveShoppingItem={(id) =>
+                  setState((prev) => ({
+                    ...prev,
+                    shoppingListIds: prev.shoppingListIds.filter((x) => x !== id),
+                  }))
+                }
+                onClearShoppingList={() =>
+                  setState((prev) => ({ ...prev, shoppingListIds: [] }))
+                }
               />
             }
           />

@@ -66,16 +66,28 @@ export function matchRecipes(
   options: MatchOptions,
 ): MatchResult[] {
   const aliasIndex = buildAliasIndex(ingredients);
-  const available = new Set<string>();
+  const stapleIds = new Set(
+    ingredients.filter((i) => i.isStaple).map((i) => i.id),
+  );
 
+  // Non-staple ingredients explicitly in the user's pantry
+  const userNonStapleAvailable = new Set<string>();
+  for (const raw of options.pantryIds) {
+    const resolved = resolveIngredientId(raw, aliasIndex) ?? raw;
+    if (!stapleIds.has(resolved)) {
+      userNonStapleAvailable.add(resolved);
+    }
+  }
+
+  // Full available set (includes staples if toggle is on, or if user explicitly added a staple)
+  const available = new Set<string>(userNonStapleAvailable);
   for (const raw of options.pantryIds) {
     const resolved = resolveIngredientId(raw, aliasIndex) ?? raw;
     available.add(resolved);
   }
-
   if (options.includeStaples) {
-    for (const ing of ingredients) {
-      if (ing.isStaple) available.add(ing.id);
+    for (const id of stapleIds) {
+      available.add(id);
     }
   }
 
@@ -93,9 +105,22 @@ export function matchRecipes(
     const missingIds: string[] = [];
     const optionalMissingIds: string[] = [];
     let usesSpoilingCount = 0;
+    let matchedNonStapleCount = 0;
+    let totalNonStapleCount = 0;
+    let firstNonStapleId: string | null = null;
 
     for (const item of recipe.ingredients) {
+      const isStaple = stapleIds.has(item.id);
       const hasItem = available.has(item.id);
+
+      if (!item.optional && !isStaple) {
+        totalNonStapleCount += 1;
+        if (!firstNonStapleId) firstNonStapleId = item.id;
+        if (userNonStapleAvailable.has(item.id)) {
+          matchedNonStapleCount += 1;
+        }
+      }
+
       if (hasItem) {
         if (spoiling.has(item.id)) usesSpoilingCount += 1;
       } else if (item.optional) {
@@ -103,6 +128,20 @@ export function matchRecipes(
       } else {
         missingIds.push(item.id);
       }
+    }
+
+    // Qualification rule:
+    // 1. Staples never count toward a match.
+    // 2. At least 2 non-staple ingredients (or all of them if fewer than 2) must be in user's list.
+    // 3. The recipe's main ingredient must match.
+    const requiredNonStapleMatches = Math.min(2, totalNonStapleCount);
+    if (totalNonStapleCount === 0 || matchedNonStapleCount < requiredNonStapleMatches) {
+      continue;
+    }
+
+    const mainId = recipe.mainIngredientId ?? firstNonStapleId;
+    if (mainId && !userNonStapleAvailable.has(mainId)) {
+      continue;
     }
 
     let group: MatchGroup;
@@ -114,30 +153,34 @@ export function matchRecipes(
       group = 'need_more';
     }
 
-    // Substitution hints: shown when missingId is missing AND useId is available,
-    // never counted as an exact match.
     const missingSet = new Set(missingIds);
     const matchingSubstitutions = recipe.substitutions.filter(
       (sub) => missingSet.has(sub.missingId) && available.has(sub.useId),
     );
+
+    const nonStapleMatchRatio =
+      totalNonStapleCount > 0 ? matchedNonStapleCount / totalNonStapleCount : 0;
 
     results.push({
       recipe,
       group,
       missingIds,
       optionalMissingIds,
+      matchedNonStapleCount,
+      totalNonStapleCount,
+      nonStapleMatchRatio,
       usesSpoilingCount,
       matchingSubstitutions,
     });
   }
 
-  // Rank within groups: items using "Use it soon" first, then fewer missing, then faster cook time
   const groupRank: Record<MatchGroup, number> = {
     cook_now: 0,
     almost_there: 1,
     need_more: 2,
   };
 
+  // Sort: group -> usesSpoilingCount -> share of non-staple ingredients -> fewer missing -> time -> alphabetical
   return results.sort((a, b) => {
     if (groupRank[a.group] !== groupRank[b.group]) {
       return groupRank[a.group] - groupRank[b.group];
@@ -145,9 +188,15 @@ export function matchRecipes(
     if (b.usesSpoilingCount !== a.usesSpoilingCount) {
       return b.usesSpoilingCount - a.usesSpoilingCount;
     }
+    if (Math.abs(b.nonStapleMatchRatio - a.nonStapleMatchRatio) > 1e-9) {
+      return b.nonStapleMatchRatio - a.nonStapleMatchRatio;
+    }
     if (a.missingIds.length !== b.missingIds.length) {
       return a.missingIds.length - b.missingIds.length;
     }
-    return a.recipe.timeMin - b.recipe.timeMin;
+    if (a.recipe.timeMin !== b.recipe.timeMin) {
+      return a.recipe.timeMin - b.recipe.timeMin;
+    }
+    return a.recipe.name.localeCompare(b.recipe.name);
   });
 }

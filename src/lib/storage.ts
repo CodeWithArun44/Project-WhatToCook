@@ -7,6 +7,7 @@ export interface PersistedState {
   useItSoonIds: string[];
   includeStaples: boolean;
   favouriteIds: string[];
+  shoppingListIds: string[];
   language: Language;
   darkMode: boolean;
   soundMuted: boolean;
@@ -18,6 +19,7 @@ export const DEFAULT_PERSISTED_STATE: PersistedState = {
   useItSoonIds: [],
   includeStaples: true,
   favouriteIds: [],
+  shoppingListIds: [],
   language: 'en',
   darkMode: true,
   soundMuted: false,
@@ -35,6 +37,9 @@ export function loadPersistedState(): PersistedState {
       includeStaples:
         typeof parsed.includeStaples === 'boolean' ? parsed.includeStaples : true,
       favouriteIds: Array.isArray(parsed.favouriteIds) ? parsed.favouriteIds : [],
+      shoppingListIds: Array.isArray(parsed.shoppingListIds)
+        ? parsed.shoppingListIds
+        : [],
       language: parsed.language === 'ta' ? 'ta' : 'en',
       darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : true,
       soundMuted: typeof parsed.soundMuted === 'boolean' ? parsed.soundMuted : false,

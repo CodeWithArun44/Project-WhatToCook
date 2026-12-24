@@ -1,8 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, Clock, Heart, Minus, Play, Plus } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { ArrowLeft, Check, Clock, Heart, Lightbulb, Minus, Play, Plus, ShoppingCart } from 'lucide-react';
 import { getIngredientName, getMealLabel, getRecipeName, t } from '../lib/i18n';
 import { scaleQuantity } from '../lib/scale';
+import { soundEngine } from '../lib/sound';
 import type { IngredientDef, Language, Recipe } from '../types';
 
 interface RecipePageProps {
@@ -11,8 +13,10 @@ interface RecipePageProps {
   pantryIds: string[];
   includeStaples: boolean;
   favouriteIds: string[];
+  shoppingListIds: string[];
   language: Language;
   onToggleFavourite: (id: string) => void;
+  onAddToShoppingList: (id: string) => void;
 }
 
 export const RecipePage: React.FC<RecipePageProps> = ({
@@ -21,8 +25,10 @@ export const RecipePage: React.FC<RecipePageProps> = ({
   pantryIds,
   includeStaples,
   favouriteIds,
+  shoppingListIds,
   language,
   onToggleFavourite,
+  onAddToShoppingList,
 }) => {
   const { id } = useParams<{ id: string }>();
   const labels = t(language);
@@ -45,6 +51,8 @@ export const RecipePage: React.FC<RecipePageProps> = ({
     return set;
   }, [pantryIds, includeStaples, ingredients]);
 
+  const shoppingSet = useMemo(() => new Set(shoppingListIds), [shoppingListIds]);
+
   if (!recipe) {
     return (
       <div className="py-10 text-center space-y-3">
@@ -63,6 +71,7 @@ export const RecipePage: React.FC<RecipePageProps> = ({
       <div className="flex items-center justify-between gap-3">
         <Link
           to="/"
+          onClick={() => soundEngine.play('tick')}
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-emerald-600"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -72,8 +81,11 @@ export const RecipePage: React.FC<RecipePageProps> = ({
         <div className="flex items-center gap-2">
           <button
             type="button"
-            onClick={() => onToggleFavourite(recipe.id)}
-            className={`p-2 rounded-lg border border-slate-200 dark:border-slate-700 ${
+            onClick={() => {
+              soundEngine.play('tick');
+              onToggleFavourite(recipe.id);
+            }}
+            className={`p-2 rounded-lg border border-slate-200 dark:border-slate-700 pressable ${
               isFav ? 'text-rose-500' : 'text-slate-500'
             }`}
             aria-label={isFav ? 'Remove from favourites' : 'Add to favourites'}
@@ -83,7 +95,8 @@ export const RecipePage: React.FC<RecipePageProps> = ({
 
           <Link
             to={`/cook/${recipe.id}`}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold"
+            onClick={() => soundEngine.play('tick')}
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold pressable"
             data-testid="start-cooking-btn"
           >
             <Play className="w-4 h-4" />
@@ -107,7 +120,12 @@ export const RecipePage: React.FC<RecipePageProps> = ({
           </span>
         </div>
 
-        <h1 className="text-2xl font-extrabold">{getRecipeName(recipe, language)}</h1>
+        <motion.h1
+          layoutId={`recipe-title-${recipe.id}`}
+          className="text-2xl font-extrabold"
+        >
+          {getRecipeName(recipe, language)}
+        </motion.h1>
 
         {recipe.allergens.length > 0 && (
           <div className="flex flex-wrap gap-1.5 text-xs">
@@ -123,7 +141,7 @@ export const RecipePage: React.FC<RecipePageProps> = ({
         )}
       </header>
 
-      {/* Ingredients + Servings Scaler */}
+      {/* Ingredients + Servings Scaler + One-Tap Shopping List */}
       <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 className="text-lg font-bold">{labels.ingredients}</h2>
@@ -131,8 +149,11 @@ export const RecipePage: React.FC<RecipePageProps> = ({
             <span className="text-xs font-semibold text-slate-500">{labels.servings}:</span>
             <button
               type="button"
-              onClick={() => setServings((s) => Math.max(1, s - 1))}
-              className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800"
+              onClick={() => {
+                soundEngine.play('tick');
+                setServings((s) => Math.max(1, s - 1));
+              }}
+              className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
               aria-label="Decrease servings"
               data-testid="servings-dec"
             >
@@ -143,8 +164,11 @@ export const RecipePage: React.FC<RecipePageProps> = ({
             </span>
             <button
               type="button"
-              onClick={() => setServings((s) => Math.min(20, s + 1))}
-              className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800"
+              onClick={() => {
+                soundEngine.play('tick');
+                setServings((s) => Math.min(20, s + 1));
+              }}
+              className="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
               aria-label="Increase servings"
               data-testid="servings-inc"
             >
@@ -157,11 +181,12 @@ export const RecipePage: React.FC<RecipePageProps> = ({
           {recipe.ingredients.map((item) => {
             const def = ingMap.get(item.id);
             const hasItem = availableSet.has(item.id);
+            const inShop = shoppingSet.has(item.id);
             const scaled = scaleQuantity(item.qty, recipe.servings, servings);
             return (
               <li
                 key={item.id}
-                className="py-2 flex items-center justify-between gap-3"
+                className="py-2.5 flex flex-wrap items-center justify-between gap-2"
               >
                 <span>
                   <strong>
@@ -172,15 +197,38 @@ export const RecipePage: React.FC<RecipePageProps> = ({
                     <span className="ml-1.5 text-xs text-slate-400">({labels.optional})</span>
                   )}
                 </span>
-                <span
-                  className={`text-xs font-semibold px-2 py-0.5 rounded-full ${
-                    hasItem
-                      ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
-                      : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
-                  }`}
-                >
-                  {hasItem ? labels.inPantry : labels.missing}
-                </span>
+
+                <div className="flex items-center gap-2">
+                  <span
+                    className={`text-xs font-semibold px-2 py-0.5 rounded-full ${
+                      hasItem
+                        ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
+                        : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
+                    }`}
+                  >
+                    {hasItem ? labels.inPantry : labels.missing}
+                  </span>
+
+                  {!hasItem && !item.optional && (
+                    <button
+                      type="button"
+                      disabled={inShop}
+                      onClick={() => {
+                        soundEngine.play('pop');
+                        onAddToShoppingList(item.id);
+                      }}
+                      className={`inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-lg border pressable ${
+                        inShop
+                          ? 'border-emerald-500/40 text-emerald-500'
+                          : 'border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800'
+                      }`}
+                      data-testid={`add-shopping-${item.id}`}
+                    >
+                      {inShop ? <Check className="w-3 h-3" /> : <ShoppingCart className="w-3 h-3" />}
+                      {inShop ? labels.inShopping : labels.addToShopping}
+                    </button>
+                  )}
+                </div>
               </li>
             );
           })}
@@ -196,8 +244,8 @@ export const RecipePage: React.FC<RecipePageProps> = ({
         )}
       </section>
 
-      {/* Steps */}
-      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-3">
+      {/* Steps + Short Tip */}
+      <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 space-y-4">
         <h2 className="text-lg font-bold">{labels.steps}</h2>
         <ol className="space-y-3 list-decimal list-inside text-sm">
           {recipe.steps.map((step, idx) => (
@@ -206,12 +254,22 @@ export const RecipePage: React.FC<RecipePageProps> = ({
               {step.timerSec && (
                 <span className="ml-2 inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
                   <Clock className="w-3 h-3" />
-                  {Math.round(step.timerSec / 60)} {labels.mins}
+                  {Math.max(1, Math.round(step.timerSec / 60))} {labels.mins}
                 </span>
               )}
             </li>
           ))}
         </ol>
+
+        {recipe.tip && (
+          <div className="rounded-xl border border-emerald-200 dark:border-emerald-900 bg-emerald-50/70 dark:bg-emerald-950/30 p-3.5 text-xs text-emerald-900 dark:text-emerald-200 flex items-start gap-2">
+            <Lightbulb className="w-4 h-4 shrink-0 mt-0.5 text-emerald-500" />
+            <div>
+              <strong>{labels.tipLabel}: </strong>
+              {recipe.tip}
+            </div>
+          </div>
+        )}
       </section>
     </div>
   );

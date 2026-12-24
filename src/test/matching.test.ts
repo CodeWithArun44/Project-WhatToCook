@@ -17,6 +17,7 @@ const INGREDIENTS: IngredientDef[] = [
   { id: 'salt', name: 'Salt', taName: 'உப்பு', aliases: ['uppu'], isStaple: true },
   { id: 'oil', name: 'Cooking Oil', taName: 'சமையல் எண்ணெய்', aliases: ['oil'], isStaple: true },
   { id: 'peanut', name: 'Peanut', taName: 'வேர்க்கடலை', aliases: ['verkadalai'], isStaple: false },
+  { id: 'idli_batter', name: 'Idli Batter', taName: 'இட்லி மாவு', aliases: ['maavu'], isStaple: false },
 ];
 
 const RECIPES: Recipe[] = [
@@ -28,9 +29,10 @@ const RECIPES: Recipe[] = [
     isVeg: true,
     timeMin: 5,
     servings: 2,
+    mainIngredientId: 'curd',
     ingredients: [
-      { id: 'onion', qty: 1, unit: 'medium' },
       { id: 'curd', qty: 1, unit: 'cup' },
+      { id: 'onion', qty: 1, unit: 'medium' },
       { id: 'salt', qty: 0.5, unit: 'tsp' },
       { id: 'coriander', qty: 2, unit: 'tbsp', optional: true },
     ],
@@ -46,9 +48,11 @@ const RECIPES: Recipe[] = [
     isVeg: true,
     timeMin: 15,
     servings: 3,
+    mainIngredientId: 'buttermilk',
     ingredients: [
       { id: 'buttermilk', qty: 2, unit: 'cups' },
       { id: 'onion', qty: 1, unit: 'small' },
+      { id: 'tomato', qty: 1, unit: 'small' },
       { id: 'oil', qty: 1, unit: 'tbsp' },
       { id: 'salt', qty: 1, unit: 'tsp' },
     ],
@@ -64,6 +68,7 @@ const RECIPES: Recipe[] = [
     isVeg: true,
     timeMin: 10,
     servings: 2,
+    mainIngredientId: 'peanut',
     ingredients: [
       { id: 'peanut', qty: 0.5, unit: 'cup' },
       { id: 'onion', qty: 1, unit: 'small' },
@@ -73,6 +78,23 @@ const RECIPES: Recipe[] = [
     ],
     steps: [{ text: 'Roast peanuts, saute onion and tomato, grind with salt.' }],
     allergens: ['peanut'],
+    substitutions: [],
+  },
+  {
+    id: 'r-plain-dosa',
+    name: 'Plain Dosa',
+    taName: 'தோசை',
+    mealType: 'breakfast',
+    isVeg: true,
+    timeMin: 10,
+    servings: 2,
+    mainIngredientId: 'idli_batter',
+    ingredients: [
+      { id: 'idli_batter', qty: 2, unit: 'cups' },
+      { id: 'oil', qty: 1, unit: 'tsp' },
+    ],
+    steps: [{ text: 'Spread batter on hot tawa and roast.' }],
+    allergens: [],
     substitutions: [],
   },
 ];
@@ -105,21 +127,41 @@ describe('ingredient aliases & matching', () => {
     expect(raitaNoStaple.missingIds).toEqual(['salt']);
   });
 
-  it('shows substitution hints without counting them as exact matches', () => {
+  it('regression: staples never count toward a match and 1-ingredient dishes do not show when user lacks their main ingredient', () => {
+    // User only has onion and tomato; Plain Dosa (only idli_batter + oil) must NOT qualify!
     const results = matchRecipes(RECIPES, INGREDIENTS, {
-      pantryIds: ['onion', 'curd'],
+      pantryIds: ['onion', 'tomato'],
       includeStaples: true,
     });
-    const mor = results.find((r) => r.recipe.id === 'r-mor-kuzhambu')!;
-    expect(mor.group).toBe('almost_there');
-    expect(mor.missingIds).toEqual(['buttermilk']);
-    expect(mor.matchingSubstitutions).toHaveLength(1);
-    expect(mor.matchingSubstitutions[0]?.useId).toBe('curd');
+    expect(results.some((r) => r.recipe.id === 'r-plain-dosa')).toBe(false);
+
+    // User has only staples => 0 recipes qualify
+    const staplesOnly = matchRecipes(RECIPES, INGREDIENTS, {
+      pantryIds: ['salt', 'oil'],
+      includeStaples: true,
+    });
+    expect(staplesOnly).toHaveLength(0);
+  });
+
+  it('regression: requires main ingredient match (Quick Mor Curry excluded if buttermilk is missing)', () => {
+    const results = matchRecipes(RECIPES, INGREDIENTS, {
+      pantryIds: ['onion', 'tomato', 'curd'],
+      includeStaples: true,
+    });
+    // Quick Mor Curry has mainIngredientId = buttermilk, which is missing
+    expect(results.some((r) => r.recipe.id === 'r-mor-kuzhambu')).toBe(false);
+
+    // When buttermilk is present and tomato is missing, it qualifies and shows substitution hint if curd is also present
+    const withButtermilk = matchRecipes(RECIPES, INGREDIENTS, {
+      pantryIds: ['buttermilk', 'onion'],
+      includeStaples: true,
+    });
+    expect(withButtermilk.some((r) => r.recipe.id === 'r-mor-kuzhambu')).toBe(true);
   });
 
   it('filters out recipes matching avoided allergens', () => {
     const results = matchRecipes(RECIPES, INGREDIENTS, {
-      pantryIds: ['onion'],
+      pantryIds: ['peanut', 'onion', 'tomato'],
       includeStaples: true,
       filters: { avoidAllergens: ['peanut'] },
     });

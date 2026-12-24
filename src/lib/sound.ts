@@ -1,4 +1,4 @@
-export type SoundName = 'pop' | 'buzz' | 'whoosh' | 'tick' | 'chime';
+export type SoundName = 'pop' | 'buzz' | 'whoosh' | 'tick' | 'chime' | 'timerDone';
 
 class SoundEngine {
   private ctx: AudioContext | null = null;
@@ -60,6 +60,11 @@ class SoundEngine {
       case 'chime':
         this.tone(ctx, now, 'sine', 523.25, 523.25, 0.12, gainLevel * 0.75);
         this.tone(ctx, now + 0.09, 'sine', 659.25, 783.99, 0.18, gainLevel * 0.75);
+        break;
+      case 'timerDone':
+        this.tone(ctx, now, 'sine', 587.33, 587.33, 0.12, gainLevel * 0.8);
+        this.tone(ctx, now + 0.12, 'sine', 783.99, 783.99, 0.14, gainLevel * 0.8);
+        this.tone(ctx, now + 0.24, 'sine', 1046.5, 1046.5, 0.22, gainLevel * 0.8);
         break;
     }
   }

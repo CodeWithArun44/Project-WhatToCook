@@ -4,12 +4,20 @@ export type Language = 'en' | 'ta';
 
 export type MatchGroup = 'cook_now' | 'almost_there' | 'need_more';
 
+export type IngredientCategory =
+  | 'vegetables'
+  | 'grains'
+  | 'dairy'
+  | 'protein'
+  | 'spices';
+
 export interface IngredientDef {
   id: string;
   name: string;
   taName: string;
   aliases: string[];
   isStaple: boolean;
+  category?: IngredientCategory;
 }
 
 export interface RecipeIngredient {
@@ -38,6 +46,8 @@ export interface Recipe {
   isVeg: boolean;
   timeMin: number;
   servings: number;
+  mainIngredientId?: string;
+  tip?: string;
   ingredients: RecipeIngredient[];
   steps: RecipeStep[];
   allergens: string[];
@@ -64,6 +74,9 @@ export interface MatchResult {
   group: MatchGroup;
   missingIds: string[];
   optionalMissingIds: string[];
+  matchedNonStapleCount: number;
+  totalNonStapleCount: number;
+  nonStapleMatchRatio: number;
   usesSpoilingCount: number;
   matchingSubstitutions: RecipeSubstitution[];
 }
