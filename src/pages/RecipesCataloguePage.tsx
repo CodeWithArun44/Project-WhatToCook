@@ -356,7 +356,13 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                 <h2 className="sticky top-14 z-10 bg-slate-50/95 dark:bg-slate-950/95 backdrop-blur py-1 px-2 text-sm font-extrabold text-amber-500 border-b border-slate-200 dark:border-slate-800">
                   {letter}
                 </h2>
-                <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                <div
+                  className={
+                    viewMode === 'list'
+                      ? 'space-y-2'
+                      : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5'
+                  }
+                >
                   {list.map((recipe) => {
                     const isFav = favSet.has(recipe.id);
                     const hasEgg = recipe.ingredients.some((i) => i.id.includes('egg'));
@@ -365,36 +371,99 @@ export const RecipesCataloguePage: React.FC<RecipesCataloguePageProps> = ({
                       : hasEgg
                         ? 'bg-amber-400'
                         : 'bg-rose-500';
+                    const vis = DISH_VISUAL[recipe.dishType || 'Main Course'] ?? DISH_VISUAL['Main Course'];
+
+                    if (viewMode === 'list') {
+                      return (
+                        <div
+                          key={recipe.id}
+                          className="glass-panel rounded-xl px-3.5 py-2.5 flex items-center justify-between gap-3 hover:border-amber-500/50"
+                        >
+                          <Link to={`/recipe/${recipe.id}`} className="min-w-0 flex-1 flex items-center gap-3">
+                            <span
+                              className={`w-10 h-10 rounded-lg bg-gradient-to-br ${vis.gradient} flex items-center justify-center text-xl shrink-0`}
+                              aria-hidden="true"
+                            >
+                              {vis.emoji}
+                            </span>
+                            <div className="min-w-0 flex-1">
+                              <p className="font-bold text-sm truncate hover:text-amber-500">
+                                {getRecipeName(recipe, language)}
+                              </p>
+                              <p className="text-[11px] text-slate-400 flex items-center gap-1.5 mt-0.5">
+                                <span className={`inline-block w-2 h-2 rounded-full ${dot}`} />
+                                <span>{recipe.dishType || getMealLabel(recipe.mealType, language)}</span>
+                                <span>·</span>
+                                <Clock className="w-3 h-3" />
+                                <span>
+                                  {recipe.timeMin} {labels.mins}
+                                </span>
+                              </p>
+                            </div>
+                          </Link>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              soundEngine.play('tick');
+                              onToggleFavourite(recipe.id);
+                            }}
+                            aria-label={isFav ? 'Remove from favourites' : 'Add to favourites'}
+                            className={`p-1.5 rounded-lg ${isFav ? 'text-rose-500' : 'text-slate-400'}`}
+                          >
+                            <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
+                          </button>
+                        </div>
+                      );
+                    }
+
                     return (
                       <div
                         key={recipe.id}
-                        className="glass-panel rounded-xl px-3.5 py-3 flex items-center justify-between gap-2 hover:border-amber-500/50"
+                        className="glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-amber-500/50 transition"
                       >
-                        <Link to={`/recipe/${recipe.id}`} className="min-w-0 flex-1">
-                          <p className="font-bold text-sm truncate hover:text-amber-500">
-                            {getRecipeName(recipe, language)}
-                          </p>
-                          <p className="text-[11px] text-slate-500 flex items-center gap-1.5 mt-0.5">
+                        <Link to={`/recipe/${recipe.id}`} className="relative block aspect-[16/10] w-full">
+                          <div
+                            className={`w-full h-full bg-gradient-to-br ${vis.gradient} flex items-center justify-center`}
+                          >
+                            <span className="text-5xl drop-shadow-sm" aria-hidden="true">
+                              {vis.emoji}
+                            </span>
+                          </div>
+                          {recipe.cuisine && (
+                            <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/55 text-[10px] font-bold text-slate-100">
+                              {recipe.cuisine}
+                            </span>
+                          )}
+                        </Link>
+                        <div className="p-3.5 flex-1 flex flex-col justify-between gap-2">
+                          <div className="flex items-start justify-between gap-2">
+                            <Link to={`/recipe/${recipe.id}`} className="min-w-0 flex-1">
+                              <p className="font-bold text-sm line-clamp-2 hover:text-amber-500 leading-snug">
+                                {getRecipeName(recipe, language)}
+                              </p>
+                            </Link>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                soundEngine.play('tick');
+                                onToggleFavourite(recipe.id);
+                              }}
+                              aria-label={isFav ? 'Remove from favourites' : 'Add to favourites'}
+                              className={`p-1 rounded-lg shrink-0 ${isFav ? 'text-rose-500' : 'text-slate-400'}`}
+                            >
+                              <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
+                            </button>
+                          </div>
+                          <p className="text-[11px] text-slate-400 flex items-center gap-1.5">
                             <span className={`inline-block w-2 h-2 rounded-full ${dot}`} />
-                            <span>{getMealLabel(recipe.mealType, language)}</span>
+                            <span className="truncate">{recipe.dishType || getMealLabel(recipe.mealType, language)}</span>
                             <span>·</span>
-                            <Clock className="w-3 h-3" />
+                            <Clock className="w-3 h-3 shrink-0" />
                             <span>
                               {recipe.timeMin} {labels.mins}
                             </span>
                           </p>
-                        </Link>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            soundEngine.play('tick');
-                            onToggleFavourite(recipe.id);
-                          }}
-                          aria-label={isFav ? 'Remove from favourites' : 'Add to favourites'}
-                          className={`p-1.5 rounded-lg ${isFav ? 'text-rose-500' : 'text-slate-400'}`}
-                        >
-                          <Heart className={`w-4 h-4 ${isFav ? 'fill-current' : ''}`} />
-                        </button>
+                        </div>
                       </div>
                     );
                   })}
