@@ -54,3 +54,10 @@
 - **Part 1 (Real Video Backgrounds)**:
   - `ffmpeg` is not installed on this machine; created `public/videos/manifest.json` (ready for clips), `docs/VIDEO_TODO.md` (all 26 action tags with search phrases and target filenames), and `scripts/process-videos.mjs` (4–8s seamless loop, 720p max, no audio, H.264 MP4 + WebM + JPG poster, 700 KB/clip and 20 MB total budget).
   - SVG `CookScene` stays active as the fallback until raw clips are placed in `public/videos/raw/` and processed.
+
+## Update 8 — Final (Part 3B & Verification)
+- **Part 3B (Tamil Cooking Steps)**:
+  - Added `scripts/add-tamil-steps.mjs` and populated draft `textTa` steps for the first **100** quickest recipes (**624** steps total).
+  - Marked those recipes as `translationStatus: "draft"` and logged them in `docs/TAMIL_REVIEW.md`.
+  - Updated `CookModePage.tsx` to render `currentStep.textTa` when Tamil is active, showing the `tamilComingSoon` note and falling back to English otherwise.
+  - Replaced hard-coded `All Steps` label in `CookModePage.tsx` with `labels.allSteps`.

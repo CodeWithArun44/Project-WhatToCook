@@ -134,6 +134,9 @@ export const CookModePage: React.FC<CookModePageProps> = ({
   const isLast = stepIndex === totalSteps - 1;
   const progressPct = ((stepIndex + 1) / totalSteps) * 100;
   const timerTotal = currentStep.timerSec ?? (currentStep.minutes ? currentStep.minutes * 60 : 0);
+  const stepText =
+    language === 'ta' && currentStep.textTa ? currentStep.textTa : currentStep.text;
+  const showTamilFallback = language === 'ta' && !currentStep.textTa;
 
   return (
     <div
@@ -226,7 +229,7 @@ export const CookModePage: React.FC<CookModePageProps> = ({
       {stepsDrawerOpen && (
         <div className="glass-panel rounded-xl p-3.5 text-xs space-y-1.5">
           <div className="flex items-center justify-between font-bold">
-            <span>All Steps</span>
+            <span>{labels.allSteps}</span>
             <button type="button" onClick={() => setStepsDrawerOpen(false)} aria-label="Close">
               <X className="w-4 h-4" />
             </button>
@@ -275,7 +278,10 @@ export const CookModePage: React.FC<CookModePageProps> = ({
             </span>
           )}
           <p className="text-xl sm:text-2xl font-semibold leading-relaxed" data-testid="cook-step-text">
-            {currentStep.text}
+            {showTamilFallback && (
+            <p className="text-xs font-semibold text-amber-400">{labels.tamilComingSoon}</p>
+          )}
+          {stepText}
           </p>
         </div>
 

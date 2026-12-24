@@ -1200,32 +1200,38 @@
       {
         "text": "Wash and measure grated coconut and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Grind coconut, roasted chana dal, green chilli, ginger, salt, and water.",
         "action": "grind",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை மிக்ஸி அல்லது அம்மியில் அரைத்துக் கொள்ளவும்."
       },
       {
         "text": "Temper mustard, urad dal, and curry leaves in oil and pour over chutney.",
         "action": "temper",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "எண்ணெய் சூடானதும் தாளிக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Coconut Chutney warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -1234,7 +1240,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "tomato-chutney",
@@ -1392,39 +1399,46 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Dry roast peanuts until golden.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Grind with chilli, garlic, tamarind, salt, and water; top with tempering.",
         "action": "grind",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை மிக்ஸி அல்லது அம்மியில் அரைத்துக் கொள்ளவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Roasted Peanut Chutney warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -1435,7 +1449,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "mint-coriander-chutney",
@@ -1486,34 +1501,40 @@
       {
         "text": "Wash and measure mint leaves and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Blend mint, coriander, chilli, cumin, lemon juice, salt, and water until smooth.",
         "action": "blend",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மென்மையாக அரைத்துக் கொள்ளவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Mint Coriander Chutney warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -1522,7 +1543,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "adai-dosa",
@@ -7513,46 +7535,54 @@
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Keep spices and aromatics within reach near the stove.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Beat eggs with chopped onion, tomato, chilli, turmeric, coriander, and salt.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Pour into oiled pan and cook 2 minutes per side.",
         "action": "prep",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (2 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Let the dish rest covered for 2 minutes so the flavors settle.",
         "action": "rest",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும். (2 நிமிடம்)"
       },
       {
         "text": "Serve Indian Masala Omelette warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -7566,7 +7596,8 @@
     "aliases": [
       "Indian Masala Omelette"
     ],
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "translationStatus": "draft"
   },
   {
     "id": "egg-bhurji",
@@ -9575,39 +9606,46 @@
       {
         "text": "Wash and measure bread and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Mix softened butter with minced garlic and pepper.",
         "action": "mix",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அனைத்து பொருட்களையும் ஒரு பாத்திரத்தில் நன்கு கலக்கவும்."
       },
       {
         "text": "Spread on bread, top with grated cheese, and toast covered until melted.",
         "action": "grill",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "கிரில் செய்து எடுக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Garlic Cheese Toast warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -9619,7 +9657,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "masala-pasta",
@@ -10216,34 +10255,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Dry roast peanuts until crunchy.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Toss warm peanuts with finely chopped onion, tomato, chilli, lemon juice, and salt.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Spiced Peanut Salad warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -10254,7 +10299,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "translationStatus": "draft"
   },
   {
     "id": "sweet-corn-chaat",
@@ -10305,46 +10351,54 @@
       {
         "text": "Wash and measure sweet corn and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Boil sweet corn kernels 5 minutes and drain.",
         "action": "boil",
         "heat": "medium",
         "timerSec": 300,
-        "minutes": 5
+        "minutes": 5,
+        "textTa": "தண்ணீர் கொதிக்க விடவும். (5 நிமிடம்)"
       },
       {
         "text": "Toss hot corn with butter, chilli powder, pepper, lemon juice, and salt.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Serve Butter Masala Corn warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -10355,7 +10409,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "translationStatus": "draft"
   },
   {
     "id": "bread-upma",
@@ -10777,36 +10832,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Simmer oats and milk for 5 minutes stirring often until creamy.",
         "action": "simmer",
         "heat": "low",
         "timerSec": 300,
-        "minutes": 5
+        "minutes": 5,
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (5 நிமிடம்)"
       },
       {
         "text": "Sweeten to taste.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Warm Milk Oats warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -10817,7 +10878,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "translationStatus": "draft"
   },
   {
     "id": "egg-dosa",
@@ -11634,36 +11696,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Prepare and measure all ingredients for Street Bread Omelette.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 6 minutes, stirring as needed.",
         "action": "stir",
         "heat": "medium",
         "timerSec": 360,
-        "minutes": 6
+        "minutes": 6,
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (6 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Adjust seasoning and serve warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -11676,7 +11744,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "translationStatus": "draft"
   },
   {
     "id": "boiled-egg-masala",
@@ -13823,36 +13892,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Prepare and measure all ingredients for Savory Curd Oats.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 6 minutes, stirring as needed.",
         "action": "stir",
         "heat": "medium",
         "timerSec": 360,
-        "minutes": 6
+        "minutes": 6,
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (6 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Adjust seasoning and serve warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -13863,7 +13938,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "translationStatus": "draft"
   },
   {
     "id": "tomato-dal",
@@ -15176,36 +15252,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Prepare and measure all ingredients for Fluffy Cheese Omelette.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 5 minutes, stirring as needed.",
         "action": "stir",
         "heat": "medium",
         "timerSec": 300,
-        "minutes": 5
+        "minutes": 5,
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (5 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Adjust seasoning and serve warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -15217,7 +15299,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "translationStatus": "draft"
   },
   {
     "id": "creamy-tomato-pasta",
@@ -15365,36 +15448,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Prepare and measure all ingredients for Dahi Poha (Curd Poha).",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 6 minutes, stirring as needed.",
         "action": "stir",
         "heat": "medium",
         "timerSec": 360,
-        "minutes": 6
+        "minutes": 6,
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (6 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Adjust seasoning and serve warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -15408,7 +15497,8 @@
     "aliases": [
       "Dahi Poha (Curd Poha)"
     ],
-    "dishType": "Breakfast"
+    "dishType": "Breakfast",
+    "translationStatus": "draft"
   },
   {
     "id": "carrot-halwa",
@@ -15839,36 +15929,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Prepare and measure all ingredients for Spinach Garlic Omelette.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 6 minutes.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 360,
-        "minutes": 6
+        "minutes": 6,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (6 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Let the dish rest covered for 2 minutes so the flavors settle.",
         "action": "rest",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும். (2 நிமிடம்)"
       },
       {
         "text": "Serve fresh.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -15879,7 +15975,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "translationStatus": "draft"
   },
   {
     "id": "dal-makhani-simple",
@@ -16027,36 +16124,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Prepare and measure all ingredients for Onion Tomato Raita.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 3 minutes.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 180,
-        "minutes": 3
+        "minutes": 3,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Let the dish rest covered for 2 minutes so the flavors settle.",
         "action": "rest",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும். (2 நிமிடம்)"
       },
       {
         "text": "Serve fresh.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -16067,7 +16170,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "cucumber-less-boondi-raita",
@@ -16103,36 +16207,42 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Prepare and measure all ingredients for Jeera Curd Dip.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 3 minutes.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 180,
-        "minutes": 3
+        "minutes": 3,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Let the dish rest covered for 2 minutes so the flavors settle.",
         "action": "rest",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும். (2 நிமிடம்)"
       },
       {
         "text": "Serve fresh.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -16143,7 +16253,8 @@
     "tip": "Adjust seasoning to taste and serve warm.",
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "spiced-buttermilk",
@@ -16189,46 +16300,54 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Keep spices and aromatics within reach near the stove.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Keep spices and aromatics within reach near the stove.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Prepare and measure all ingredients for Masala Chaas (Neer Mor).",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Cook on medium heat for 3 minutes.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 180,
-        "minutes": 3
+        "minutes": 3,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Let the dish rest covered for 2 minutes so the flavors settle.",
         "action": "rest",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும். (2 நிமிடம்)"
       },
       {
         "text": "Serve fresh.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -16248,7 +16367,8 @@
     "aliases": [
       "Masala Chaas (Neer Mor)"
     ],
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "translationStatus": "draft"
   },
   {
     "id": "garlic-dal-khichdi",
@@ -17007,41 +17127,48 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Beat eggs with salt.",
         "action": "mix",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அனைத்து பொருட்களையும் ஒரு பாத்திரத்தில் நன்கு கலக்கவும்."
       },
       {
         "text": "Saute chopped tomatoes in oil until soft.",
         "action": "saute",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும்."
       },
       {
         "text": "Pour in eggs and scramble until fully cooked and firm.",
         "action": "prep",
         "heat": "none",
         "timerSec": 180,
-        "minutes": 3
+        "minutes": 3,
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Tomato Egg Stir-Fry warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17053,7 +17180,8 @@
     "aliases": [
       "Tomato Egg Stir-Fry"
     ],
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "translationStatus": "draft"
   },
   {
     "id": "onion-egg-scramble",
@@ -17091,41 +17219,48 @@
       {
         "text": "Wash and measure egg and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Saute sliced onion in oil 3 minutes.",
         "action": "saute",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும்."
       },
       {
         "text": "Add beaten eggs and pepper; cook until eggs are completely set.",
         "action": "mix",
         "heat": "medium",
         "timerSec": 180,
-        "minutes": 3
+        "minutes": 3,
+        "textTa": "அனைத்து பொருட்களையும் ஒரு பாத்திரத்தில் நன்கு கலக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Onion Pepper Egg Scramble warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17134,7 +17269,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Egg Dishes"
+    "dishType": "Egg Dishes",
+    "translationStatus": "draft"
   },
   {
     "id": "potato-onion-roast",
@@ -17246,39 +17382,46 @@
       {
         "text": "Wash and measure bread and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Toast bread with butter in a pan.",
         "action": "grill",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "கிரில் செய்து எடுக்கவும்."
       },
       {
         "text": "Pour warm milk slowly over the toast until absorbed and sprinkle sugar.",
         "action": "grill",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "கிரில் செய்து எடுக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Toasted Milk Bread warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17294,7 +17437,8 @@
     ],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "cucumber-less-onion-salad",
@@ -17332,41 +17476,48 @@
       {
         "text": "Wash and measure onion and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Dice onion and tomato finely.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Toss with fresh lemon juice and salt right before serving.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Kachumber Onion Tomato Salad warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "translationStatus": "draft"
   },
   {
     "id": "sweet-corn-butter-cup",
@@ -17404,41 +17555,48 @@
       {
         "text": "Wash and measure sweet corn and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Boil or steam sweet corn kernels for 5 minutes and drain.",
         "action": "steam",
         "heat": "medium",
         "timerSec": 300,
-        "minutes": 5
+        "minutes": 5,
+        "textTa": "ஆவியில் நன்கு வேக வைக்கவும். (5 நிமிடம்)"
       },
       {
         "text": "Toss hot corn with butter, pepper, and salt.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Steamed Butter Sweet Corn warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17447,7 +17605,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "translationStatus": "draft"
   },
   {
     "id": "cheese-bread-toast",
@@ -17485,36 +17644,42 @@
       {
         "text": "Wash and measure bread and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Butter bread slices and place grated cheese between them.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Toast covered on low heat 2 minutes per side until cheese melts.",
         "action": "grill",
         "heat": "medium",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "கிரில் செய்து எடுக்கவும். (2 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Pan Cheese Toast warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17524,7 +17689,8 @@
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "curd-rice-quick",
@@ -17562,39 +17728,46 @@
       {
         "text": "Wash and measure rice and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Mash warm cooked rice gently.",
         "action": "mash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை நன்கு மசித்துக் கொள்ளவும்."
       },
       {
         "text": "Cool slightly and mix with curd, milk, and salt.",
         "action": "rest",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Quick Curd Rice warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17606,7 +17779,8 @@
     "aliases": [
       "Quick Curd Rice"
     ],
-    "dishType": "Rice & Biryani"
+    "dishType": "Rice & Biryani",
+    "translationStatus": "draft"
   },
   {
     "id": "buttermilk-spiced-quick",
@@ -17639,39 +17813,46 @@
       {
         "text": "Wash and measure buttermilk and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Crush roasted cumin seeds.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Whisk into chilled buttermilk with salt.",
         "action": "mix",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அனைத்து பொருட்களையும் ஒரு பாத்திரத்தில் நன்கு கலக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Quick Jeera Chaas warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17689,7 +17870,8 @@
     "aliases": [
       "Quick Jeera Chaas"
     ],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "buttermilk-mint-cooler",
@@ -17727,34 +17909,40 @@
       {
         "text": "Wash and measure buttermilk and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Blend mint leaves and ginger with a splash of buttermilk.",
         "action": "blend",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மென்மையாக அரைத்துக் கொள்ளவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Stir into remaining buttermilk with salt and serve cold.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17769,7 +17957,8 @@
     ],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "buttermilk-curry-quick",
@@ -17807,32 +17996,38 @@
       {
         "text": "Wash and measure buttermilk and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Whisk buttermilk with a pinch of salt.",
         "action": "mix",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அனைத்து பொருட்களையும் ஒரு பாத்திரத்தில் நன்கு கலக்கவும்."
       },
       {
         "text": "Temper mustard seeds and curry leaves in oil and pour over buttermilk.",
         "action": "temper",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "எண்ணெய் சூடானதும் தாளிக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve 5-Min Mor Thali warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -17850,7 +18045,8 @@
     "aliases": [
       "5-Min Mor Thali"
     ],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "milk-vermicelli-quick",
@@ -19154,41 +19350,48 @@
       {
         "text": "Wash and measure chickpeas (chole) and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Use boiled, drained chickpeas.",
         "action": "boil",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "தண்ணீர் கொதிக்க விடவும்."
       },
       {
         "text": "Toss with diced onion, tomato, coriander, lemon juice, and salt.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Lemon Herb Chickpea Salad warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "translationStatus": "draft"
   },
   {
     "id": "mint-potato-sandwich",
@@ -21233,41 +21436,48 @@
       {
         "text": "Wash and measure kidney beans (rajma) and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Toss cooked, cooled rajma with diced onion, tomato, chilli powder, lemon juice, and salt.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Serve Protein Rajma Chaat warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "North Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "rajma-pulao",
@@ -21430,41 +21640,48 @@
       {
         "text": "Wash and measure black chickpeas and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Toss boiled black chana with onion, tomato, roasted cumin, lemon juice, and salt.",
         "action": "boil",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "தண்ணீர் கொதிக்க விடவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Tangy Kala Chana Chaat warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "kala-chana-pulao",
@@ -21782,39 +21999,46 @@
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Rinse poha briefly and drain soft.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Mix warm poha with grated jaggery, fresh coconut, and crushed cardamom.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Serve Sweet Jaggery Aval warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Desserts & Sweets"
+    "dishType": "Desserts & Sweets",
+    "translationStatus": "draft"
   },
   {
     "id": "oats-chilla",
@@ -22605,34 +22829,40 @@
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Muddle mint leaves with sugar and salt.",
         "action": "prep",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும்."
       },
       {
         "text": "Stir in fresh lemon juice and chilled water.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Mint Lemon Soda/Water warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -22642,7 +22872,8 @@
     "aliases": [
       "Mint Lemon Soda/Water"
     ],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "mint-paneer-tikka",
@@ -24126,34 +24357,40 @@
       {
         "text": "Wash and measure curd (yogurt) and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Blend mint and green chilli with 2 tbsp curd, then fold into remaining curd with salt.",
         "action": "blend",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மென்மையாக அரைத்துக் கொள்ளவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Spiced Curd Dip warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -24162,7 +24399,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "tomato-oats-soup",
@@ -24853,36 +25091,42 @@
       {
         "text": "Wash and measure rolled oats and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Simmer oats in milk 5 minutes until creamy.",
         "action": "simmer",
         "heat": "low",
         "timerSec": 300,
-        "minutes": 5
+        "minutes": 5,
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (5 நிமிடம்)"
       },
       {
         "text": "Turn off heat and stir in grated jaggery and cardamom.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Cardamom Sweet Oats warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -24891,7 +25135,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Desserts & Sweets"
+    "dishType": "Desserts & Sweets",
+    "translationStatus": "draft"
   },
   {
     "id": "drumstick-tomato-curry",
@@ -25308,39 +25553,46 @@
       {
         "text": "Wash and measure bread and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Mash softened butter with minced garlic and salt.",
         "action": "mash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை நன்கு மசித்துக் கொள்ளவும்."
       },
       {
         "text": "Spread on bread and toast in a pan until golden.",
         "action": "grill",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "கிரில் செய்து எடுக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Crispy Garlic Butter Bread warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -25350,7 +25602,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "onion-tomato-toast",
@@ -25388,46 +25641,54 @@
       {
         "text": "Wash and measure bread and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Top buttered bread with finely chopped onion, tomato, and a pinch of salt and pepper.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Toast covered on low heat 3 minutes.",
         "action": "grill",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "கிரில் செய்து எடுக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Let the dish rest covered for 2 minutes so the flavors settle.",
         "action": "rest",
         "heat": "none",
         "timerSec": 120,
-        "minutes": 2
+        "minutes": 2,
+        "textTa": "பாத்திரத்தை மூடி சிறிது நேரம் ஊற விடவும். (2 நிமிடம்)"
       },
       {
         "text": "Serve Masala Onion Tomato Toast warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -25437,7 +25698,8 @@
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Curries & Gravies"
+    "dishType": "Curries & Gravies",
+    "translationStatus": "draft"
   },
   {
     "id": "boiled-egg-butter-pepper",
@@ -25634,34 +25896,40 @@
       {
         "text": "Wash and measure paneer and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Slice paneer into slabs.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Sear in butter 2 minutes per side and season with pepper and salt.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Pan-Seared Pepper Paneer warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -25679,7 +25947,8 @@
     "aliases": [
       "Pan-Seared Pepper Paneer"
     ],
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "paneer-tomato-quick",
@@ -25968,41 +26237,48 @@
       {
         "text": "Wash and measure carrot and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Grate carrots and thinly slice onion.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Toss with lemon juice and salt.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Lemon Carrot Onion Salad warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "translationStatus": "draft"
   },
   {
     "id": "cabbage-carrot-salad",
@@ -26040,41 +26316,48 @@
       {
         "text": "Wash and measure cabbage and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Shred cabbage and grate carrot.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Toss with lemon juice, pepper, and a pinch of salt.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Crunchy Cabbage Carrot Slaw warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Salads"
+    "dishType": "Salads",
+    "translationStatus": "draft"
   },
   {
     "id": "spinach-garlic-saute",
@@ -26112,46 +26395,54 @@
       {
         "text": "Wash and measure spinach (palak) and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Saute sliced garlic in oil 30 seconds.",
         "action": "saute",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும்."
       },
       {
         "text": "Toss spinach leaves 2 minutes until wilted and season with salt.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Garlic Sauteed Spinach warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "peas-butter-pepper",
@@ -26189,41 +26480,48 @@
       {
         "text": "Wash and measure green peas and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Boil or steam green peas 4 minutes and drain.",
         "action": "steam",
         "heat": "medium",
         "timerSec": 240,
-        "minutes": 4
+        "minutes": 4,
+        "textTa": "ஆவியில் நன்கு வேக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Toss with butter, pepper, and salt.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Butter Pepper Green Peas warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -26232,7 +26530,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "rice-ghee-pepper",
@@ -26339,34 +26638,40 @@
       {
         "text": "Wash and measure curd (yogurt) and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Whisk chilled curd with sugar and a pinch of crushed cardamom.",
         "action": "mix",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அனைத்து பொருட்களையும் ஒரு பாத்திரத்தில் நன்கு கலக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Sweetened Curd Bowl warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -26375,7 +26680,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Desserts & Sweets"
+    "dishType": "Desserts & Sweets",
+    "translationStatus": "draft"
   },
   {
     "id": "milk-turmeric-golden",
@@ -26413,39 +26719,46 @@
       {
         "text": "Wash and measure milk and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Simmer milk with turmeric and black pepper 3 minutes.",
         "action": "simmer",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும்."
       },
       {
         "text": "Remove from heat and stir in jaggery.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Warm Turmeric Pepper Milk warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -26460,7 +26773,8 @@
     ],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "peanut-garlic-podi",
@@ -26498,39 +26812,46 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Roast peanuts in 1 tsp oil with crushed garlic 4 minutes.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Toss with chilli powder and salt off heat.",
         "action": "stir",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Spicy Peanut Garlic Roast warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -26539,7 +26860,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "chana-dal-sundal-quick",
@@ -26650,39 +26972,46 @@
       {
         "text": "Wash and measure tomato and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Saute onion and tomato in oil until soft.",
         "action": "saute",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும்."
       },
       {
         "text": "Cool, add salt and chilli powder, and blend smooth.",
         "action": "blend",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மென்மையாக அரைத்துக் கொள்ளவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Quick Onion Tomato Dip warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -26692,7 +27021,8 @@
     "aliases": [
       "Quick Onion Tomato Dip"
     ],
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "egg-tomato-curry-quick",
@@ -27058,41 +27388,48 @@
       {
         "text": "Wash and measure semolina (rava) and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Dry roast rava 2 minutes.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Whisk into simmering milk and cook 4 minutes; add sugar and cardamom.",
         "action": "simmer",
         "heat": "low",
         "timerSec": 240,
-        "minutes": 4
+        "minutes": 4,
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (4 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Sweet Rava Kanji warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -27102,7 +27439,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Desserts & Sweets"
+    "dishType": "Desserts & Sweets",
+    "translationStatus": "draft"
   },
   {
     "id": "chicken-butter-pepper",
@@ -27593,39 +27931,46 @@
       {
         "text": "Wash and measure sweet corn and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Mix boiled corn with grated cheese and pepper.",
         "action": "boil",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "தண்ணீர் கொதிக்க விடவும்."
       },
       {
         "text": "Spread on buttered bread and toast covered 3 minutes until cheese melts.",
         "action": "grill",
-        "heat": "medium"
+        "heat": "medium",
+        "textTa": "கிரில் செய்து எடுக்கவும்."
       },
       {
         "text": "Taste, adjust seasoning, and garnish freshly before turning off the heat.",
         "action": "garnish",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "மேலே கொத்தமல்லி தூவி அலங்கரிக்கவும்."
       },
       {
         "text": "Serve Open Corn Cheese Toast warm.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -27635,7 +27980,8 @@
     "substitutions": [],
     "cuisine": "International",
     "country": "Global",
-    "dishType": "Main Course"
+    "dishType": "Main Course",
+    "translationStatus": "draft"
   },
   {
     "id": "simple-egg-toast",
@@ -89011,41 +89357,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and firm tofu.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-almond-0",
@@ -89246,34 +89599,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and almonds.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -89282,7 +89641,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-walnut-0",
@@ -89483,34 +89843,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and walnuts.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -89519,7 +89885,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-pistachio-0",
@@ -89720,34 +90087,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and pistachios.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [
@@ -89756,7 +90129,8 @@
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-raisins-0",
@@ -89959,34 +90333,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and raisins (kishmish).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -89996,7 +90376,8 @@
     "aliases": [
       "Raisins (Kishmish) Quick Snack Mix"
     ],
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-dates-0",
@@ -90193,41 +90574,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and dates.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-figs-0",
@@ -90430,34 +90818,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and dried figs (anjeer).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -90467,7 +90861,8 @@
     "aliases": [
       "Dried Figs (Anjeer) Quick Snack Mix"
     ],
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-flaxseed-0",
@@ -90664,41 +91059,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and flax seeds.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-chia_seed-0",
@@ -90895,41 +91297,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and chia seeds.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-pumpkin_seed-0",
@@ -91126,41 +91535,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and pumpkin seeds.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-sunflower_seed-0",
@@ -91357,41 +91773,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and sunflower seeds.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-melon_seeds-0",
@@ -91594,34 +92017,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and watermelon seeds (magaj).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -91631,7 +92060,8 @@
     "aliases": [
       "Watermelon Seeds (Magaj) Quick Snack Mix"
     ],
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-honey-0",
@@ -91828,41 +92258,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and honey.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-palm_jaggery-0",
@@ -92065,34 +92502,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and palm jaggery (karupatti).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -92102,7 +92545,8 @@
     "aliases": [
       "Palm Jaggery (Karupatti) Quick Snack Mix"
     ],
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-brown_sugar-0",
@@ -92299,41 +92743,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and brown sugar.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-vinegar-0",
@@ -92530,41 +92981,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and white / apple cider vinegar.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-ketchup-0",
@@ -92761,41 +93219,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and tomato ketchup.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-red_chilli_sauce-0",
@@ -92992,41 +93457,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and red chilli sauce.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "home-green_chilli_sauce-0",
@@ -93223,41 +93695,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and green chilli sauce.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "home-schezwan_sauce-0",
@@ -93454,41 +93933,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and schezwan sauce.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "home-mustard_oil-0",
@@ -93685,41 +94171,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and mustard oil.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-coconut_oil-0",
@@ -93916,41 +94409,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and coconut oil.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-olive_oil-0",
@@ -94147,41 +94647,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and olive oil.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-sesame_oil-0",
@@ -94378,41 +94885,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and gingelly / sesame oil.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-groundnut_oil-0",
@@ -94609,41 +95123,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and groundnut oil.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-cocoa_powder-0",
@@ -94840,41 +95361,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and cocoa powder.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-dark_chocolate-0",
@@ -95071,41 +95599,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and dark chocolate.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-coffee_powder-0",
@@ -95302,41 +95837,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and filter coffee / instant coffee.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "translationStatus": "draft"
   },
   {
     "id": "home-tea_leaves-0",
@@ -95539,34 +96081,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and tea leaves (chai patti).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -95576,7 +96124,8 @@
     "aliases": [
       "Tea Leaves (Chai Patti) Quick Snack Mix"
     ],
-    "dishType": "Drinks & Smoothies"
+    "dishType": "Drinks & Smoothies",
+    "translationStatus": "draft"
   },
   {
     "id": "home-baking_powder-0",
@@ -95773,41 +96322,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and baking powder.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-baking_soda-0",
@@ -96004,41 +96560,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and baking soda.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-vanilla_extract-0",
@@ -96235,41 +96798,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and vanilla essence.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-desiccated_coconut-0",
@@ -96466,41 +97036,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and desiccated coconut.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-tamarind_concentrate-0",
@@ -96697,41 +97274,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and thick tamarind concentrate.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-pickle_masala-0",
@@ -96928,41 +97512,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and mango pickle / achar.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "home-papad-0",
@@ -97165,34 +97756,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and papad (appalam).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -97202,7 +97799,8 @@
     "aliases": [
       "Papad (Appalam) Quick Snack Mix"
     ],
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-sev-0",
@@ -97399,41 +97997,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and besan sev.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-boondi-0",
@@ -97630,41 +98235,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and plain boondi.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-puffed_rice-0",
@@ -97867,34 +98479,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and puffed rice (murmura).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -97904,7 +98522,8 @@
     "aliases": [
       "Puffed Rice (Murmura) Quick Snack Mix"
     ],
-    "dishType": "Rice & Biryani"
+    "dishType": "Rice & Biryani",
+    "translationStatus": "draft"
   },
   {
     "id": "home-roasted_gram-0",
@@ -98107,34 +98726,40 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and roasted gram (pottukadalai).",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
@@ -98144,7 +98769,8 @@
     "aliases": [
       "Roasted Gram (Pottukadalai) Quick Snack Mix"
     ],
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-dry_fruit_mix-0",
@@ -98341,41 +98967,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and mixed dry fruits.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-peanut_butter-0",
@@ -98572,41 +99205,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and peanut butter.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-mayonnaise-0",
@@ -98803,41 +99443,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and mayonnaise.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-mustard_paste-0",
@@ -99034,41 +99681,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and mustard sauce / kasundi.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Sauces, Dips & Chutneys"
+    "dishType": "Sauces, Dips & Chutneys",
+    "translationStatus": "draft"
   },
   {
     "id": "home-coconut_water-0",
@@ -99265,41 +99919,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and tender coconut water.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-rose_syrup-0",
@@ -99496,41 +100157,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and rose milk syrup.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "home-nannari-0",
@@ -99727,41 +100395,48 @@
       {
         "text": "Wash and measure peanuts and all remaining ingredients before starting.",
         "action": "wash",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "பொருட்களை தண்ணீரில் நன்கு கழுவி வடிகட்டவும்."
       },
       {
         "text": "Chop aromatics and vegetables into even pieces so everything cooks uniformly.",
         "action": "chop",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும்."
       },
       {
         "text": "Heat a heavy-bottomed pan or pot over medium flame for 1 minute.",
         "action": "heat",
         "heat": "medium",
         "timerSec": 60,
-        "minutes": 1
+        "minutes": 1,
+        "textTa": "கடாயை அடுப்பில் வைத்து சூடாக்கவும். (1 நிமிடம்)"
       },
       {
         "text": "Combine roasted peanuts, finely chopped onion, and nannari root syrup.",
         "action": "roast",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "மிதமான தீயில் நன்கு வறுத்தெடுக்கவும்."
       },
       {
         "text": "Stir gently so the spices coat everything evenly without sticking.",
         "action": "stir",
-        "heat": "low"
+        "heat": "low",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும்."
       },
       {
         "text": "Finish with fresh lemon juice and serve immediately.",
         "action": "serve",
-        "heat": "none"
+        "heat": "none",
+        "textTa": "சூடாக பரிமாறவும்."
       }
     ],
     "allergens": [],
     "substitutions": [],
     "cuisine": "South Indian",
     "country": "India",
-    "dishType": "Snacks & Starters"
+    "dishType": "Snacks & Starters",
+    "translationStatus": "draft"
   },
   {
     "id": "world-italian-0",
@@ -170112,41 +170787,48 @@
         "text": "Wash, trim, and prepare all ingredients for Matcha Milk Drink.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Matcha Milk Drink hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "japanese-miso-soup-deluxe",
@@ -181874,41 +182556,48 @@
         "text": "Wash, trim, and prepare all ingredients for Cucumber Yogurt Dip.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Cucumber Yogurt Dip hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "greek-grilled-chicken-wrap",
@@ -183098,41 +183787,48 @@
         "text": "Wash, trim, and prepare all ingredients for Cucumber Yogurt Dip Garlic.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Cucumber Yogurt Dip Garlic hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "turkish-red-lentil-soup",
@@ -184847,41 +185543,48 @@
         "text": "Wash, trim, and prepare all ingredients for Cucumber Mint Salad.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Cucumber Mint Salad hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "lebanese-spiced-chicken-wrap",
@@ -186032,41 +186735,48 @@
         "text": "Wash, trim, and prepare all ingredients for Cucumber Mint Salad Garlic.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Cucumber Mint Salad Garlic hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "lebanese-spiced-chicken-wrap-garlic",
@@ -186440,41 +187150,48 @@
         "text": "Wash, trim, and prepare all ingredients for Mint Tea Infusion.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Mint Tea Infusion hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "moroccan-lemon-chicken-stew",
@@ -187664,41 +188381,48 @@
         "text": "Wash, trim, and prepare all ingredients for Mint Tea Infusion Garlic.",
         "minutes": 4,
         "heat": "none",
-        "action": "prep"
+        "action": "prep",
+        "textTa": "அனைத்து பொருட்களையும் சுத்தம் செய்து தயாராக வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Chop aromatics and vegetables evenly so they cook at the same pace.",
         "minutes": 4,
         "heat": "none",
-        "action": "chop"
+        "action": "chop",
+        "textTa": "காய்கறிகளை சமமாக நறுக்கி வைக்கவும். (4 நிமிடம்)"
       },
       {
         "text": "Heat a pan or wok over medium-high heat and add the aromatics until fragrant.",
         "minutes": 3,
         "heat": "medium",
-        "action": "saute"
+        "action": "saute",
+        "textTa": "நல்ல மணம் வரும் வரை வதக்கவும். (3 நிமிடம்)"
       },
       {
         "text": "Add the main ingredients and cook through, stirring regularly until tender.",
         "minutes": 7,
         "heat": "medium",
-        "action": "simmer"
+        "action": "simmer",
+        "textTa": "குறைந்த தீயில் மெதுவாக கொதிக்க விடவும். (7 நிமிடம்)"
       },
       {
         "text": "Season with sauces and spices, tossing well so everything is evenly coated.",
         "minutes": 3,
         "heat": "low",
-        "action": "stir"
+        "action": "stir",
+        "textTa": "அடி பிடிக்காமல் நன்கு கிளறவும். (3 நிமிடம்)"
       },
       {
         "text": "Taste, adjust seasoning, garnish, and serve Mint Tea Infusion Garlic hot.",
         "minutes": 2,
         "heat": "none",
-        "action": "serve"
+        "action": "serve",
+        "textTa": "சூடாக பரிமாறவும். (2 நிமிடம்)"
       }
     ],
     "allergens": [],
-    "substitutions": []
+    "substitutions": [],
+    "translationStatus": "draft"
   },
   {
     "id": "ethiopian-spiced-lentil-stew",
