@@ -19,9 +19,9 @@ import {
   VolumeX,
   WifiOff,
   X,
+  Zap,
 } from 'lucide-react';
 import { t } from '../lib/i18n';
-import { QUICK_ACCESS_RULES } from '../lib/quickAccess';
 import { soundEngine } from '../lib/sound';
 import { TopSearchBar } from './TopSearchBar';
 import type { IngredientDef, Language, Recipe } from '../types';
@@ -203,46 +203,33 @@ export const Layout: React.FC<LayoutProps> = ({
           {/* Left collapsible sidebar on laptops */}
           <aside
             aria-label="Left sidebar navigation"
-            className={`hidden sm:flex flex-col border-r border-slate-200/80 dark:border-slate-800/80 p-2.5 gap-1.5 shrink-0 transition-all duration-200 ${
+            className={`hidden sm:flex flex-col border-r border-slate-200/80 dark:border-slate-800/80 p-2.5 gap-1 shrink-0 transition-all duration-200 ${
               sidebarCollapsed ? 'w-16' : 'w-56'
             }`}
           >
-            {!sidebarCollapsed && (
-              <p className="px-3 pt-1 text-[10px] font-bold uppercase tracking-wider text-slate-500">
-                Quick Access
-              </p>
-            )}
-            <div className="space-y-0.5 max-h-56 overflow-y-auto pr-0.5">
-              {QUICK_ACCESS_RULES.map((rule) => (
-                <NavLink
-                  key={rule.id}
-                  to={`/quick/${rule.id}`}
-                  onClick={() => soundEngine.play('tick')}
-                  title={rule.title}
-                  className={({ isActive }) =>
-                    `flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold pressable ${
-                      isActive
-                        ? 'bg-amber-500 text-slate-950'
-                        : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
-                    }`
-                  }
-                  data-testid={`nav-quick-${rule.id}`}
-                >
-                  <span aria-hidden="true" className="shrink-0">
-                    {rule.emoji}
-                  </span>
-                  {!sidebarCollapsed && <span className="truncate">{rule.title}</span>}
-                </NavLink>
-              ))}
-            </div>
-
-            <div className="my-1 border-t border-slate-200/70 dark:border-slate-800" />
+            <NavLink
+              to="/"
+              end
+              onClick={() => soundEngine.play('tick')}
+              title="Find Recipes"
+              className={({ isActive }) =>
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`
+              }
+            >
+              <Home className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>Find Recipes</span>}
+            </NavLink>
 
             <NavLink
               to="/recipes"
               onClick={() => soundEngine.play('tick')}
+              title="Recipes"
               className={({ isActive }) =>
-                `flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm font-semibold pressable ${
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
                   isActive
                     ? 'bg-amber-500 text-slate-950'
                     : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
@@ -255,10 +242,28 @@ export const Layout: React.FC<LayoutProps> = ({
             </NavLink>
 
             <NavLink
+              to="/quick"
+              onClick={() => soundEngine.play('tick')}
+              title="Quick Access"
+              className={({ isActive }) =>
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
+                  isActive
+                    ? 'bg-amber-500 text-slate-950'
+                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
+                }`
+              }
+              data-testid="nav-quick-link"
+            >
+              <Zap className="w-4 h-4 shrink-0" />
+              {!sidebarCollapsed && <span>Quick Access</span>}
+            </NavLink>
+
+            <NavLink
               to="/cuisines"
               onClick={() => soundEngine.play('tick')}
+              title="Cuisines"
               className={({ isActive }) =>
-                `flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm font-semibold pressable ${
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
                   isActive
                     ? 'bg-amber-500 text-slate-950'
                     : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
@@ -271,24 +276,9 @@ export const Layout: React.FC<LayoutProps> = ({
             </NavLink>
 
             <NavLink
-              to="/"
-              end
-              onClick={() => soundEngine.play('tick')}
-              className={({ isActive }) =>
-                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
-                  isActive
-                    ? 'bg-amber-500 text-slate-950'
-                    : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
-                }`
-              }
-            >
-              <Home className="w-4 h-4 shrink-0" />
-              {!sidebarCollapsed && <span>{labels.navHome}</span>}
-            </NavLink>
-
-            <NavLink
               to="/pantry"
               onClick={() => soundEngine.play('tick')}
+              title={labels.navPantry}
               className={({ isActive }) =>
                 `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
                   isActive
@@ -304,6 +294,7 @@ export const Layout: React.FC<LayoutProps> = ({
             <button
               type="button"
               onClick={() => setSettingsOpen(true)}
+              title="Settings"
               className="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 pressable"
               data-testid="sidebar-settings-btn"
             >
@@ -314,8 +305,9 @@ export const Layout: React.FC<LayoutProps> = ({
             <NavLink
               to="/credits"
               onClick={() => soundEngine.play('tick')}
+              title="Credits"
               className={({ isActive }) =>
-                `flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold pressable ${
+                `flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-semibold pressable ${
                   isActive
                     ? 'bg-amber-500 text-slate-950'
                     : 'text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800'

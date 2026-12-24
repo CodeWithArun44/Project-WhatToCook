@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Clock, Heart } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Clock, Heart } from 'lucide-react';
 import {
   QUICK_ACCESS_RULES,
   matchesQuickAccess,
@@ -38,14 +38,27 @@ export const QuickAccessPage: React.FC<QuickAccessPageProps> = ({
   const [sortBy, setSortBy] = useState<'default' | 'time' | 'protein'>('default');
   const [limit, setLimit] = useState(24);
 
-  const rule =
-    QUICK_ACCESS_RULES.find((r) => r.id === category) ?? QUICK_ACCESS_RULES[0]!;
   const ingMap = useMemo(
     () => new Map(ingredients.map((i) => [i.id, i])),
     [ingredients],
   );
   const favSet = useMemo(() => new Set(favouriteIds), [favouriteIds]);
 
+  const categoryCounts = useMemo(() => {
+    if (category) return new Map<string, number>();
+    const map = new Map<string, number>();
+    for (const r of QUICK_ACCESS_RULES) {
+      map.set(
+        r.id,
+        recipes.filter((rec) => matchesQuickAccess(r.id as QuickAccessId, rec, ingMap))
+          .length,
+      );
+    }
+    return map;
+  }, [category, recipes, ingMap]);
+
+  const rule =
+    QUICK_ACCESS_RULES.find((r) => r.id === category) ?? QUICK_ACCESS_RULES[0]!;
   const cookNowIds = useMemo(() => {
     if (!onlyCookNow) return null;
     const matches = matchRecipes(recipes, ingredients, {
@@ -85,8 +98,59 @@ export const QuickAccessPage: React.FC<QuickAccessPageProps> = ({
 
   const visible = shortlisted.slice(0, limit);
 
+  if (!category) {
+    return (
+      <div className="space-y-5">
+        <header className="glass-panel rounded-2xl p-5">
+          <h1 className="text-2xl sm:text-3xl font-extrabold">Quick Access</h1>
+          <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+            Curated shortcuts derived automatically from cooking time, ingredients, and nutrition.
+          </p>
+        </header>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5">
+          {QUICK_ACCESS_RULES.map((r) => {
+            const count = categoryCounts.get(r.id) ?? 0;
+            return (
+              <Link
+                key={r.id}
+                to={`/quick/${r.id}`}
+                onClick={() => soundEngine.play('tick')}
+                className={`glass-panel rounded-2xl p-4 bg-gradient-to-br ${r.colorClass} hover:-translate-y-0.5 transition flex flex-col gap-2`}
+                data-testid={`quick-hub-card-${r.id}`}
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <span className="text-3xl" aria-hidden="true">
+                    {r.emoji}
+                  </span>
+                  <span className="px-2.5 py-0.5 rounded-full bg-slate-950/60 text-xs font-bold text-amber-400">
+                    {count} {count === 1 ? 'recipe' : 'recipes'}
+                  </span>
+                </div>
+                <h2 className="font-bold text-base leading-snug">{r.title}</h2>
+                <p className="text-xs text-slate-300 line-clamp-2">{r.description}</p>
+              </Link>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-5">
+      <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs font-semibold text-slate-400">
+        <Link
+          to="/quick"
+          className="inline-flex items-center gap-1 hover:text-amber-400"
+        >
+          <ArrowLeft className="w-3.5 h-3.5" />
+          <span>Quick Access</span>
+        </Link>
+        <ChevronRight className="w-3.5 h-3.5" />
+        <span className="text-slate-100">{rule.title}</span>
+      </nav>
+
       <header className={`glass-panel rounded-2xl p-5 bg-gradient-to-r ${rule.colorClass}`}>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-3">

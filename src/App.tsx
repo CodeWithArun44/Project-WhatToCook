@@ -110,6 +110,20 @@ const AnimatedRoutes: React.FC<{
             element={<CuisinesPage recipes={recipes} />}
           />
           <Route
+            path="/quick"
+            element={
+              <QuickAccessPage
+                recipes={recipes}
+                ingredients={ingredients}
+                pantryIds={state.pantryIds}
+                includeStaples={state.includeStaples}
+                favouriteIds={state.favouriteIds}
+                language={state.language}
+                onToggleFavourite={toggleFavourite}
+              />
+            }
+          />
+          <Route
             path="/quick/:category"
             element={
               <QuickAccessPage
